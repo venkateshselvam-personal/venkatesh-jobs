@@ -13,78 +13,23 @@ from jobspy import scrape_jobs
 # VENKATESH AI JOB SEARCH AGENT
 # ==========================================
 
-COMPANIES = [
-    "Microsoft",
-    "Amazon",
-    "Google",
-    "Wells Fargo",
-    "JPMorgan Chase",
-    "Goldman Sachs",
-    "Morgan Stanley",
-    "Barclays",
-    "HSBC",
-    "Citi",
-    "State Street",
-    "FIS",
-    "Oracle",
-    "SAP",
-    "IBM",
-    "Accenture",
-    "Deloitte",
-    "EY",
-    "PwC",
-    "KPMG",
-    "Capgemini",
-    "Cognizant",
-    "Infosys",
-    "TCS",
-    "Wipro",
-    "HCLTech",
-    "Tech Mahindra",
-    "LTIMindtree",
-    "DXC Technology",
-    "CGI",
-    "UST",
-    "EPAM",
-    "Virtusa",
-    "Mastek",
-    "ServiceNow",
-    "Red Hat",
-    "Eurofins",
-    "Fiserv",
-    "Fidelity",
-    "NatWest",
-    "PayPal",
-    "Visa",
-    "Mastercard",
-    "BlackRock",
-    "Northern Trust"
-]
+CONFIG_FILE = Path(__file__).with_name("job_config.json")
+CONFIG = json.loads(CONFIG_FILE.read_text(encoding="utf-8"))
 
-LOCATIONS = [
-    "Bangalore",
-    "Chennai",
-    "Hyderabad"   
-]
-
-SEARCH_TERMS = [
-    "Principal .NET Developer",
-    "Lead .NET Developer",
-    "Senior .NET Developer",
-    "Technical Lead .NET",
-    "Lead Software Engineer .NET",
-    "Principal Software Engineer",
-    "Solution Architect .NET",
-    "Technical Architect .NET",
-    "AI Engineer .NET",
-    "AI Solutions Engineer",
-    "GenAI Engineer",
-    "Agentic AI Engineer",
-    "RAG Engineer",
-    "Senior Full Stack .NET Developer"
-]
-
-OUTPUT_FILE = Path("jobs.json")
+COMPANIES = CONFIG["companies"]
+LOCATIONS = CONFIG["locations"]
+SEARCH_TERMS = CONFIG["search_terms"]
+SOURCES = [source.lower() for source in CONFIG["sources"]]
+NON_LINKEDIN_SOURCES = [source for source in SOURCES if source != "linkedin"]
+LINKEDIN_SEARCH_TERM = CONFIG["linkedin_search_term"]
+RESULTS_WANTED = int(CONFIG.get("results_wanted", 50))
+HOURS_OLD = int(CONFIG.get("hours_old", 168))
+COUNTRY_INDEED = CONFIG.get("country_indeed", "India")
+REQUEST_DELAY_SECONDS = float(CONFIG.get("request_delay_seconds", 2))
+LINKEDIN_RETRY_AFTER_FALLBACK_SECONDS = float(
+    CONFIG.get("linkedin_retry_after_fallback_seconds", 60)
+)
+OUTPUT_FILE = Path(__file__).parent / CONFIG.get("output_file", "jobs.json")
 
 ROLE_PATTERN = re.compile(
     r"""
@@ -241,9 +186,12 @@ def salary_text(row):
     return "Not disclosed"
 
 
-def retry_after_seconds(value):
+def retry_after_seconds(
+    value,
+    fallback=LINKEDIN_RETRY_AFTER_FALLBACK_SECONDS
+):
     if not value:
-        return 60
+        return fallback
 
     try:
         return max(0, float(value))
@@ -251,7 +199,7 @@ def retry_after_seconds(value):
         try:
             retry_at = parsedate_to_datetime(value)
         except (TypeError, ValueError, OverflowError):
-            return 60
+            return fallback
 
         if retry_at.tzinfo is None:
             retry_at = retry_at.replace(tzinfo=timezone.utc)
@@ -279,9 +227,9 @@ def scrape_linkedin(search_term, location):
             site_name=["linkedin"],
             search_term=search_term,
             location=location,
-            results_wanted=50,
-            hours_old=168,
-            country_indeed="India"
+            results_wanted=RESULTS_WANTED,
+            hours_old=HOURS_OLD,
+            country_indeed=COUNTRY_INDEED
         )
     finally:
         linkedin_module.check_status = original_check_status
@@ -298,17 +246,20 @@ def collect_jobs():
 
         for search_term in SEARCH_TERMS:
 
+            if not NON_LINKEDIN_SOURCES:
+                break
+
             print(f"\nSearching: {search_term} - {location}")
 
             try:
 
                 jobs = scrape_jobs(
-                    site_name=["indeed","naukri"],
+                    site_name=NON_LINKEDIN_SOURCES,
                     search_term=search_term,
                     location=location,
-                    results_wanted=50,
-                    hours_old=168,
-                    country_indeed="India"
+                    results_wanted=RESULTS_WANTED,
+                    hours_old=HOURS_OLD,
+                    country_indeed=COUNTRY_INDEED
                 )
 
                 if jobs is None or jobs.empty:
@@ -359,18 +310,17 @@ def collect_jobs():
 
                     all_jobs.append(job)
 
-                time.sleep(2)
+                time.sleep(REQUEST_DELAY_SECONDS)
 
             except Exception as ex:
                 print(ex)
 
-        if not linkedin_blocked:
-            linkedin_term = "Senior .NET Developer AI Engineer"
-            print(f"\nSearching LinkedIn: {linkedin_term} - {location}")
+        if "linkedin" in SOURCES and not linkedin_blocked:
+            print(f"\nSearching LinkedIn: {LINKEDIN_SEARCH_TERM} - {location}")
 
             try:
                 linkedin_jobs, failure = scrape_linkedin(
-                    linkedin_term,
+                    LINKEDIN_SEARCH_TERM,
                     location
                 )
 
@@ -379,7 +329,7 @@ def collect_jobs():
                     print(f"LinkedIn returned 429; waiting {delay:g} seconds before one retry.")
                     time.sleep(delay)
                     linkedin_jobs, failure = scrape_linkedin(
-                        linkedin_term,
+                        LINKEDIN_SEARCH_TERM,
                         location
                     )
 

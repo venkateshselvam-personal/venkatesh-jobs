@@ -69,6 +69,21 @@ main {padding:16px;max-width:760px;margin:auto;}
   gap:10px;margin:13px 0;
 }
 .stat {padding:14px;}
+.source-stat {display:flex;align-items:center;gap:12px;}
+.source-logo {
+  width:74px;height:44px;flex:0 0 74px;border-radius:6px;
+  object-fit:contain;background:white;
+}
+.source-logo.linkedin {width:44px;flex-basis:44px;}
+.source-icon {
+  width:38px;height:38px;flex:0 0 38px;border-radius:8px;
+  display:grid;place-items:center;font-size:16px;font-weight:800;
+}
+.source-icon.other {background:#edf2f8;color:#35506f;}
+.source-details {min-width:0;}
+.platform-brand {display:flex;align-items:center;gap:12px;min-height:44px;}
+.platform-logo {width:74px;height:44px;object-fit:contain;background:white;}
+.platform-logo.linkedin {width:44px;}
 .num {font-size:25px;font-weight:800;}
 .small {font-size:11px;color:var(--muted);margin-top:3px;}
 h2 {font-size:16px;margin:22px 0 10px;}
@@ -180,6 +195,16 @@ a.joblink {color:#245da0;font-size:12px;font-weight:700;}
   <button data-tab="profile">Profile</button>
 </div>
 
+<section id="summary">
+
+  <h2>Jobs by source</h2>
+  <p class="note" id="summaryUpdated">Waiting for the job feed...</p>
+  <div class="stats" id="sourceSummary">
+    <div class="empty">Loading source counts...</div>
+  </div>
+
+</section>
+
 <section id="discover">
 
   <h2>Find matching jobs</h2>
@@ -193,6 +218,10 @@ a.joblink {color:#245da0;font-size:12px;font-weight:700;}
     <option value="Bangalore">Bangalore</option>
     <option value="Chennai">Chennai</option>
     <option value="Hyderabad">Hyderabad</option>
+  </select>
+
+  <select id="source" aria-label="Filter jobs by source">
+    <option value="All">All job sources</option>
   </select>
 
   <div class="bar">
@@ -260,7 +289,10 @@ a.joblink {color:#245da0;font-size:12px;font-weight:700;}
   <h2>Preferred job platforms</h2>
 
   <div class="card">
-    <div class="jobtitle">Naukri</div>
+    <div class="platform-brand">
+      <img class="platform-logo" src="./sources/logo/Naukri%20Logo%20Vector%20Download%20_%20Logowik.jpg" alt="">
+      <div class="jobtitle">Naukri</div>
+    </div>
     <div class="company">.NET, cloud and AI engineering roles</div>
     <div class="actions">
       <button onclick="openSearch('naukri')">Open Naukri</button>
@@ -268,7 +300,10 @@ a.joblink {color:#245da0;font-size:12px;font-weight:700;}
   </div>
 
   <div class="card">
-    <div class="jobtitle">LinkedIn</div>
+    <div class="platform-brand">
+      <img class="platform-logo linkedin" src="./sources/logo/LinkedIn%20Logo%20Evolution%20and%20Color%20Codes%20_%20Linkedin%20logo%20vector%2C%20Linkedin%20logo%20wallpaper%2C%20Linkedin%20app%20icon.jpg" alt="">
+      <div class="jobtitle">LinkedIn</div>
+    </div>
     <div class="company">Professional developer opportunities</div>
     <div class="actions">
       <button onclick="openSearch('linkedin')">Open LinkedIn</button>
@@ -276,7 +311,10 @@ a.joblink {color:#245da0;font-size:12px;font-weight:700;}
   </div>
 
   <div class="card">
-    <div class="jobtitle">Indeed</div>
+    <div class="platform-brand">
+      <img class="platform-logo" src="./sources/logo/Indeed%20Logo%2C%20symbol%2C%20meaning%2C%20history%2C%20PNG%2C%20brand.jpg" alt="">
+      <div class="jobtitle">Indeed</div>
+    </div>
     <div class="company">.NET and AI engineering opportunities</div>
     <div class="actions">
       <button onclick="openSearch('indeed')">Open Indeed</button>
@@ -284,7 +322,10 @@ a.joblink {color:#245da0;font-size:12px;font-weight:700;}
   </div>
 
   <div class="card">
-    <div class="jobtitle">Foundit</div>
+    <div class="platform-brand">
+      <img class="platform-logo" src="./sources/logo/foundit%20logo.jpg" alt="">
+      <div class="jobtitle">Foundit</div>
+    </div>
     <div class="company">Search current .NET and AI roles</div>
     <div class="actions">
       <button onclick="openSearch('foundit')">Open Foundit</button>
@@ -431,6 +472,13 @@ const SKILLS = [
   "rag","mcp","openai","genai"
 ];
 
+const SOURCE_LOGOS = {
+  indeed:"./sources/logo/Indeed%20Logo%2C%20symbol%2C%20meaning%2C%20history%2C%20PNG%2C%20brand.jpg",
+  linkedin:"./sources/logo/LinkedIn%20Logo%20Evolution%20and%20Color%20Codes%20_%20Linkedin%20logo%20vector%2C%20Linkedin%20logo%20wallpaper%2C%20Linkedin%20app%20icon.jpg",
+  naukri:"./sources/logo/Naukri%20Logo%20Vector%20Download%20_%20Logowik.jpg",
+  foundit:"./sources/logo/foundit%20logo.jpg"
+};
+
 let apps = readStore("cj_apps", []);
 let savedJobs = readStore("cj_saved_jobs", []);
 let jobs = [];
@@ -573,6 +621,69 @@ function jobMatches(job) {
   };
 }
 
+function getSourceCounts() {
+  return jobs.reduce((counts,job) => {
+    const source = String(job.source || "Unknown");
+    counts[source] = (counts[source] || 0) + 1;
+    return counts;
+  },{});
+}
+
+function updateSourceFilter() {
+  const sourceSelect = $("source");
+  const selectedSource = sourceSelect.value;
+  const sourceCounts = getSourceCounts();
+
+  sourceSelect.replaceChildren(new Option("All job sources", "All"));
+
+  Object.entries(sourceCounts)
+    .sort(([first],[second]) => first.localeCompare(second))
+    .forEach(([source,count]) => {
+      sourceSelect.add(new Option(`${source} (${count})`,source));
+    });
+
+  sourceSelect.value = Object.hasOwn(sourceCounts,selectedSource)
+    ? selectedSource
+    : "All";
+}
+
+function renderSourceSummary(updatedAt="") {
+  const sourceCounts = getSourceCounts();
+  const total = jobs.length;
+  const sources = Object.entries(sourceCounts)
+    .sort(([first],[second]) => first.localeCompare(second));
+
+  $("sourceSummary").innerHTML = `
+    <div class="stat">
+      <div class="num">${total}</div>
+      <div class="small">Total jobs</div>
+    </div>
+    ${sources.map(([source,count]) => {
+      const sourceKey = source.toLowerCase();
+      const iconText = {indeed:"i",linkedin:"in",naukri:"n"}[sourceKey]
+        || source.trim().charAt(0).toUpperCase();
+      const sourceLogo = SOURCE_LOGOS[sourceKey];
+      const sourceMark = sourceLogo
+        ? `<img class="source-logo ${sourceKey}" src="${sourceLogo}" alt="">`
+        : `<span class="source-icon other" aria-hidden="true">${esc(iconText)}</span>`;
+
+      return `
+      <div class="stat source-stat">
+        ${sourceMark}
+        <div class="source-details">
+        <div class="num">${count}</div>
+        <div class="small">${esc(source)} · ${total ? Math.round(count / total * 100) : 0}%</div>
+        </div>
+      </div>
+    `;
+    }).join("") || '<div class="empty">No source data available.</div>'}
+  `;
+
+  $("summaryUpdated").textContent = updatedAt
+    ? "Feed updated: " + updatedAt
+    : "Feed update time is unavailable.";
+}
+
 function isSaved(job) {
   return savedJobs.some(saved => saved.url === job.url);
 }
@@ -602,12 +713,16 @@ function removeSavedJob(index) {
 }
 
 function renderJobs() {
+  const selectedSource = $("source").value;
 
   const matches = jobs.map((job,index) => ({
     job,
     index,
     result:jobMatches(job)
-  })).filter(item => item.result.matched);
+  })).filter(item =>
+    item.result.matched &&
+    (selectedSource === "All" || (item.job.source || "Unknown") === selectedSource)
+  );
 
   $("jobCount").textContent = matches.length + " jobs";
 
@@ -930,6 +1045,8 @@ async function loadJobs() {
     const data = await response.json();
 
     jobs = Array.isArray(data.jobs) ? data.jobs : [];
+    updateSourceFilter();
+    renderSourceSummary(data.updated_at || "");
 
     $("feedStatus").textContent =
       "Last update: " +
@@ -943,6 +1060,8 @@ async function loadJobs() {
   } catch (error) {
 
     jobs = [];
+    updateSourceFilter();
+    renderSourceSummary();
 
     $("feedStatus").textContent =
       "Job feed is not available yet. The collector must generate jobs.json.";
@@ -1069,6 +1188,7 @@ document.querySelectorAll("[data-tab]").forEach(button => {
 });
 
 $("location").addEventListener("change",renderJobs);
+$("source").addEventListener("change",renderJobs);
 $("keywords").addEventListener("input",renderJobs);
 
 /* LOAD SAVED PROFILE */

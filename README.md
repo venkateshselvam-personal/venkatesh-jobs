@@ -9,6 +9,9 @@ This is a simple Progressive Web App (PWA) starter intended to be hosted as a st
 - Editable target role, experience and location profile
 - Basic offline shell caching
 
+## Job collector configuration
+Edit `job_config.json` to configure target companies, locations, search terms, job sources, freshness, and collection limits. Run `python job_collector.py` from any working directory to generate `jobs.json` beside the script.
+
 ## Important limitations
 This starter does **not** scrape job boards, parse resumes, connect to user accounts, or submit applications. Those capabilities require a secure backend and platform-approved APIs/partner integrations. Never share platform passwords or OTPs with this app. Automatic submission must only be implemented where each platform explicitly permits it.
 
