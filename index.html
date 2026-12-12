@@ -39,9 +39,11 @@ header {
 .logo {
   width:46px;height:46px;border-radius:14px;
   background:white;color:var(--navy);
-  display:grid;place-items:center;
-  font-size:24px;font-weight:800;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  line-height:1;
 }
+.logo-main {font-size:20px;font-weight:800;}
+.logo-sub {font-size:9px;font-weight:700;text-transform:lowercase;margin-top:2px;}
 h1 {font-size:21px;margin:0;}
 .sub {font-size:12px;opacity:.82;margin-top:3px;}
 .hello {font-size:13px;color:#dce8f8;margin-top:22px;}
@@ -131,9 +133,9 @@ a.joblink {color:#245da0;font-size:12px;font-weight:700;}
 
 <header>
   <div class="brand">
-    <div class="logo">CJ</div>
+    <div class="logo"><span class="logo-main">VS</span><span class="logo-sub">jobs</span></div>
     <div>
-      <h1>Venkatesh Jobs</h1>
+      <h1>Venkatesh Selvam Jobs</h1>
       <div class="sub">Your personal job search assistant</div>
     </div>
   </div>
