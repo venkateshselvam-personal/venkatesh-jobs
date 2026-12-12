@@ -10,6 +10,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: job-feed-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   daily-update:
     runs-on: ubuntu-latest
@@ -17,6 +21,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v7
@@ -38,7 +44,16 @@ jobs:
           git add jobs.json
           if ! git diff --cached --quiet; then
             git commit -m "Update daily job listings"
-            git push
+            for attempt in 1 2 3; do
+              git fetch origin "$GITHUB_REF_NAME"
+              git rebase -X theirs "origin/$GITHUB_REF_NAME"
+              if git push origin "HEAD:$GITHUB_REF_NAME"; then
+                exit 0
+              fi
+              echo "Push attempt $attempt failed; retrying after fetching the latest branch."
+              sleep $((attempt * 2))
+            done
+            exit 1
           else
             echo "No changes to jobs.json"
           fi
