@@ -1,4 +1,4 @@
-# Chowdary Jobs — iPhone web app starter
+# Venkatesh Jobs — iPhone web app starter
 
 This is a simple Progressive Web App (PWA) starter intended to be hosted as a static website and added to an iPhone Home Screen.
 
