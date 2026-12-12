@@ -94,7 +94,7 @@ input,select,textarea {
 }
 textarea {resize:vertical;line-height:1.5;}
 .tabs {
-  display:grid;grid-template-columns:repeat(3,1fr);
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));
   gap:7px;margin:16px 0;
 }
 .tabs button {background:#e7edf5;color:#35506f;}
@@ -124,6 +124,10 @@ a.joblink {color:#245da0;font-size:12px;font-weight:700;}
 .prep-box {
   border:1px solid #cbd9eb;
   background:#f8fbff;
+}
+.resume-preview {
+  width:100%;height:min(70vh,780px);margin-top:14px;
+  border:1px solid var(--line);border-radius:8px;background:white;
 }
 .success-note {color:var(--green);font-weight:700;}
 </style>
@@ -172,6 +176,7 @@ a.joblink {color:#245da0;font-size:12px;font-weight:700;}
 <div class="tabs">
   <button class="active" data-tab="discover">Discover</button>
   <button data-tab="tracker">My tracker</button>
+  <button data-tab="resume">Resume</button>
   <button data-tab="profile">Profile</button>
 </div>
 
@@ -341,6 +346,29 @@ a.joblink {color:#245da0;font-size:12px;font-weight:700;}
 
 </section>
 
+<section id="resume" class="hidden">
+
+  <h2>My resume</h2>
+
+  <div class="card">
+    <p class="note">
+      Venkatesh Selvam · Senior Software Engineer
+    </p>
+
+    <div class="actions">
+      <a class="btn" href="./documents/VenkateshSelvam_FullStack_Resume.pdf"
+        target="_blank" rel="noopener">Open PDF</a>
+      <a class="btn" href="./documents/VenkateshSelvam_FullStack_Resume.pdf"
+        download="VenkateshSelvam_FullStack_Resume.pdf">Download PDF</a>
+    </div>
+
+    <iframe class="resume-preview"
+      src="./documents/VenkateshSelvam_FullStack_Resume.pdf"
+      title="Venkatesh Selvam resume PDF"></iframe>
+  </div>
+
+</section>
+
 <section id="profile" class="hidden">
 
   <h2>Your job profile</h2>
@@ -364,13 +392,6 @@ a.joblink {color:#245da0;font-size:12px;font-weight:700;}
 
     <label class="note">Technical skills</label>
     <textarea id="skills" rows="5">.NET, C#, ASP.NET Core, Web API, microservices, AWS, Docker, Kubernetes, OpenShift, SQL Server, Azure DevOps, GitHub Actions, Splunk, Playwright, AI agents, Agentic AI, RAG, MCP, OpenAI, Generative AI</textarea>
-
-    <label class="note">Resume</label>
-    <input type="file" accept=".pdf,.doc,.docx" id="resume">
-
-    <p class="note" id="resumeName">
-      No resume selected. Resume is not uploaded to a server.
-    </p>
 
     <button onclick="saveProfile()">Save profile</button>
 
@@ -1026,16 +1047,6 @@ function saveProfile() {
   alert("Your profile has been saved.");
 }
 
-$("resume").addEventListener("change",event => {
-
-  const file = event.target.files[0];
-
-  $("resumeName").textContent = file
-    ? "Selected: " + file.name +
-      ". This file has not been uploaded. Attach it manually to your email."
-    : "No resume selected.";
-});
-
 /* NAVIGATION */
 
 document.querySelectorAll("[data-tab]").forEach(button => {
@@ -1046,7 +1057,7 @@ document.querySelectorAll("[data-tab]").forEach(button => {
       item.classList.toggle("active",item === button);
     });
 
-    ["discover","tracker","profile"].forEach(id => {
+    ["discover","tracker","resume","profile"].forEach(id => {
       $(id).classList.toggle(
         "hidden",
         id !== button.dataset.tab
