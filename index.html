@@ -1,0 +1,1083 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#173c72">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Chowdary Jobs">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<title>Chowdary Jobs</title>
+
+<style>
+:root {
+  --navy:#173c72;
+  --blue:#245da0;
+  --ink:#14233b;
+  --muted:#68778d;
+  --bg:#f4f7fb;
+  --line:#e3e9f1;
+  --green:#16834a;
+}
+* { box-sizing:border-box; }
+body {
+  margin:0;
+  background:var(--bg);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  color:var(--ink);
+}
+header {
+  background:linear-gradient(135deg,var(--navy),var(--blue));
+  color:white;
+  padding:22px 18px 26px;
+  border-radius:0 0 24px 24px;
+}
+.brand {display:flex;align-items:center;gap:12px;}
+.logo {
+  width:46px;height:46px;border-radius:14px;
+  background:white;color:var(--navy);
+  display:grid;place-items:center;
+  font-size:24px;font-weight:800;
+}
+h1 {font-size:21px;margin:0;}
+.sub {font-size:12px;opacity:.82;margin-top:3px;}
+.hello {font-size:13px;color:#dce8f8;margin-top:22px;}
+main {padding:16px;max-width:760px;margin:auto;}
+.hero,.stat,.card {
+  background:white;
+  border:1px solid var(--line);
+  border-radius:15px;
+}
+.hero {padding:16px;box-shadow:0 6px 22px #18385d0b;}
+.eyebrow {
+  font-size:11px;color:var(--muted);
+  font-weight:700;letter-spacing:.08em;
+}
+.role {font-size:21px;font-weight:800;margin:7px 0;}
+.chips {display:flex;flex-wrap:wrap;gap:7px;}
+.chip {
+  font-size:11px;background:#edf3fb;
+  color:#244b7d;padding:6px 9px;border-radius:20px;
+}
+.stats {
+  display:grid;grid-template-columns:repeat(2,1fr);
+  gap:10px;margin:13px 0;
+}
+.stat {padding:14px;}
+.num {font-size:25px;font-weight:800;}
+.small {font-size:11px;color:var(--muted);margin-top:3px;}
+h2 {font-size:16px;margin:22px 0 10px;}
+.card {padding:14px;margin:9px 0;}
+.jobtitle {font-size:14px;font-weight:750;}
+.company {font-size:12px;color:var(--muted);margin-top:4px;}
+.match {font-size:11px;font-weight:700;color:var(--green);margin-top:7px;}
+.actions {display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;}
+button,.btn {
+  border:0;border-radius:10px;padding:10px 12px;
+  font-weight:700;font-size:12px;
+  background:var(--navy);color:white;cursor:pointer;
+}
+button.secondary {background:#edf2f8;color:#23456f;}
+button:disabled {opacity:.5;cursor:not-allowed;}
+.bar {display:flex;gap:8px;flex-wrap:wrap;}
+.bar button {flex:1;}
+.note {font-size:11px;line-height:1.5;color:var(--muted);}
+input,select,textarea {
+  width:100%;padding:12px;border:1px solid var(--line);
+  border-radius:11px;background:white;font:inherit;
+  margin:7px 0;color:var(--ink);
+}
+textarea {resize:vertical;line-height:1.5;}
+.tabs {
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:7px;margin:16px 0;
+}
+.tabs button {background:#e7edf5;color:#35506f;}
+.tabs button.active {background:var(--navy);color:white;}
+.hidden {display:none!important;}
+footer {
+  text-align:center;color:var(--muted);
+  font-size:10px;padding:22px;
+}
+.status {
+  display:inline-block;font-size:10px;font-weight:700;
+  padding:5px 8px;border-radius:20px;
+  background:#edf3fb;color:#244b7d;
+}
+.empty {
+  text-align:center;padding:20px;color:var(--muted);
+  background:white;border:1px dashed var(--line);
+  border-radius:15px;font-size:12px;line-height:1.6;
+}
+a.joblink {color:#245da0;font-size:12px;font-weight:700;}
+.section-heading {
+  display:flex;justify-content:space-between;
+  align-items:center;gap:8px;
+}
+.section-heading h2 {margin-bottom:10px;}
+.prep-heading {margin-top:0;}
+.prep-box {
+  border:1px solid #cbd9eb;
+  background:#f8fbff;
+}
+.success-note {color:var(--green);font-weight:700;}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="brand">
+    <div class="logo">CJ</div>
+    <div>
+      <h1>Chowdary Jobs</h1>
+      <div class="sub">Your personal job search assistant</div>
+    </div>
+  </div>
+  <div class="hello">YOUR PERSONAL JOB SEARCH WORKSPACE</div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="eyebrow">TARGET ROLE</div>
+  <div class="role">Senior Oracle PL/SQL Developer</div>
+  <div class="chips">
+    <span class="chip">7 Years Experience</span>
+    <span class="chip">₹18–25 LPA</span>
+    <span class="chip">Bangalore</span>
+    <span class="chip">Hyderabad</span>
+  </div>
+  <p class="note">
+    Your job preferences are configured using your resume details.
+  </p>
+</section>
+
+<section class="stats">
+  <div class="stat">
+    <div class="num" id="savedCount">0</div>
+    <div class="small">Saved jobs</div>
+  </div>
+  <div class="stat">
+    <div class="num" id="appliedCount">0</div>
+    <div class="small">Applications tracked</div>
+  </div>
+</section>
+
+<div class="tabs">
+  <button class="active" data-tab="discover">Discover</button>
+  <button data-tab="tracker">My tracker</button>
+  <button data-tab="profile">Profile</button>
+</div>
+
+<section id="discover">
+
+  <h2>Find matching jobs</h2>
+
+  <input id="keywords"
+    value="Senior PL/SQL Developer Oracle SQL"
+    placeholder="Search job keywords">
+
+  <select id="location">
+    <option value="All">All preferred locations</option>
+    <option value="Bangalore">Bangalore</option>
+    <option value="Hyderabad">Hyderabad</option>
+  </select>
+
+  <div class="bar">
+    <button onclick="searchLinks()">Search job platforms</button>
+    <button class="secondary" onclick="loadJobs()">Refresh jobs</button>
+  </div>
+
+  <div class="section-heading">
+    <h2>Matching jobs</h2>
+    <span class="status" id="jobCount">0 jobs</span>
+  </div>
+
+  <p class="note" id="feedStatus">Checking job feed...</p>
+
+  <div id="jobList">
+    <div class="empty">Loading matching jobs...</div>
+  </div>
+
+  <!-- APPLICATION PREPARATION PANEL -->
+  <section id="applicationPrep" class="card prep-box hidden">
+
+    <h2 class="prep-heading">Prepare your application</h2>
+
+    <div class="jobtitle" id="prepJobTitle"></div>
+    <div class="company" id="prepCompany"></div>
+
+    <p class="note">
+      Review this application email and make any changes before sending.
+    </p>
+
+    <label class="note">Application email</label>
+    <textarea id="applicationEmail" rows="14"></textarea>
+
+    <div class="actions">
+      <button onclick="copyApplicationEmail()">Copy email</button>
+
+      <button class="secondary" onclick="openGmailDraft()">
+        Open Gmail draft
+      </button>
+
+      <button class="secondary" onclick="openPreparedJob()">
+        Open job application
+      </button>
+    </div>
+
+    <div class="actions">
+      <button onclick="markPreparedAsApplied()">
+        Mark as Applied
+      </button>
+
+      <button class="secondary" onclick="closeApplicationPrep()">
+        Close
+      </button>
+    </div>
+
+    <p class="note" id="prepMessage">
+      No application has been submitted. Review and submit it yourself.
+    </p>
+
+  </section>
+
+  <h2>Saved jobs</h2>
+  <div id="savedJobs"></div>
+
+  <h2>Preferred job platforms</h2>
+
+  <div class="card">
+    <div class="jobtitle">Naukri</div>
+    <div class="company">Senior PL/SQL Developer opportunities</div>
+    <div class="actions">
+      <button onclick="openSearch('naukri')">Open Naukri</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="jobtitle">LinkedIn</div>
+    <div class="company">Professional developer opportunities</div>
+    <div class="actions">
+      <button onclick="openSearch('linkedin')">Open LinkedIn</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="jobtitle">Indeed</div>
+    <div class="company">Oracle developer jobs across India</div>
+    <div class="actions">
+      <button onclick="openSearch('indeed')">Open Indeed</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="jobtitle">Foundit</div>
+    <div class="company">PL/SQL and database developer jobs</div>
+    <div class="actions">
+      <button onclick="openSearch('foundit')">Open Foundit</button>
+    </div>
+  </div>
+
+  <h2>50 Target Companies</h2>
+  <p class="note">
+    Explore Oracle, PL/SQL, Banking Technology and Database Developer jobs.
+  </p>
+  <div id="companyList"></div>
+
+  <h2>Your matching skills</h2>
+  <div class="card">
+    <p class="note">
+      Oracle SQL, PL/SQL, Oracle 10g, 11g, 12c, Procedures,
+      Functions, Packages, Triggers, Cursors, Dynamic SQL,
+      BULK COLLECT, FORALL, SQL Tuning, SQL*Loader,
+      Data Migration, UNIX, Autosys, OBPM, OBBRN, OBTF,
+      OBTR, OBELCM and OBCL.
+    </p>
+  </div>
+
+  <h2>Target salary</h2>
+  <div class="card">
+    <div class="role">₹18–25 LPA</div>
+    <p class="note">
+      Expected salary. Actual salary is shown only when supplied by the employer.
+    </p>
+  </div>
+
+  <p class="note">
+    Job listings depend on the configured job collector. Applications
+    open on the employer's website. This app prepares application emails
+    but does not automatically submit applications.
+  </p>
+
+</section>
+
+<section id="tracker" class="hidden">
+
+  <h2>Application tracker</h2>
+
+  <div class="card">
+    <input id="company" placeholder="Company name">
+    <input id="job" placeholder="Job title">
+
+    <select id="status">
+      <option>Interested</option>
+      <option>Applied</option>
+      <option>Interview</option>
+      <option>Rejected</option>
+      <option>Offer</option>
+    </select>
+
+    <button onclick="addApplication()">Add to tracker</button>
+  </div>
+
+  <div id="applications"></div>
+
+</section>
+
+<section id="profile" class="hidden">
+
+  <h2>Your job profile</h2>
+
+  <div class="card">
+
+    <label class="note">Name</label>
+    <input id="name" value="Kolla Surendra">
+
+    <label class="note">Target role</label>
+    <input id="role" value="Senior Oracle PL/SQL Developer">
+
+    <label class="note">Experience (years)</label>
+    <input type="number" id="experience" value="7">
+
+    <label class="note">Expected salary</label>
+    <input id="salary" value="18–25 LPA">
+
+    <label class="note">Preferred locations</label>
+    <input id="places" value="Bangalore, Hyderabad">
+
+    <label class="note">Technical skills</label>
+    <textarea id="skills" rows="5">Oracle SQL, PL/SQL, Oracle 10g/11g/12c, Procedures, Functions, Packages, Triggers, Dynamic SQL, Cursors, BULK COLLECT, FORALL, SQL Tuning, SQL*Loader, UNIX, Autosys, Data Migration, OBPM, OBBRN, OBTF, OBTR, OBELCM, OBCL</textarea>
+
+    <label class="note">Resume</label>
+    <input type="file" accept=".pdf,.doc,.docx" id="resume">
+
+    <p class="note" id="resumeName">
+      No resume selected. Resume is not uploaded to a server.
+    </p>
+
+    <button onclick="saveProfile()">Save profile</button>
+
+  </div>
+
+  <p class="note">
+    Profile and application tracker are stored locally in this browser.
+  </p>
+
+</section>
+
+</main>
+
+<footer>
+  Chowdary Jobs · Personalized job search workspace
+</footer>
+
+<script>
+
+const $ = id => document.getElementById(id);
+
+const companies = [
+  "Accenture","TCS","Infosys","Wipro","HCLTech",
+  "Cognizant","Capgemini","LTIMindtree","Tech Mahindra",
+  "Mphasis","Deloitte","EY","PwC","KPMG","IBM",
+  "DXC Technology","CGI","NTT DATA","Fujitsu",
+  "Persistent Systems","Wells Fargo","JPMorgan Chase",
+  "Goldman Sachs","Morgan Stanley","HSBC","Barclays",
+  "Deutsche Bank","Citi","State Street","FIS","Oracle",
+  "SAP","Microsoft","Amazon","Google",
+  "Hewlett Packard Enterprise","Dell Technologies",
+  "Cisco","Red Hat","ServiceNow","Synechron",
+  "PureSoftware","Hexaware","Coforge","Birlasoft",
+  "Zensar Technologies","UST","EPAM Systems","Virtusa","Mastek"
+];
+
+const SKILLS = [
+  "oracle","pl/sql","plsql","sql","procedure",
+  "function","package","trigger","cursor","bulk collect",
+  "forall","sql tuning","sql loader","data migration",
+  "obpm","obbrn","obtf","obtr","obelcm","obcl","autosys"
+];
+
+let apps = readStore("cj_apps", []);
+let savedJobs = readStore("cj_saved_jobs", []);
+let jobs = [];
+let preparedJob = null;
+
+function readStore(key, fallback) {
+  try {
+    return JSON.parse(localStorage.getItem(key)) ?? fallback;
+  } catch (error) {
+    return fallback;
+  }
+}
+
+function writeStore(key, value) {
+  localStorage.setItem(key, JSON.stringify(value));
+}
+
+function esc(value) {
+  return String(value ?? "").replace(/[&<>"']/g, character => ({
+    "&":"&amp;",
+    "<":"&lt;",
+    ">":"&gt;",
+    '"':"&quot;",
+    "'":"&#39;"
+  }[character]));
+}
+
+function safeUrl(value) {
+  try {
+    const url = new URL(value);
+    return ["https:","http:"].includes(url.protocol)
+      ? url.href
+      : "";
+  } catch {
+    return "";
+  }
+}
+
+function updateCounts() {
+  $("savedCount").textContent = savedJobs.length;
+
+  $("appliedCount").textContent = apps.filter(application =>
+    ["Applied","Interview","Offer"].includes(application.status)
+  ).length;
+}
+
+function renderCompanies() {
+  $("companyList").innerHTML = companies.map((name,index) => `
+    <div class="card">
+      <div class="jobtitle">${esc(name)}</div>
+      <div class="company">Oracle / PL-SQL job opportunities</div>
+      <div class="actions">
+        <button onclick="searchCompany(${index})">Find jobs</button>
+      </div>
+    </div>
+  `).join("");
+}
+
+function searchCompany(index) {
+  const query =
+    companies[index] +
+    " careers Oracle PL SQL Developer " +
+    $("location").value;
+
+  window.open(
+    "https://www.google.com/search?q=" +
+    encodeURIComponent(query),
+    "_blank"
+  );
+}
+
+function openSearch(platform) {
+  const query = encodeURIComponent(
+    ($("keywords").value || "Senior PL/SQL Developer") +
+    " " + $("location").value
+  );
+
+  const urls = {
+    naukri:
+      "https://www.naukri.com/" +
+      query.replace(/%20/g,"-") +
+      "-jobs",
+
+    linkedin:
+      "https://www.linkedin.com/jobs/search/?keywords=" + query,
+
+    indeed:
+      "https://in.indeed.com/jobs?q=" + query,
+
+    foundit:
+      "https://www.foundit.in/srp/results?query=" + query
+  };
+
+  if (urls[platform]) {
+    window.open(urls[platform],"_blank");
+  }
+}
+
+function searchLinks() {
+  openSearch("naukri");
+}
+
+function jobMatches(job) {
+
+  const title = String(job.title || "").toLowerCase();
+  const location = String(job.location || "").toLowerCase();
+  const description = String(job.description || "").toLowerCase();
+
+  const keyword = $("keywords").value.toLowerCase().trim();
+  const selectedLocation = $("location").value;
+
+  const titleMatch =
+    /pl.?sql|oracle|database developer|sql developer|data migration|banking developer/i
+    .test(title);
+
+  const locationMatch = selectedLocation === "All"
+    ? /bangalore|bengaluru|hyderabad/i.test(location)
+    : selectedLocation === "Bangalore"
+      ? /bangalore|bengaluru/i.test(location)
+      : /hyderabad/i.test(location);
+
+  const searchable = title + " " + description;
+
+  const skillMatches = SKILLS.filter(skill =>
+    searchable.includes(skill)
+  );
+
+  const keywordMatch = !keyword ||
+    keyword.split(/\s+/).some(word =>
+      searchable.includes(word)
+    );
+
+  return {
+    matched:titleMatch && locationMatch && keywordMatch,
+    skillMatches
+  };
+}
+
+function isSaved(job) {
+  return savedJobs.some(saved => saved.url === job.url);
+}
+
+function saveJob(index) {
+  const job = jobs[index];
+
+  if (!job || !job.url || isSaved(job)) {
+    return;
+  }
+
+  savedJobs.unshift(job);
+  writeStore("cj_saved_jobs",savedJobs);
+
+  renderSavedJobs();
+  updateCounts();
+  renderJobs();
+}
+
+function removeSavedJob(index) {
+  savedJobs.splice(index,1);
+  writeStore("cj_saved_jobs",savedJobs);
+
+  renderSavedJobs();
+  updateCounts();
+  renderJobs();
+}
+
+function renderJobs() {
+
+  const matches = jobs.map((job,index) => ({
+    job,
+    index,
+    result:jobMatches(job)
+  })).filter(item => item.result.matched);
+
+  $("jobCount").textContent = matches.length + " jobs";
+
+  if (!matches.length) {
+    $("jobList").innerHTML = `
+      <div class="empty">
+        No matching jobs are available in the current feed.
+        <br>
+        Check the location or keywords, or refresh jobs.
+      </div>
+    `;
+    return;
+  }
+
+  $("jobList").innerHTML = matches.map(item => {
+
+    const job = item.job;
+    const url = safeUrl(job.url);
+    const index = item.index;
+    const saved = isSaved(job);
+
+    return `
+      <div class="card">
+
+        <div class="jobtitle">${esc(job.title)}</div>
+
+        <div class="company">
+          ${esc(job.company)} · ${esc(job.location)}
+        </div>
+
+        <p class="note">
+          Salary: ${esc(job.salary || "Not disclosed")}
+        </p>
+
+        <div class="match">
+          ${item.result.skillMatches.length}
+          matching skill keywords
+        </div>
+
+        <p class="note">
+          Source: ${esc(job.source || "Job feed")}
+        </p>
+
+        <div class="actions">
+
+          <button class="secondary"
+            onclick="saveJob(${index})"
+            ${saved ? "disabled" : ""}>
+            ${saved ? "Saved" : "Save job"}
+          </button>
+
+          <button onclick="prepareApplication(${index})">
+            Prepare application
+          </button>
+
+          ${url ? `
+            <button class="secondary" onclick="openJob(${index})">
+              Apply on company site
+            </button>
+          ` : ""}
+
+        </div>
+
+      </div>
+    `;
+  }).join("");
+}
+
+function openJob(index) {
+  const url = safeUrl(jobs[index]?.url);
+
+  if (url) {
+    window.open(url,"_blank");
+  }
+}
+
+function renderSavedJobs() {
+
+  if (!savedJobs.length) {
+    $("savedJobs").innerHTML =
+      '<div class="empty">You have not saved any jobs yet.</div>';
+    return;
+  }
+
+  $("savedJobs").innerHTML = savedJobs.map((job,index) => {
+
+    const url = safeUrl(job.url);
+
+    return `
+      <div class="card">
+
+        <div class="jobtitle">${esc(job.title)}</div>
+
+        <div class="company">
+          ${esc(job.company)} · ${esc(job.location)}
+        </div>
+
+        <div class="actions">
+
+          ${url ? `
+            <a class="joblink"
+              href="${esc(url)}"
+              target="_blank"
+              rel="noopener">
+              View job
+            </a>
+          ` : ""}
+
+          <button class="secondary"
+            onclick="removeSavedJob(${index})">
+            Remove
+          </button>
+
+        </div>
+
+      </div>
+    `;
+  }).join("");
+}
+
+/* APPLICATION PREPARATION */
+
+function prepareApplication(index) {
+
+  const job = jobs[index];
+
+  if (!job) {
+    alert("Job details are not available.");
+    return;
+  }
+
+  preparedJob = job;
+
+  const profile = readStore("cj_profile", {});
+
+  const name = profile.name || $("name").value || "Kolla Surendra";
+  const role = profile.role || $("role").value || "Senior Oracle PL/SQL Developer";
+  const experience = profile.experience || $("experience").value || "7";
+  const salary = profile.salary || $("salary").value || "18–25 LPA";
+  const places = profile.places || $("places").value || "Bangalore, Hyderabad";
+  const skills = profile.skills || $("skills").value;
+
+  const jobUrl = safeUrl(job.url);
+
+  const subject =
+    "Application for " + (job.title || role) +
+    " - " + (job.company || "");
+
+  const email = `Dear Hiring Team,
+
+I am writing to express my interest in the ${job.title || role} position at ${job.company || "your organization"}.
+
+I have approximately ${experience} years of experience in Oracle SQL and PL/SQL development. My technical experience includes Oracle SQL, PL/SQL, procedures, functions, packages, triggers, cursors, performance tuning, data migration and banking technology.
+
+My key skills include:
+${skills}
+
+My preferred locations are ${places}.
+My expected CTC is ${salary}.
+
+I would appreciate the opportunity to discuss how my experience can contribute to your team.
+
+Please find my resume attached for your consideration.
+
+Job title: ${job.title || ""}
+Company: ${job.company || ""}
+Job location: ${job.location || ""}
+Job link: ${jobUrl || "Please open the job listing"}
+
+Regards,
+${name}`;
+
+  $("prepJobTitle").textContent = job.title || "Job application";
+  $("prepCompany").textContent =
+    (job.company || "Company not specified") +
+    " · " + (job.location || "Location not specified");
+
+  $("applicationEmail").value =
+    "Subject: " + subject + "\n\n" + email;
+
+  $("prepMessage").textContent =
+    "Review the email. Attach your resume yourself before sending.";
+
+  $("applicationPrep").classList.remove("hidden");
+
+  $("applicationPrep").scrollIntoView({
+    behavior:"smooth",
+    block:"start"
+  });
+}
+
+async function copyApplicationEmail() {
+
+  const text = $("applicationEmail").value;
+
+  try {
+    await navigator.clipboard.writeText(text);
+    $("prepMessage").textContent = "Application email copied.";
+  } catch (error) {
+    $("applicationEmail").select();
+
+    try {
+      document.execCommand("copy");
+      $("prepMessage").textContent = "Application email copied.";
+    } catch (copyError) {
+      $("prepMessage").textContent =
+        "Please select and copy the email manually.";
+    }
+  }
+}
+
+function openGmailDraft() {
+
+  if (!preparedJob) {
+    alert("Prepare an application first.");
+    return;
+  }
+
+  const content = $("applicationEmail").value;
+  const lines = content.split("\n");
+
+  const subjectLine = lines.find(line =>
+    line.startsWith("Subject:")
+  );
+
+  const subject = subjectLine
+    ? subjectLine.replace("Subject:","").trim()
+    : "Job application";
+
+  const body = content
+    .replace(/^Subject:.*\n\n/,"");
+
+  const gmailUrl =
+    "https://mail.google.com/mail/?view=cm&fs=1" +
+    "&to=" +
+    "&su=" + encodeURIComponent(subject) +
+    "&body=" + encodeURIComponent(body);
+
+  window.open(gmailUrl,"_blank");
+}
+
+function openPreparedJob() {
+
+  const url = safeUrl(preparedJob?.url);
+
+  if (url) {
+    window.open(url,"_blank");
+  } else {
+    alert("No valid application link is available for this job.");
+  }
+}
+
+function markPreparedAsApplied() {
+
+  if (!preparedJob) {
+    alert("Prepare an application first.");
+    return;
+  }
+
+  const company = preparedJob.company || "Unknown company";
+  const job = preparedJob.title || "Unknown job";
+
+  const alreadyAdded = apps.some(application =>
+    application.company === company &&
+    application.job === job
+  );
+
+  if (alreadyAdded) {
+    alert("This job is already in your tracker.");
+    return;
+  }
+
+  apps.unshift({
+    company:company,
+    job:job,
+    status:"Applied",
+    url:safeUrl(preparedJob.url),
+    date:new Date().toLocaleDateString()
+  });
+
+  writeStore("cj_apps",apps);
+
+  renderApplications();
+  updateCounts();
+
+  $("prepMessage").textContent =
+    "Added to your tracker as Applied. Make sure you have actually submitted the application.";
+
+  alert("Job added to your application tracker.");
+}
+
+function closeApplicationPrep() {
+  $("applicationPrep").classList.add("hidden");
+  preparedJob = null;
+}
+
+/* JOB FEED */
+
+async function loadJobs() {
+
+  $("feedStatus").textContent = "Checking jobs.json...";
+
+  try {
+
+    const response = await fetch(
+      "./jobs.json?updated=" + Date.now(),
+      {cache:"no-store"}
+    );
+
+    if (!response.ok) {
+      throw new Error("Job feed not available");
+    }
+
+    const data = await response.json();
+
+    jobs = Array.isArray(data.jobs) ? data.jobs : [];
+
+    $("feedStatus").textContent =
+      "Last update: " +
+      (data.updated_at || "Date not provided") +
+      " · Vacancies checked: " +
+      (data.total_checked ?? "Unknown") +
+      " · Jobs found: " + jobs.length;
+
+    renderJobs();
+
+  } catch (error) {
+
+    jobs = [];
+
+    $("feedStatus").textContent =
+      "Job feed is not available yet. The collector must generate jobs.json.";
+
+    renderJobs();
+  }
+}
+
+/* APPLICATION TRACKER */
+
+function addApplication() {
+
+  const company = $("company").value.trim();
+  const job = $("job").value.trim();
+
+  if (!company || !job) {
+    alert("Enter company and job title.");
+    return;
+  }
+
+  apps.unshift({
+    company:company,
+    job:job,
+    status:$("status").value,
+    date:new Date().toLocaleDateString()
+  });
+
+  writeStore("cj_apps",apps);
+
+  $("company").value = "";
+  $("job").value = "";
+
+  renderApplications();
+  updateCounts();
+}
+
+function removeApp(index) {
+
+  apps.splice(index,1);
+
+  writeStore("cj_apps",apps);
+
+  renderApplications();
+  updateCounts();
+}
+
+function renderApplications() {
+
+  $("applications").innerHTML = apps.length
+    ? apps.map((application,index) => `
+      <div class="card">
+
+        <div class="jobtitle">
+          ${esc(application.job)}
+        </div>
+
+        <div class="company">
+          ${esc(application.company)} ·
+          ${esc(application.status)}
+        </div>
+
+        <p class="note">
+          ${application.date ? "Date: " + esc(application.date) : ""}
+        </p>
+
+        ${application.url ? `
+          <a class="joblink"
+             href="${esc(application.url)}"
+             target="_blank"
+             rel="noopener">
+             View job
+          </a>
+        ` : ""}
+
+        <div class="actions">
+          <button class="secondary"
+            onclick="removeApp(${index})">
+            Remove
+          </button>
+        </div>
+
+      </div>
+    `).join("")
+    : '<div class="empty">No applications tracked yet. Add one above.</div>';
+}
+
+/* PROFILE */
+
+function saveProfile() {
+
+  const profile = {
+    name:$("name").value,
+    role:$("role").value,
+    experience:$("experience").value,
+    salary:$("salary").value,
+    places:$("places").value,
+    skills:$("skills").value
+  };
+
+  writeStore("cj_profile",profile);
+
+  alert("Your profile has been saved.");
+}
+
+$("resume").addEventListener("change",event => {
+
+  const file = event.target.files[0];
+
+  $("resumeName").textContent = file
+    ? "Selected: " + file.name +
+      ". This file has not been uploaded. Attach it manually to your email."
+    : "No resume selected.";
+});
+
+/* NAVIGATION */
+
+document.querySelectorAll("[data-tab]").forEach(button => {
+
+  button.addEventListener("click",() => {
+
+    document.querySelectorAll("[data-tab]").forEach(item => {
+      item.classList.toggle("active",item === button);
+    });
+
+    ["discover","tracker","profile"].forEach(id => {
+      $(id).classList.toggle(
+        "hidden",
+        id !== button.dataset.tab
+      );
+    });
+
+  });
+
+});
+
+$("location").addEventListener("change",renderJobs);
+$("keywords").addEventListener("input",renderJobs);
+
+/* LOAD SAVED PROFILE */
+
+const profile = readStore("cj_profile",null);
+
+if (profile) {
+
+  ["name","role","experience","salary","places","skills"]
+    .forEach(key => {
+
+      if (profile[key] !== undefined) {
+        $(key).value = profile[key];
+      }
+
+    });
+
+}
+
+/* START APP */
+
+renderCompanies();
+renderApplications();
+renderSavedJobs();
+updateCounts();
+loadJobs();
+
+</script>
+
+</body>
+</html>
