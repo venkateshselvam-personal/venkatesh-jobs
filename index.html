@@ -144,11 +144,11 @@ a.joblink {color:#245da0;font-size:12px;font-weight:700;}
 
 <section class="hero">
   <div class="eyebrow">TARGET ROLE</div>
-  <div class="role">Senior Oracle PL/SQL Developer</div>
+  <div class="role">Senior .NET, Cloud &amp; AI Engineering</div>
   <div class="chips">
-    <span class="chip">7 Years Experience</span>
-    <span class="chip">₹18–25 LPA</span>
+    <span class="chip">11+ Years Experience</span>
     <span class="chip">Bangalore</span>
+    <span class="chip">Chennai</span>
     <span class="chip">Hyderabad</span>
   </div>
   <p class="note">
@@ -178,12 +178,13 @@ a.joblink {color:#245da0;font-size:12px;font-weight:700;}
   <h2>Find matching jobs</h2>
 
   <input id="keywords"
-    value="Senior PL/SQL Developer Oracle SQL"
-    placeholder="Search job keywords">
+    value=""
+    placeholder="Filter by job title or keyword">
 
   <select id="location">
     <option value="All">All preferred locations</option>
     <option value="Bangalore">Bangalore</option>
+    <option value="Chennai">Chennai</option>
     <option value="Hyderabad">Hyderabad</option>
   </select>
 
@@ -253,7 +254,7 @@ a.joblink {color:#245da0;font-size:12px;font-weight:700;}
 
   <div class="card">
     <div class="jobtitle">Naukri</div>
-    <div class="company">Senior PL/SQL Developer opportunities</div>
+    <div class="company">.NET, cloud and AI engineering roles</div>
     <div class="actions">
       <button onclick="openSearch('naukri')">Open Naukri</button>
     </div>
@@ -269,7 +270,7 @@ a.joblink {color:#245da0;font-size:12px;font-weight:700;}
 
   <div class="card">
     <div class="jobtitle">Indeed</div>
-    <div class="company">Oracle developer jobs across India</div>
+    <div class="company">.NET and AI engineering opportunities</div>
     <div class="actions">
       <button onclick="openSearch('indeed')">Open Indeed</button>
     </div>
@@ -277,34 +278,33 @@ a.joblink {color:#245da0;font-size:12px;font-weight:700;}
 
   <div class="card">
     <div class="jobtitle">Foundit</div>
-    <div class="company">PL/SQL and database developer jobs</div>
+    <div class="company">Search current .NET and AI roles</div>
     <div class="actions">
       <button onclick="openSearch('foundit')">Open Foundit</button>
     </div>
   </div>
 
-  <h2>50 Target Companies</h2>
+  <h2>Target Companies</h2>
   <p class="note">
-    Explore Oracle, PL/SQL, Banking Technology and Database Developer jobs.
+    Explore .NET, cloud, software architecture and AI engineering roles.
   </p>
   <div id="companyList"></div>
 
   <h2>Your matching skills</h2>
   <div class="card">
     <p class="note">
-      Oracle SQL, PL/SQL, Oracle 10g, 11g, 12c, Procedures,
-      Functions, Packages, Triggers, Cursors, Dynamic SQL,
-      BULK COLLECT, FORALL, SQL Tuning, SQL*Loader,
-      Data Migration, UNIX, Autosys, OBPM, OBBRN, OBTF,
-      OBTR, OBELCM and OBCL.
+      .NET, C#, ASP.NET Core, Web API, microservices, AWS,
+      Docker, Kubernetes, OpenShift, SQL Server, Azure DevOps,
+      GitHub Actions, Splunk, Playwright, AI agents, Agentic AI,
+      RAG, MCP, OpenAI and Generative AI.
     </p>
   </div>
 
   <h2>Target salary</h2>
   <div class="card">
-    <div class="role">₹18–25 LPA</div>
+    <div class="role">Salary varies by listing</div>
     <p class="note">
-      Expected salary. Actual salary is shown only when supplied by the employer.
+      Actual salary is displayed when supplied by the job listing.
     </p>
   </div>
 
@@ -349,7 +349,7 @@ a.joblink {color:#245da0;font-size:12px;font-weight:700;}
     <input id="name" value="Kolla Surendra">
 
     <label class="note">Target role</label>
-    <input id="role" value="Senior Oracle PL/SQL Developer">
+    <input id="role" value="Senior .NET / AI Engineer">
 
     <label class="note">Experience (years)</label>
     <input type="number" id="experience" value="7">
@@ -358,10 +358,10 @@ a.joblink {color:#245da0;font-size:12px;font-weight:700;}
     <input id="salary" value="18–25 LPA">
 
     <label class="note">Preferred locations</label>
-    <input id="places" value="Bangalore, Hyderabad">
+    <input id="places" value="Bangalore, Chennai, Hyderabad">
 
     <label class="note">Technical skills</label>
-    <textarea id="skills" rows="5">Oracle SQL, PL/SQL, Oracle 10g/11g/12c, Procedures, Functions, Packages, Triggers, Dynamic SQL, Cursors, BULK COLLECT, FORALL, SQL Tuning, SQL*Loader, UNIX, Autosys, Data Migration, OBPM, OBBRN, OBTF, OBTR, OBELCM, OBCL</textarea>
+    <textarea id="skills" rows="5">.NET, C#, ASP.NET Core, Web API, microservices, AWS, Docker, Kubernetes, OpenShift, SQL Server, Azure DevOps, GitHub Actions, Splunk, Playwright, AI agents, Agentic AI, RAG, MCP, OpenAI, Generative AI</textarea>
 
     <label class="note">Resume</label>
     <input type="file" accept=".pdf,.doc,.docx" id="resume">
@@ -391,25 +391,21 @@ a.joblink {color:#245da0;font-size:12px;font-weight:700;}
 const $ = id => document.getElementById(id);
 
 const companies = [
-  "Accenture","TCS","Infosys","Wipro","HCLTech",
-  "Cognizant","Capgemini","LTIMindtree","Tech Mahindra",
-  "Mphasis","Deloitte","EY","PwC","KPMG","IBM",
-  "DXC Technology","CGI","NTT DATA","Fujitsu",
-  "Persistent Systems","Wells Fargo","JPMorgan Chase",
-  "Goldman Sachs","Morgan Stanley","HSBC","Barclays",
-  "Deutsche Bank","Citi","State Street","FIS","Oracle",
-  "SAP","Microsoft","Amazon","Google",
-  "Hewlett Packard Enterprise","Dell Technologies",
-  "Cisco","Red Hat","ServiceNow","Synechron",
-  "PureSoftware","Hexaware","Coforge","Birlasoft",
-  "Zensar Technologies","UST","EPAM Systems","Virtusa","Mastek"
+  "Microsoft","Amazon","Google","Wells Fargo","JPMorgan Chase",
+  "Goldman Sachs","Morgan Stanley","Barclays","HSBC","Citi",
+  "State Street","FIS","Oracle","SAP","IBM","Accenture",
+  "Deloitte","EY","PwC","KPMG","Capgemini","Cognizant",
+  "Infosys","TCS","Wipro","HCLTech","Tech Mahindra",
+  "LTIMindtree","DXC Technology","CGI","UST","EPAM","Virtusa",
+  "Mastek","ServiceNow","Red Hat","Eurofins","Fiserv","Fidelity",
+  "NatWest","PayPal","Visa","Mastercard","BlackRock","Northern Trust"
 ];
 
 const SKILLS = [
-  "oracle","pl/sql","plsql","sql","procedure",
-  "function","package","trigger","cursor","bulk collect",
-  "forall","sql tuning","sql loader","data migration",
-  "obpm","obbrn","obtf","obtr","obelcm","obcl","autosys"
+  ".net","c#","asp.net","web api","microservices","aws",
+  "docker","kubernetes","openshift","sql server","azure devops",
+  "github actions","splunk","playwright","ai agent","agentic ai",
+  "rag","mcp","openai","genai"
 ];
 
 let apps = readStore("cj_apps", []);
@@ -462,7 +458,7 @@ function renderCompanies() {
   $("companyList").innerHTML = companies.map((name,index) => `
     <div class="card">
       <div class="jobtitle">${esc(name)}</div>
-      <div class="company">Oracle / PL-SQL job opportunities</div>
+      <div class="company">.NET, cloud and AI job opportunities</div>
       <div class="actions">
         <button onclick="searchCompany(${index})">Find jobs</button>
       </div>
@@ -473,7 +469,7 @@ function renderCompanies() {
 function searchCompany(index) {
   const query =
     companies[index] +
-    " careers Oracle PL SQL Developer " +
+    " careers .NET AI software engineer " +
     $("location").value;
 
   window.open(
@@ -484,9 +480,11 @@ function searchCompany(index) {
 }
 
 function openSearch(platform) {
+  const searchTerm = $("keywords").value.trim() ||
+    "Senior .NET Developer AI Engineer";
+  const selectedLocation = $("location").value;
   const query = encodeURIComponent(
-    ($("keywords").value || "Senior PL/SQL Developer") +
-    " " + $("location").value
+    searchTerm + (selectedLocation === "All" ? "" : " " + selectedLocation)
   );
 
   const urls = {
@@ -518,22 +516,24 @@ function jobMatches(job) {
 
   const title = String(job.title || "").toLowerCase();
   const location = String(job.location || "").toLowerCase();
-  const description = String(job.description || "").toLowerCase();
 
   const keyword = $("keywords").value.toLowerCase().trim();
   const selectedLocation = $("location").value;
 
   const titleMatch =
-    /pl.?sql|oracle|database developer|sql developer|data migration|banking developer/i
-    .test(title);
+    Number(job.score) > 0 ||
+    /\.net|asp\.?net|c#|software engineer|architect|technical lead|ai engineer|genai|agentic ai|rag|mcp/i
+      .test(title);
 
   const locationMatch = selectedLocation === "All"
-    ? /bangalore|bengaluru|hyderabad/i.test(location)
+    ? true
     : selectedLocation === "Bangalore"
-      ? /bangalore|bengaluru/i.test(location)
-      : /hyderabad/i.test(location);
+      ? /bangalore|bengaluru|\bka\b/i.test(location)
+      : selectedLocation === "Chennai"
+        ? /chennai|\btn\b/i.test(location)
+        : /hyderabad|\bts\b/i.test(location);
 
-  const searchable = title + " " + description;
+  const searchable = title;
 
   const skillMatches = SKILLS.filter(skill =>
     searchable.includes(skill)
@@ -605,23 +605,29 @@ function renderJobs() {
     const url = safeUrl(job.url);
     const index = item.index;
     const saved = isSaved(job);
+    const salary = /nan/i.test(String(job.salary || ""))
+      ? "Not disclosed"
+      : job.salary || "Not disclosed";
+    const targetCompany = job.target_company
+      ? '<span class="status">Target company</span>'
+      : "";
 
     return `
       <div class="card">
 
         <div class="jobtitle">${esc(job.title)}</div>
+        ${targetCompany}
 
         <div class="company">
           ${esc(job.company)} · ${esc(job.location)}
         </div>
 
         <p class="note">
-          Salary: ${esc(job.salary || "Not disclosed")}
+          Salary: ${esc(salary)}
         </p>
 
         <div class="match">
-          ${item.result.skillMatches.length}
-          matching skill keywords
+          Match score: ${esc(job.score ?? 0)} · ${item.result.skillMatches.length} title skill matches
         </div>
 
         <p class="note">
@@ -721,10 +727,10 @@ function prepareApplication(index) {
   const profile = readStore("cj_profile", {});
 
   const name = profile.name || $("name").value || "Kolla Surendra";
-  const role = profile.role || $("role").value || "Senior Oracle PL/SQL Developer";
+  const role = profile.role || $("role").value || "Senior .NET / AI Engineer";
   const experience = profile.experience || $("experience").value || "7";
   const salary = profile.salary || $("salary").value || "18–25 LPA";
-  const places = profile.places || $("places").value || "Bangalore, Hyderabad";
+  const places = profile.places || $("places").value || "Bangalore, Chennai, Hyderabad";
   const skills = profile.skills || $("skills").value;
 
   const jobUrl = safeUrl(job.url);
@@ -737,7 +743,7 @@ function prepareApplication(index) {
 
 I am writing to express my interest in the ${job.title || role} position at ${job.company || "your organization"}.
 
-I have approximately ${experience} years of experience in Oracle SQL and PL/SQL development. My technical experience includes Oracle SQL, PL/SQL, procedures, functions, packages, triggers, cursors, performance tuning, data migration and banking technology.
+I have approximately ${experience} years of experience in software engineering. My technical experience includes .NET, C#, ASP.NET Core, Web APIs, cloud platforms, microservices and AI engineering.
 
 My key skills include:
 ${skills}
@@ -906,7 +912,7 @@ async function loadJobs() {
       "Last update: " +
       (data.updated_at || "Date not provided") +
       " · Vacancies checked: " +
-      (data.total_checked ?? "Unknown") +
+      (data.total_jobs ?? data.total_checked ?? "Unknown") +
       " · Jobs found: " + jobs.length;
 
     renderJobs();

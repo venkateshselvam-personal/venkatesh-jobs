@@ -2,9 +2,11 @@ import json
 import re
 import time
 from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 import pandas as pd
+import jobspy.linkedin as linkedin_module
 from jobspy import scrape_jobs
 
 # ==========================================
@@ -239,9 +241,58 @@ def salary_text(row):
     return "Not disclosed"
 
 
+def retry_after_seconds(value):
+    if not value:
+        return 60
+
+    try:
+        return max(0, float(value))
+    except ValueError:
+        try:
+            retry_at = parsedate_to_datetime(value)
+        except (TypeError, ValueError, OverflowError):
+            return 60
+
+        if retry_at.tzinfo is None:
+            retry_at = retry_at.replace(tzinfo=timezone.utc)
+
+        return max(
+            0,
+            (retry_at - datetime.now(timezone.utc)).total_seconds()
+        )
+
+
+def scrape_linkedin(search_term, location):
+    failure = {}
+    original_check_status = linkedin_module.check_status
+
+    def check_status_with_rate_limit(response):
+        if response.status_code in (403, 429):
+            failure["status"] = response.status_code
+            failure["retry_after"] = response.headers.get("Retry-After")
+        original_check_status(response)
+
+    linkedin_module.check_status = check_status_with_rate_limit
+
+    try:
+        jobs = scrape_jobs(
+            site_name=["linkedin"],
+            search_term=search_term,
+            location=location,
+            results_wanted=50,
+            hours_old=168,
+            country_indeed="India"
+        )
+    finally:
+        linkedin_module.check_status = original_check_status
+
+    return jobs, failure
+
+
 def collect_jobs():
 
     all_jobs = []
+    linkedin_blocked = False
 
     for location in LOCATIONS:
 
@@ -252,7 +303,7 @@ def collect_jobs():
             try:
 
                 jobs = scrape_jobs(
-                    site_name=["indeed","linkedin","naukri"],
+                    site_name=["indeed","naukri"],
                     search_term=search_term,
                     location=location,
                     results_wanted=50,
@@ -312,6 +363,60 @@ def collect_jobs():
 
             except Exception as ex:
                 print(ex)
+
+        if not linkedin_blocked:
+            linkedin_term = "Senior .NET Developer AI Engineer"
+            print(f"\nSearching LinkedIn: {linkedin_term} - {location}")
+
+            try:
+                linkedin_jobs, failure = scrape_linkedin(
+                    linkedin_term,
+                    location
+                )
+
+                if failure.get("status") == 429:
+                    delay = retry_after_seconds(failure.get("retry_after"))
+                    print(f"LinkedIn returned 429; waiting {delay:g} seconds before one retry.")
+                    time.sleep(delay)
+                    linkedin_jobs, failure = scrape_linkedin(
+                        linkedin_term,
+                        location
+                    )
+
+                if failure.get("status") in (403, 429):
+                    print(
+                        f"LinkedIn returned {failure['status']}; "
+                        "skipping LinkedIn for the rest of this run."
+                    )
+                    linkedin_blocked = True
+                elif linkedin_jobs is not None and not linkedin_jobs.empty:
+                    for _, row in linkedin_jobs.iterrows():
+                        title = clean(row.get("title"))
+                        description = clean(row.get("description"))
+                        company = clean(row.get("company"))
+                        job_url = clean(row.get("job_url"))
+
+                        if not title or not job_url or not relevant_role(
+                            title,
+                            description
+                        ):
+                            continue
+
+                        all_jobs.append({
+                            "title": title,
+                            "company": company,
+                            "location": clean(row.get("location")),
+                            "salary": salary_text(row),
+                            "source": clean(row.get("site")),
+                            "url": job_url,
+                            "score": calculate_score(title, description),
+                            "target_company": identify_target_company(company),
+                            "date_posted": clean(row.get("date_posted"))
+                        })
+
+            except Exception as ex:
+                print(f"LinkedIn search failed: {ex}")
+                linkedin_blocked = True
 
     unique_jobs = {}
 
