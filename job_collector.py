@@ -50,6 +50,7 @@ ROLE_PATTERN = re.compile(
     """,
     re.IGNORECASE | re.VERBOSE
 )
+DOTNET_DESCRIPTION_PATTERN = re.compile(r"(?:\.net|dotnet)\b", re.IGNORECASE)
 
 EXCLUDE_PATTERN = re.compile(
     r"""
@@ -141,6 +142,10 @@ def calculate_score(title, description):
             score += value
 
     return score
+
+
+def description_has_dotnet(description):
+    return bool(DOTNET_DESCRIPTION_PATTERN.search(clean(description)))
 
 
 def identify_target_company(company_name):
@@ -272,7 +277,11 @@ def collect_jobs():
                     company = clean(row.get("company"))
                     job_url = clean(row.get("job_url"))
 
-                    if not title or not job_url:
+                    if (
+                        not title
+                        or not job_url
+                        or not description_has_dotnet(description)
+                    ):
                         continue
 
                     if not relevant_role(
@@ -346,9 +355,11 @@ def collect_jobs():
                         company = clean(row.get("company"))
                         job_url = clean(row.get("job_url"))
 
-                        if not title or not job_url or not relevant_role(
-                            title,
-                            description
+                        if (
+                            not title
+                            or not job_url
+                            or not description_has_dotnet(description)
+                            or not relevant_role(title, description)
                         ):
                             continue
 
