@@ -3,7 +3,10 @@ name: Venkatesh Jobs Daily Update
 
 on:
   schedule:
-    - cron: '23 12 * * *'
+    - cron: '30 0 * * *'   # 6:00 AM IST
+    - cron: '30 6 * * *'   # 12:00 PM IST
+    - cron: '30 12 * * *'  # 6:00 PM IST
+    - cron: '30 18 * * *'   # 12:00 AM IST
 
   workflow_dispatch:
 
