@@ -3,7 +3,7 @@ name: Venkatesh Jobs Daily Update
 
 on:
   schedule:
-    - cron: '30 3 * * *'
+    - cron: '25 12 * * *'
 
   workflow_dispatch:
 
