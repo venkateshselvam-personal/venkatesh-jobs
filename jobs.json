@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12T14:53:15.732729+00:00",
-  "total_jobs": 121,
+  "updated_at": "2026-12-13T12:53:52.572432+00:00",
+  "total_jobs": 124,
   "jobs": [
     {
       "title": "Senior Staff Software Engineer",
@@ -25,14 +25,14 @@
       "date_posted": "2026-12-09"
     },
     {
-      "title": "Software Engineer 2",
-      "company": "Microsoft",
+      "title": "Engineer, Application Development 4A",
+      "company": "Genpact",
       "location": "TS, India",
       "salary": " nan - nan",
       "source": "indeed",
-      "url": "https://in.indeed.com/viewjob?jk=3f34ed8ed09513e9",
+      "url": "https://in.indeed.com/viewjob?jk=8f3e57d2d823b5a3",
       "score": 125,
-      "target_company": true,
+      "target_company": false,
       "date_posted": "2026-12-08"
     },
     {
@@ -42,17 +42,6 @@
       "salary": " nan - nan",
       "source": "indeed",
       "url": "https://in.indeed.com/viewjob?jk=892e5ebdfc400ef7",
-      "score": 125,
-      "target_company": false,
-      "date_posted": "2026-12-08"
-    },
-    {
-      "title": "Engineer, Application Development 4A",
-      "company": "Genpact",
-      "location": "TS, India",
-      "salary": " nan - nan",
-      "source": "indeed",
-      "url": "https://in.indeed.com/viewjob?jk=8f3e57d2d823b5a3",
       "score": 125,
       "target_company": false,
       "date_posted": "2026-12-08"
@@ -283,7 +272,7 @@
       "location": "KA, India",
       "salary": " nan - nan",
       "source": "indeed",
-      "url": "https://in.indeed.com/viewjob?jk=146c7b28a9490c74",
+      "url": "https://in.indeed.com/viewjob?jk=c68dcbfbe3dc044b",
       "score": 95,
       "target_company": false,
       "date_posted": "2026-12-10"
@@ -294,7 +283,7 @@
       "location": "KA, India",
       "salary": " nan - nan",
       "source": "indeed",
-      "url": "https://in.indeed.com/viewjob?jk=c68dcbfbe3dc044b",
+      "url": "https://in.indeed.com/viewjob?jk=146c7b28a9490c74",
       "score": 95,
       "target_company": false,
       "date_posted": "2026-12-10"
@@ -377,23 +366,23 @@
       "date_posted": "2026-12-09"
     },
     {
-      "title": "Senior Cloud developer",
-      "company": "Hewlett Packard Enterprise | HPE",
-      "location": "KA, India",
-      "salary": " nan - nan",
-      "source": "indeed",
-      "url": "https://in.indeed.com/viewjob?jk=ebfd74819990486b",
-      "score": 85,
-      "target_company": false,
-      "date_posted": "2026-12-10"
-    },
-    {
       "title": "Specialist Cloud Developer",
       "company": "Hewlett Packard Enterprise | HPE",
       "location": "KA, India",
       "salary": " nan - nan",
       "source": "indeed",
       "url": "https://in.indeed.com/viewjob?jk=14d92a395fdab07b",
+      "score": 85,
+      "target_company": false,
+      "date_posted": "2026-12-10"
+    },
+    {
+      "title": "Senior Cloud developer",
+      "company": "Hewlett Packard Enterprise | HPE",
+      "location": "KA, India",
+      "salary": " nan - nan",
+      "source": "indeed",
+      "url": "https://in.indeed.com/viewjob?jk=ebfd74819990486b",
       "score": 85,
       "target_company": false,
       "date_posted": "2026-12-10"
@@ -416,6 +405,17 @@
       "salary": " nan - nan",
       "source": "indeed",
       "url": "https://in.indeed.com/viewjob?jk=7bf78b3a3ed166c9",
+      "score": 85,
+      "target_company": false,
+      "date_posted": "2026-12-10"
+    },
+    {
+      "title": "Software Engineer (2-4 yrs in C#, DotNet Full Stack)",
+      "company": "Gartner",
+      "location": "TN, India",
+      "salary": " nan - nan",
+      "source": "indeed",
+      "url": "https://in.indeed.com/viewjob?jk=b74e96a3cbb63a2f",
       "score": 85,
       "target_company": false,
       "date_posted": "2026-12-10"
@@ -476,23 +476,23 @@
       "date_posted": "2026-12-11"
     },
     {
-      "title": "Staff Solution Architect",
-      "company": "OneTrust",
-      "location": "KA, India",
-      "salary": " nan - nan",
-      "source": "indeed",
-      "url": "https://in.indeed.com/viewjob?jk=ffc0ca63ce7db097",
-      "score": 80,
-      "target_company": true,
-      "date_posted": "2026-12-09"
-    },
-    {
       "title": "Senior Staff Solution Architect",
       "company": "OneTrust",
       "location": "KA, India",
       "salary": " nan - nan",
       "source": "indeed",
       "url": "https://in.indeed.com/viewjob?jk=688661b56cbba577",
+      "score": 80,
+      "target_company": true,
+      "date_posted": "2026-12-09"
+    },
+    {
+      "title": "Staff Solution Architect",
+      "company": "OneTrust",
+      "location": "KA, India",
+      "salary": " nan - nan",
+      "source": "indeed",
+      "url": "https://in.indeed.com/viewjob?jk=ffc0ca63ce7db097",
       "score": 80,
       "target_company": true,
       "date_posted": "2026-12-09"
@@ -602,7 +602,7 @@
       "location": "KA, India",
       "salary": " nan - nan",
       "source": "indeed",
-      "url": "https://in.indeed.com/viewjob?jk=5d8473adac431c5c",
+      "url": "https://in.indeed.com/viewjob?jk=f58a55b233ad73ea",
       "score": 75,
       "target_company": false,
       "date_posted": "2026-12-11"
@@ -613,7 +613,7 @@
       "location": "KA, India",
       "salary": " nan - nan",
       "source": "indeed",
-      "url": "https://in.indeed.com/viewjob?jk=f58a55b233ad73ea",
+      "url": "https://in.indeed.com/viewjob?jk=5d8473adac431c5c",
       "score": 75,
       "target_company": false,
       "date_posted": "2026-12-11"
@@ -782,6 +782,17 @@
       "score": 65,
       "target_company": true,
       "date_posted": "2026-12-11"
+    },
+    {
+      "title": "Agentic AI Engineer",
+      "company": "Haleon",
+      "location": "KA, India",
+      "salary": " nan - nan",
+      "source": "indeed",
+      "url": "https://in.indeed.com/viewjob?jk=4d4441e54ea54c26",
+      "score": 65,
+      "target_company": false,
+      "date_posted": "2026-12-13"
     },
     {
       "title": "Dotnet Developer",
@@ -982,6 +993,17 @@
       "date_posted": "2026-12-10"
     },
     {
+      "title": "Senior Software Engineer",
+      "company": "LUMILENS",
+      "location": "KA, India",
+      "salary": " nan - nan",
+      "source": "indeed",
+      "url": "https://in.indeed.com/viewjob?jk=da39223a74fe8af9",
+      "score": 58,
+      "target_company": false,
+      "date_posted": "2026-12-10"
+    },
+    {
       "title": "Intelligent Automation Developer/ RPA Developer",
       "company": "Avature",
       "location": "TN, India",
@@ -1092,6 +1114,17 @@
       "date_posted": "2026-12-09"
     },
     {
+      "title": "Technical Lead",
+      "company": "HCLTech",
+      "location": "KA, India",
+      "salary": " nan - nan",
+      "source": "indeed",
+      "url": "https://in.indeed.com/viewjob?jk=155906ea70730d2e",
+      "score": 47,
+      "target_company": true,
+      "date_posted": "2026-12-08"
+    },
+    {
       "title": "Senior Platform Engineer",
       "company": "FinMo",
       "location": "KA, India",
@@ -1191,17 +1224,6 @@
       "date_posted": "2026-12-11"
     },
     {
-      "title": "Power BI Model Developer",
-      "company": "CGI",
-      "location": "KA, India",
-      "salary": " nan - nan",
-      "source": "indeed",
-      "url": "https://in.indeed.com/viewjob?jk=c8731660efd3994d",
-      "score": 42,
-      "target_company": true,
-      "date_posted": "2026-12-11"
-    },
-    {
       "title": "Lead Software Engineer",
       "company": "Société Générale",
       "location": "KA, India",
@@ -1279,15 +1301,26 @@
       "date_posted": "2026-12-09"
     },
     {
+      "title": "Developer, Backend CPQ NM",
+      "company": "AGCO Corporation",
+      "location": "KA, India",
+      "salary": " nan - nan",
+      "source": "indeed",
+      "url": "https://in.indeed.com/viewjob?jk=2a5655fc49119332",
+      "score": 28,
+      "target_company": false,
+      "date_posted": "2026-12-11"
+    },
+    {
       "title": "Senior Developer",
       "company": "HCLTech",
       "location": "TN, India",
       "salary": " nan - nan",
       "source": "indeed",
-      "url": "https://in.indeed.com/viewjob?jk=8e76d8c40feb2603",
+      "url": "https://in.indeed.com/viewjob?jk=2f7627c691672302",
       "score": 20,
       "target_company": true,
-      "date_posted": "2026-12-10"
+      "date_posted": "2026-12-11"
     },
     {
       "title": "Senior Developer",
