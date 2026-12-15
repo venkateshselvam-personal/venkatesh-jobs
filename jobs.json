@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T10:22:25.797560+00:00",
-  "total_jobs": 111,
+  "updated_at": "2026-12-15T14:29:52.300450+00:00",
+  "total_jobs": 118,
   "jobs": [
     {
       "title": "Senior Staff Software Engineer",
@@ -25,37 +25,37 @@
       "date_posted": "2026-12-09"
     },
     {
-      "title": "Sr. Engineer, Application Development 4B",
-      "company": "Genpact",
-      "location": "TS, India",
-      "salary": "Not disclosed",
-      "source": "indeed",
-      "url": "https://in.indeed.com/viewjob?jk=892e5ebdfc400ef7",
-      "score": 125,
-      "target_company": false,
-      "date_posted": "2026-12-08"
-    },
-    {
-      "title": "Engineer, Application Development 4A",
-      "company": "Genpact",
-      "location": "TS, India",
+      "title": "Director | Azure | Bengaluru | Engineering | Platform Development & Integration",
+      "company": "Deloitte",
+      "location": "KA, India",
       "salary": " nan - nan",
       "source": "indeed",
-      "url": "https://in.indeed.com/viewjob?jk=8f3e57d2d823b5a3",
-      "score": 125,
-      "target_company": false,
-      "date_posted": "2026-12-08"
+      "url": "https://in.indeed.com/viewjob?jk=74f07740ba1ca58b",
+      "score": 130,
+      "target_company": true,
+      "date_posted": "2026-12-15"
     },
     {
-      "title": "Sr. Engineer, Application Development 4B",
-      "company": "Genpact",
-      "location": "TS, India",
+      "title": "Software Engineer",
+      "company": "Microsoft",
+      "location": "KA, India",
       "salary": " nan - nan",
       "source": "indeed",
-      "url": "https://in.indeed.com/viewjob?jk=b35c4a8f96108436",
+      "url": "https://in.indeed.com/viewjob?jk=e50e5e9037305bba",
+      "score": 125,
+      "target_company": true,
+      "date_posted": "2026-12-15"
+    },
+    {
+      "title": "Modernization Solution Architect",
+      "company": "Avature",
+      "location": "KA, India",
+      "salary": " nan - nan",
+      "source": "indeed",
+      "url": "https://in.indeed.com/viewjob?jk=e516c241308732f7",
       "score": 125,
       "target_company": false,
-      "date_posted": "2026-12-08"
+      "date_posted": "2026-12-15"
     },
     {
       "title": "Staff Software Engineer - Windows",
@@ -168,6 +168,17 @@
       "date_posted": "2026-12-11"
     },
     {
+      "title": "Senior Software Engineer",
+      "company": "Caterpillar",
+      "location": "TN, India",
+      "salary": " nan - nan",
+      "source": "indeed",
+      "url": "https://in.indeed.com/viewjob?jk=1f585aa6e26f2880",
+      "score": 103,
+      "target_company": false,
+      "date_posted": "2026-12-15"
+    },
+    {
       "title": "Staff Software Engineer - AI",
       "company": "GE Vernova",
       "location": "TS, India",
@@ -188,6 +199,17 @@
       "score": 100,
       "target_company": true,
       "date_posted": "2026-12-09"
+    },
+    {
+      "title": "Software Engineer Application Developer",
+      "company": "Avature",
+      "location": "KA, India",
+      "salary": " nan - nan",
+      "source": "indeed",
+      "url": "https://in.indeed.com/viewjob?jk=68d97cd1f5a5758d",
+      "score": 100,
+      "target_company": false,
+      "date_posted": "2026-12-15"
     },
     {
       "title": "Senior Software Engineer",
@@ -278,6 +300,17 @@
       "date_posted": "2026-12-10"
     },
     {
+      "title": "Senior Microsoft Dynamics 365 CRM Developer",
+      "company": "Avature",
+      "location": "KA, India",
+      "salary": " nan - nan",
+      "source": "indeed",
+      "url": "https://in.indeed.com/viewjob?jk=897cc84b0d3e272f",
+      "score": 95,
+      "target_company": false,
+      "date_posted": "2026-12-15"
+    },
+    {
       "title": "Sr. Engineer Cloud Developer",
       "company": "Hewlett Packard Enterprise | HPE",
       "location": "KA, India",
@@ -294,7 +327,7 @@
       "location": "KA, India",
       "salary": " nan - nan",
       "source": "indeed",
-      "url": "https://in.indeed.com/viewjob?jk=146c7b28a9490c74",
+      "url": "https://in.indeed.com/viewjob?jk=c68dcbfbe3dc044b",
       "score": 95,
       "target_company": false,
       "date_posted": "2026-12-10"
@@ -305,10 +338,21 @@
       "location": "KA, India",
       "salary": " nan - nan",
       "source": "indeed",
-      "url": "https://in.indeed.com/viewjob?jk=c68dcbfbe3dc044b",
+      "url": "https://in.indeed.com/viewjob?jk=146c7b28a9490c74",
       "score": 95,
       "target_company": false,
       "date_posted": "2026-12-10"
+    },
+    {
+      "title": "Application Modernization Solution Architect",
+      "company": "Avature",
+      "location": "KA, India",
+      "salary": " nan - nan",
+      "source": "indeed",
+      "url": "https://in.indeed.com/viewjob?jk=a4aa0c301daa6d1e",
+      "score": 95,
+      "target_company": false,
+      "date_posted": "2026-12-15"
     },
     {
       "title": "Software Engineer III (Azure Integration)",
@@ -344,15 +388,15 @@
       "date_posted": "2026-12-08"
     },
     {
-      "title": "Advanced Engineer ,Machine Learning",
-      "company": "Harman",
-      "location": "KA, India",
+      "title": "AI Senior Developer – For Chennai location",
+      "company": "COGNET",
+      "location": "TN, India",
       "salary": " nan - nan",
       "source": "indeed",
-      "url": "https://in.indeed.com/viewjob?jk=ffcb16310a18706d",
-      "score": 93,
+      "url": "https://in.indeed.com/viewjob?jk=d13fdc8d4a481b30",
+      "score": 90,
       "target_company": false,
-      "date_posted": "2026-12-08"
+      "date_posted": "2026-12-15"
     },
     {
       "title": "Assistant Vice President - .Net Fullstack",
@@ -375,6 +419,17 @@
       "score": 90,
       "target_company": false,
       "date_posted": "2026-12-14"
+    },
+    {
+      "title": "Senior SE - SDET",
+      "company": "OneTrust",
+      "location": "KA, India",
+      "salary": " nan - nan",
+      "source": "indeed",
+      "url": "https://in.indeed.com/viewjob?jk=195dd2636b1e2a4e",
+      "score": 85,
+      "target_company": true,
+      "date_posted": "2026-12-15"
     },
     {
       "title": "Senior Manager, SE - Posture Management",
@@ -404,7 +459,7 @@
       "location": "KA, India",
       "salary": " nan - nan",
       "source": "indeed",
-      "url": "https://in.indeed.com/viewjob?jk=ebfd74819990486b",
+      "url": "https://in.indeed.com/viewjob?jk=7bf78b3a3ed166c9",
       "score": 85,
       "target_company": false,
       "date_posted": "2026-12-10"
@@ -432,15 +487,48 @@
       "date_posted": "2026-12-10"
     },
     {
+      "title": "Application Services Technical Delivery Manager",
+      "company": "Avature",
+      "location": "KA, India",
+      "salary": " nan - nan",
+      "source": "indeed",
+      "url": "https://in.indeed.com/viewjob?jk=ed81c4d940423055",
+      "score": 85,
+      "target_company": false,
+      "date_posted": "2026-12-15"
+    },
+    {
       "title": "Senior Cloud developer",
       "company": "Hewlett Packard Enterprise | HPE",
       "location": "KA, India",
       "salary": " nan - nan",
       "source": "indeed",
-      "url": "https://in.indeed.com/viewjob?jk=7bf78b3a3ed166c9",
+      "url": "https://in.indeed.com/viewjob?jk=ebfd74819990486b",
       "score": 85,
       "target_company": false,
       "date_posted": "2026-12-10"
+    },
+    {
+      "title": "Application Services Technical Delivery Manager",
+      "company": "Avature",
+      "location": "KA, India",
+      "salary": " nan - nan",
+      "source": "indeed",
+      "url": "https://in.indeed.com/viewjob?jk=beaa4753382db736",
+      "score": 85,
+      "target_company": false,
+      "date_posted": "2026-12-15"
+    },
+    {
+      "title": "Sr Engineer, Software Dev",
+      "company": "LPL Financial Global Capability Center",
+      "location": "TS, India",
+      "salary": " nan - nan",
+      "source": "indeed",
+      "url": "https://in.indeed.com/viewjob?jk=1ada95af839da8e6",
+      "score": 85,
+      "target_company": false,
+      "date_posted": "2026-12-15"
     },
     {
       "title": "Engineering Lead",
@@ -498,23 +586,23 @@
       "date_posted": "2026-12-11"
     },
     {
-      "title": "Senior Staff Solution Architect",
-      "company": "OneTrust",
-      "location": "KA, India",
-      "salary": " nan - nan",
-      "source": "indeed",
-      "url": "https://in.indeed.com/viewjob?jk=688661b56cbba577",
-      "score": 80,
-      "target_company": true,
-      "date_posted": "2026-12-09"
-    },
-    {
       "title": "Staff Solution Architect",
       "company": "OneTrust",
       "location": "KA, India",
       "salary": " nan - nan",
       "source": "indeed",
       "url": "https://in.indeed.com/viewjob?jk=ffc0ca63ce7db097",
+      "score": 80,
+      "target_company": true,
+      "date_posted": "2026-12-09"
+    },
+    {
+      "title": "Senior Staff Solution Architect",
+      "company": "OneTrust",
+      "location": "KA, India",
+      "salary": " nan - nan",
+      "source": "indeed",
+      "url": "https://in.indeed.com/viewjob?jk=688661b56cbba577",
       "score": 80,
       "target_company": true,
       "date_posted": "2026-12-09"
@@ -663,17 +751,6 @@
       "date_posted": "2026-12-15"
     },
     {
-      "title": "Senior Developer, Applications",
-      "company": "Axiom Solutions International, Inc.",
-      "location": "TN, India",
-      "salary": " nan - nan",
-      "source": "indeed",
-      "url": "https://in.indeed.com/viewjob?jk=48f0cbf3c51e6f15",
-      "score": 73,
-      "target_company": false,
-      "date_posted": "2026-12-14"
-    },
-    {
       "title": "Lead Engineer - Design & Development - C#",
       "company": "Siemens Healthineers",
       "location": "KA, India",
@@ -696,6 +773,17 @@
       "date_posted": "2026-12-10"
     },
     {
+      "title": "Senior Staff Site Reliability Engineer",
+      "company": "ServiceTitan",
+      "location": "KA, India",
+      "salary": " nan - nan",
+      "source": "indeed",
+      "url": "https://in.indeed.com/viewjob?jk=9fd8b30cdf7597e2",
+      "score": 68,
+      "target_company": false,
+      "date_posted": "2026-12-15"
+    },
+    {
       "title": "Senior Platform & AI Enablement Engineer",
       "company": "Ntech IT Solutions Private Limited",
       "location": "TS, India",
@@ -705,6 +793,17 @@
       "score": 68,
       "target_company": false,
       "date_posted": "2026-12-11"
+    },
+    {
+      "title": "Lead Application Support Analyst (.NET / .NET Core / AMS / DevOps)",
+      "company": "Avature",
+      "location": "KA, India",
+      "salary": " nan - nan",
+      "source": "indeed",
+      "url": "https://in.indeed.com/viewjob?jk=d88c71552094089c",
+      "score": 67,
+      "target_company": false,
+      "date_posted": "2026-12-15"
     },
     {
       "title": "DotNet SDET",
@@ -817,6 +916,17 @@
       "date_posted": "2026-12-09"
     },
     {
+      "title": "Grafana Expert",
+      "company": "international seaport dredging pvt ltd",
+      "location": "TN, India",
+      "salary": " nan - nan",
+      "source": "indeed",
+      "url": "https://in.indeed.com/viewjob?jk=e5b6e5d1a6034cb4",
+      "score": 61,
+      "target_company": false,
+      "date_posted": "2026-12-15"
+    },
+    {
       "title": "Digital AIH-38 Manager",
       "company": "EY",
       "location": "KA, India",
@@ -859,17 +969,6 @@
       "score": 60,
       "target_company": false,
       "date_posted": "2026-12-12"
-    },
-    {
-      "title": "Platform Software Senior Engineer",
-      "company": "AMETEK",
-      "location": "KA, India",
-      "salary": " nan - nan",
-      "source": "indeed",
-      "url": "https://in.indeed.com/viewjob?jk=21fbbec46fdd80be",
-      "score": 60,
-      "target_company": false,
-      "date_posted": "2026-12-10"
     },
     {
       "title": "Senior Software Engineer",
@@ -916,17 +1015,6 @@
       "date_posted": "2026-12-08"
     },
     {
-      "title": "Software Engineer - I",
-      "company": "Ansira",
-      "location": "KA, India",
-      "salary": " nan - nan",
-      "source": "indeed",
-      "url": "https://in.indeed.com/viewjob?jk=da9d9d05424c4e30",
-      "score": 57,
-      "target_company": false,
-      "date_posted": "2026-12-15"
-    },
-    {
       "title": "Manager Product Development",
       "company": "BMC Software",
       "location": "KA, India",
@@ -936,6 +1024,17 @@
       "score": 57,
       "target_company": false,
       "date_posted": "2026-12-10"
+    },
+    {
+      "title": "Software Engineer - I",
+      "company": "Ansira",
+      "location": "KA, India",
+      "salary": " nan - nan",
+      "source": "indeed",
+      "url": "https://in.indeed.com/viewjob?jk=da9d9d05424c4e30",
+      "score": 57,
+      "target_company": false,
+      "date_posted": "2026-12-15"
     },
     {
       "title": "Senior Fullstack Developer",
@@ -958,6 +1057,17 @@
       "score": 55,
       "target_company": true,
       "date_posted": "2026-12-11"
+    },
+    {
+      "title": "Senior Technical Lead",
+      "company": "HCLTech",
+      "location": "KA, India",
+      "salary": " nan - nan",
+      "source": "indeed",
+      "url": "https://in.indeed.com/viewjob?jk=4e030dfbead54988",
+      "score": 55,
+      "target_company": true,
+      "date_posted": "2026-12-15"
     },
     {
       "title": "Senior Team Lead – IT Application Support",
@@ -1125,17 +1235,6 @@
       "date_posted": "2026-12-11"
     },
     {
-      "title": "Software Engineer with .Net, React, Azure and AI",
-      "company": "Optum",
-      "location": "KA, India",
-      "salary": " nan - nan",
-      "source": "indeed",
-      "url": "https://in.indeed.com/viewjob?jk=2f7ed5a9da9c0f27",
-      "score": 32,
-      "target_company": false,
-      "date_posted": "2026-12-11"
-    },
-    {
       "title": "Applications Development - Assistant Vice President",
       "company": "Citi",
       "location": "TN, India",
@@ -1156,17 +1255,6 @@
       "score": 30,
       "target_company": false,
       "date_posted": "2026-12-14"
-    },
-    {
-      "title": "Developer, Backend CPQ NM",
-      "company": "AGCO Corporation",
-      "location": "KA, India",
-      "salary": " nan - nan",
-      "source": "indeed",
-      "url": "https://in.indeed.com/viewjob?jk=2a5655fc49119332",
-      "score": 28,
-      "target_company": false,
-      "date_posted": "2026-12-11"
     },
     {
       "title": "Senior Developer",
@@ -1211,17 +1299,6 @@
       "score": 20,
       "target_company": true,
       "date_posted": "2026-12-09"
-    },
-    {
-      "title": "Dot Net Developer",
-      "company": "Tectoro Consulting Private Limited",
-      "location": "TS, India",
-      "salary": " nan - nan",
-      "source": "indeed",
-      "url": "https://in.indeed.com/viewjob?jk=70c0b0e7d8425e75",
-      "score": 20,
-      "target_company": false,
-      "date_posted": "2026-12-10"
     }
   ]
 }
