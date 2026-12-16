@@ -1,532 +1,802 @@
-
 <!DOCTYPE html>
 <html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#173c72">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="apple-mobile-web-app-title" content="Venkatesh Jobs">
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="icon.svg" type="image/svg+xml">
-<title>Venkatesh Jobs</title>
 
-<style>
-:root {
-  --navy:#173c72;
-  --blue:#245da0;
-  --ink:#14233b;
-  --muted:#68778d;
-  --bg:#f4f7fb;
-  --line:#e3e9f1;
-  --green:#16834a;
-}
-* { box-sizing:border-box; }
-body {
-  margin:0;
-  background:var(--bg);
-  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
-  color:var(--ink);
-}
-header {
-  background:linear-gradient(135deg,var(--navy),var(--blue));
-  color:white;
-  padding:22px 18px 26px;
-  border-radius:0 0 24px 24px;
-}
-.brand {display:flex;align-items:center;gap:12px;}
-.logo {
-  width:46px;height:46px;border-radius:14px;
-  background:white;color:var(--navy);
-  display:flex;flex-direction:column;align-items:center;justify-content:center;
-  line-height:1;
-}
-.logo-main {font-size:20px;font-weight:800;}
-.logo-sub {font-size:9px;font-weight:700;text-transform:lowercase;margin-top:2px;}
-h1 {font-size:21px;margin:0;}
-.sub {font-size:12px;opacity:.82;margin-top:3px;}
-.hello {font-size:13px;color:#dce8f8;margin-top:22px;}
-main {padding:16px;max-width:760px;margin:auto;}
-.hero,.stat,.card {
-  background:white;
-  border:1px solid var(--line);
-  border-radius:15px;
-}
-.hero {padding:16px;box-shadow:0 6px 22px #18385d0b;}
-.eyebrow {
-  font-size:11px;color:var(--muted);
-  font-weight:700;letter-spacing:.08em;
-}
-.role {font-size:21px;font-weight:800;margin:7px 0;}
-.chips {display:flex;flex-wrap:wrap;gap:7px;}
-.chip {
-  font-size:11px;background:#edf3fb;
-  color:#244b7d;padding:6px 9px;border-radius:20px;
-}
-.stats {
-  display:grid;grid-template-columns:repeat(2,1fr);
-  gap:10px;margin:13px 0;
-}
-.stat {padding:14px;}
-.source-stat {display:flex;align-items:center;gap:12px;}
-.source-logo {
-  width:74px;height:44px;flex:0 0 74px;border-radius:6px;
-  object-fit:contain;background:white;
-}
-.source-logo.linkedin {width:44px;flex-basis:44px;}
-.source-icon {
-  width:38px;height:38px;flex:0 0 38px;border-radius:8px;
-  display:grid;place-items:center;font-size:16px;font-weight:800;
-}
-.source-icon.other {background:#edf2f8;color:#35506f;}
-.source-details {min-width:0;}
-.platform-brand {display:flex;align-items:center;gap:12px;min-height:44px;}
-.platform-logo {width:74px;height:44px;object-fit:contain;background:white;}
-.platform-logo.linkedin {width:44px;}
-.num {font-size:25px;font-weight:800;}
-.small {font-size:11px;color:var(--muted);margin-top:3px;}
-h2 {font-size:16px;margin:22px 0 10px;}
-.card {padding:14px;margin:9px 0;}
-.jobtitle {font-size:14px;font-weight:750;}
-.company {font-size:12px;color:var(--muted);margin-top:4px;}
-.match {font-size:11px;font-weight:700;color:var(--green);margin-top:7px;}
-.actions {display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;}
-button,.btn {
-  border:0;border-radius:10px;padding:10px 12px;
-  font-weight:700;font-size:12px;
-  background:var(--navy);color:white;cursor:pointer;
-}
-button.secondary {background:#edf2f8;color:#23456f;}
-button:disabled {opacity:.5;cursor:not-allowed;}
-.bar {display:flex;gap:8px;flex-wrap:wrap;}
-.bar button {flex:1;}
-.note {font-size:11px;line-height:1.5;color:var(--muted);}
-input,select,textarea {
-  width:100%;padding:12px;border:1px solid var(--line);
-  border-radius:11px;background:white;font:inherit;
-  margin:7px 0;color:var(--ink);
-}
-textarea {resize:vertical;line-height:1.5;}
-.tabs {
-  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));
-  gap:7px;margin:16px 0;
-}
-.tabs button {background:#e7edf5;color:#35506f;}
-.tabs button.active {background:var(--navy);color:white;}
-.hidden {display:none!important;}
-footer {
-  text-align:center;color:var(--muted);
-  font-size:10px;padding:22px;
-}
-.status {
-  display:inline-block;font-size:10px;font-weight:700;
-  padding:5px 8px;border-radius:20px;
-  background:#edf3fb;color:#244b7d;
-}
-.empty {
-  text-align:center;padding:20px;color:var(--muted);
-  background:white;border:1px dashed var(--line);
-  border-radius:15px;font-size:12px;line-height:1.6;
-}
-a.joblink {color:#245da0;font-size:12px;font-weight:700;}
-.section-heading {
-  display:flex;justify-content:space-between;
-  align-items:center;gap:8px;
-}
-.section-heading h2 {margin-bottom:10px;}
-.prep-heading {margin-top:0;}
-.prep-box {
-  border:1px solid #cbd9eb;
-  background:#f8fbff;
-}
-.resume-preview {
-  width:100%;height:min(70vh,780px);margin-top:14px;
-  border:1px solid var(--line);border-radius:8px;background:white;
-}
-.success-note {color:var(--green);font-weight:700;}
-</style>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#173c72">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Venkatesh Jobs">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <title>Venkatesh Jobs</title>
+
+  <style>
+    :root {
+      --navy: #173c72;
+      --blue: #245da0;
+      --ink: #14233b;
+      --muted: #68778d;
+      --bg: #f4f7fb;
+      --line: #e3e9f1;
+      --green: #16834a;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--ink);
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--navy), var(--blue));
+      color: white;
+      padding: 22px 18px 26px;
+      border-radius: 0 0 24px 24px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo {
+      width: 46px;
+      height: 46px;
+      border-radius: 14px;
+      background: white;
+      color: var(--navy);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      line-height: 1;
+    }
+
+    .logo-main {
+      font-size: 20px;
+      font-weight: 800;
+    }
+
+    .logo-sub {
+      font-size: 9px;
+      font-weight: 700;
+      text-transform: lowercase;
+      margin-top: 2px;
+    }
+
+    h1 {
+      font-size: 21px;
+      margin: 0;
+    }
+
+    .sub {
+      font-size: 12px;
+      opacity: .82;
+      margin-top: 3px;
+    }
+
+    .hello {
+      font-size: 13px;
+      color: #dce8f8;
+      margin-top: 22px;
+    }
+
+    main {
+      padding: 16px;
+      max-width: 760px;
+      margin: auto;
+    }
+
+    .hero,
+    .stat,
+    .card {
+      background: white;
+      border: 1px solid var(--line);
+      border-radius: 15px;
+    }
+
+    .hero {
+      padding: 16px;
+      box-shadow: 0 6px 22px #18385d0b;
+    }
+
+    .eyebrow {
+      font-size: 11px;
+      color: var(--muted);
+      font-weight: 700;
+      letter-spacing: .08em;
+    }
+
+    .role {
+      font-size: 21px;
+      font-weight: 800;
+      margin: 7px 0;
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .chip {
+      font-size: 11px;
+      background: #edf3fb;
+      color: #244b7d;
+      padding: 6px 9px;
+      border-radius: 20px;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin: 13px 0;
+    }
+
+    .stat {
+      padding: 14px;
+    }
+
+    .source-stat {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .source-logo {
+      width: 74px;
+      height: 44px;
+      flex: 0 0 74px;
+      border-radius: 6px;
+      object-fit: contain;
+      background: white;
+    }
+
+    .source-logo.linkedin {
+      width: 44px;
+      flex-basis: 44px;
+    }
+
+    .source-icon {
+      width: 38px;
+      height: 38px;
+      flex: 0 0 38px;
+      border-radius: 8px;
+      display: grid;
+      place-items: center;
+      font-size: 16px;
+      font-weight: 800;
+    }
+
+    .source-icon.other {
+      background: #edf2f8;
+      color: #35506f;
+    }
+
+    .source-details {
+      min-width: 0;
+    }
+
+    .platform-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-height: 44px;
+    }
+
+    .platform-logo {
+      width: 74px;
+      height: 44px;
+      object-fit: contain;
+      background: white;
+    }
+
+    .platform-logo.linkedin {
+      width: 44px;
+    }
+
+    .num {
+      font-size: 25px;
+      font-weight: 800;
+    }
+
+    .small {
+      font-size: 11px;
+      color: var(--muted);
+      margin-top: 3px;
+    }
+
+    h2 {
+      font-size: 16px;
+      margin: 22px 0 10px;
+    }
+
+    .card {
+      padding: 14px;
+      margin: 9px 0;
+    }
+
+    .jobtitle {
+      font-size: 14px;
+      font-weight: 750;
+    }
+
+    .company {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    .match {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--green);
+      margin-top: 7px;
+    }
+
+    .actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 12px;
+    }
+
+    button,
+    .btn {
+      border: 0;
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-weight: 700;
+      font-size: 12px;
+      background: var(--navy);
+      color: white;
+      cursor: pointer;
+    }
+
+    button.secondary {
+      background: #edf2f8;
+      color: #23456f;
+    }
+
+    button:disabled {
+      opacity: .5;
+      cursor: not-allowed;
+    }
+
+    .bar {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .bar button {
+      flex: 1;
+    }
+
+    .note {
+      font-size: 11px;
+      line-height: 1.5;
+      color: var(--muted);
+    }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid var(--line);
+      border-radius: 11px;
+      background: white;
+      font: inherit;
+      margin: 7px 0;
+      color: var(--ink);
+    }
+
+    textarea {
+      resize: vertical;
+      line-height: 1.5;
+    }
+
+    .tabs {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 7px;
+      margin: 16px 0;
+    }
+
+    .tabs button {
+      background: #e7edf5;
+      color: #35506f;
+    }
+
+    .tabs button.active {
+      background: var(--navy);
+      color: white;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 10px;
+      padding: 22px;
+    }
+
+    .status {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 5px 8px;
+      border-radius: 20px;
+      background: #edf3fb;
+      color: #244b7d;
+    }
+
+    .empty {
+      text-align: center;
+      padding: 20px;
+      color: var(--muted);
+      background: white;
+      border: 1px dashed var(--line);
+      border-radius: 15px;
+      font-size: 12px;
+      line-height: 1.6;
+    }
+
+    a.joblink {
+      color: #245da0;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .section-heading {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section-heading h2 {
+      margin-bottom: 10px;
+    }
+
+    .prep-heading {
+      margin-top: 0;
+    }
+
+    .prep-box {
+      border: 1px solid #cbd9eb;
+      background: #f8fbff;
+    }
+
+    .resume-preview {
+      width: 100%;
+      height: min(70vh, 780px);
+      margin-top: 14px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: white;
+    }
+
+    .success-note {
+      color: var(--green);
+      font-weight: 700;
+    }
+  </style>
 </head>
 
 <body>
 
-<header>
-  <div class="brand">
-    <div class="logo"><span class="logo-main">VS</span><span class="logo-sub">jobs</span></div>
-    <div>
-      <h1>Venkatesh Selvam Jobs</h1>
-      <div class="sub">Your personal job search assistant</div>
+  <header>
+    <div class="brand">
+      <div class="logo"><span class="logo-main">VS</span><span class="logo-sub">jobs</span></div>
+      <div>
+        <h1>Venkatesh Selvam Jobs</h1>
+        <div class="sub">Your personal job search assistant</div>
+      </div>
     </div>
-  </div>
-  <div class="hello">YOUR PERSONAL JOB SEARCH WORKSPACE</div>
-</header>
+    <div class="hello">YOUR PERSONAL JOB SEARCH WORKSPACE</div>
+  </header>
 
-<main>
+  <main>
 
-<section class="hero">
-  <div class="eyebrow">TARGET ROLE</div>
-  <div class="role">Senior .NET, Cloud &amp; AI Engineering</div>
-  <div class="chips">
-    <span class="chip">11 Years Experience</span>
-    <span class="chip">Bangalore</span>
-    <span class="chip">Chennai</span>
-    <span class="chip">Hyderabad</span>
-  </div>
-  <p class="note">
-    Your job preferences are configured using your resume details.
-  </p>
-</section>
+    <section class="hero">
+      <div class="eyebrow">TARGET ROLE</div>
+      <div class="role">Senior .NET, Cloud &amp; AI Engineering</div>
+      <div class="chips">
+        <span class="chip">11 Years Experience</span>
+        <span class="chip">Bangalore</span>
+        <span class="chip">Chennai</span>
+        <span class="chip">Hyderabad</span>
+      </div>
+      <p class="note">
+        Your job preferences are configured using your resume details.
+      </p>
+    </section>
 
-<section class="stats">
-  <div class="stat">
-    <div class="num" id="savedCount">0</div>
-    <div class="small">Saved jobs</div>
-  </div>
-  <div class="stat">
-    <div class="num" id="appliedCount">0</div>
-    <div class="small">Applications tracked</div>
-  </div>
-</section>
+    <section class="stats">
+      <div class="stat">
+        <div class="num" id="savedCount">0</div>
+        <div class="small">Saved jobs</div>
+      </div>
+      <div class="stat">
+        <div class="num" id="appliedCount">0</div>
+        <div class="small">Applications tracked</div>
+      </div>
+    </section>
 
-<div class="tabs">
-  <button class="active" data-tab="discover">Discover</button>
-  <button data-tab="tracker">My tracker</button>
-  <button data-tab="resume">Resume</button>
-  <button data-tab="profile">Profile</button>
-</div>
-
-<section id="summary">
-
-  <h2>Jobs by source</h2>
-  <p class="note" id="summaryUpdated">Waiting for the job feed...</p>
-  <div class="stats" id="sourceSummary">
-    <div class="empty">Loading source counts...</div>
-  </div>
-
-</section>
-
-<section id="discover">
-
-  <h2>Find matching jobs</h2>
-
-  <input id="keywords"
-    value=""
-    placeholder="Filter by job title or keyword">
-
-  <select id="location">
-    <option value="All">All preferred locations</option>
-    <option value="Bangalore">Bangalore</option>
-    <option value="Chennai">Chennai</option>
-    <option value="Hyderabad">Hyderabad</option>
-  </select>
-
-  <select id="source" aria-label="Filter jobs by source">
-    <option value="All">All job sources</option>
-  </select>
-
-  <div class="bar">
-    <button onclick="searchLinks()">Search job platforms</button>
-    <button class="secondary" onclick="loadJobs()">Refresh jobs</button>
-  </div>
-
-  <div class="section-heading">
-    <h2>Matching jobs</h2>
-    <span class="status" id="jobCount">0 jobs</span>
-  </div>
-
-  <p class="note" id="feedStatus">Checking job feed...</p>
-
-  <div id="jobList">
-    <div class="empty">Loading matching jobs...</div>
-  </div>
-
-  <!-- APPLICATION PREPARATION PANEL -->
-  <section id="applicationPrep" class="card prep-box hidden">
-
-    <h2 class="prep-heading">Prepare your application</h2>
-
-    <div class="jobtitle" id="prepJobTitle"></div>
-    <div class="company" id="prepCompany"></div>
-
-    <p class="note">
-      Review this application email and make any changes before sending.
-    </p>
-
-    <label class="note">Application email</label>
-    <textarea id="applicationEmail" rows="14"></textarea>
-
-    <div class="actions">
-      <button onclick="copyApplicationEmail()">Copy email</button>
-
-      <button class="secondary" onclick="openGmailDraft()">
-        Open Gmail draft
-      </button>
-
-      <button class="secondary" onclick="openPreparedJob()">
-        Open job application
-      </button>
+    <div class="tabs">
+      <button class="active" data-tab="discover">Discover</button>
+      <button data-tab="tracker">My tracker</button>
+      <button data-tab="Portals">Job portals</button>
+      <button data-tab="resume">Resume</button>
+      <button data-tab="profile">Profile</button>
     </div>
 
-    <div class="actions">
-      <button onclick="markPreparedAsApplied()">
-        Mark as Applied
-      </button>
+    <section id="summary">
 
-      <button class="secondary" onclick="closeApplicationPrep()">
-        Close
-      </button>
-    </div>
+      <h2>Jobs by source</h2>
+      <p class="note" id="summaryUpdated">Waiting for the job feed...</p>
+      <div class="stats" id="sourceSummary">
+        <div class="empty">Loading source counts...</div>
+      </div>
 
-    <p class="note" id="prepMessage">
-      No application has been submitted. Review and submit it yourself.
-    </p>
+    </section>
 
-  </section>
+    <section id="discover">
 
-  <h2>Saved jobs</h2>
-  <div id="savedJobs"></div>
+      <h2>Find matching jobs</h2>
 
-  <h2>Preferred job platforms</h2>
+      <input id="keywords" value="" placeholder="Filter by job title or keyword">
 
-  <div class="card">
-    <div class="platform-brand">
-      <img class="platform-logo" src="./sources/logo/Naukri%20Logo%20Vector%20Download%20_%20Logowik.jpg" alt="">
-      <div class="jobtitle">Naukri</div>
-    </div>
-    <div class="company">.NET, cloud and AI engineering roles</div>
-    <div class="actions">
-      <button onclick="openSearch('naukri')">Open Naukri</button>
-    </div>
-  </div>
+      <select id="location">
+        <option value="All">All preferred locations</option>
+        <option value="Bangalore">Bangalore</option>
+        <option value="Chennai">Chennai</option>
+        <option value="Hyderabad">Hyderabad</option>
+      </select>
 
-  <div class="card">
-    <div class="platform-brand">
-      <img class="platform-logo linkedin" src="./sources/logo/LinkedIn%20Logo%20Evolution%20and%20Color%20Codes%20_%20Linkedin%20logo%20vector%2C%20Linkedin%20logo%20wallpaper%2C%20Linkedin%20app%20icon.jpg" alt="">
-      <div class="jobtitle">LinkedIn</div>
-    </div>
-    <div class="company">Professional developer opportunities</div>
-    <div class="actions">
-      <button onclick="openSearch('linkedin')">Open LinkedIn</button>
-    </div>
-  </div>
+      <select id="source" aria-label="Filter jobs by source">
+        <option value="All">All job sources</option>
+      </select>
 
-  <div class="card">
-    <div class="platform-brand">
-      <img class="platform-logo" src="./sources/logo/Indeed%20Logo%2C%20symbol%2C%20meaning%2C%20history%2C%20PNG%2C%20brand.jpg" alt="">
-      <div class="jobtitle">Indeed</div>
-    </div>
-    <div class="company">.NET and AI engineering opportunities</div>
-    <div class="actions">
-      <button onclick="openSearch('indeed')">Open Indeed</button>
-    </div>
-  </div>
+      <div class="bar">
+        <button onclick="searchLinks()">Search job platforms</button>
+        <button class="secondary" onclick="loadJobs()">Refresh jobs</button>
+      </div>
 
-  <div class="card">
-    <div class="platform-brand">
-      <img class="platform-logo" src="./sources/logo/foundit%20logo.jpg" alt="">
-      <div class="jobtitle">Foundit</div>
-    </div>
-    <div class="company">Search current .NET and AI roles</div>
-    <div class="actions">
-      <button onclick="openSearch('foundit')">Open Foundit</button>
-    </div>
-  </div>
+      <div class="section-heading">
+        <h2>Matching jobs</h2>
+        <span class="status" id="jobCount">0 jobs</span>
+      </div>
 
-  <h2>Target Companies</h2>
-  <p class="note">
-    Explore .NET, cloud, software architecture and AI engineering roles.
-  </p>
-  <div id="companyList"></div>
+      <p class="note" id="feedStatus">Checking job feed...</p>
 
-  <h2>Your matching skills</h2>
-  <div class="card">
-    <p class="note">
-      .NET, C#, ASP.NET Core, Web API, microservices, AWS,
-      Docker, Kubernetes, OpenShift, SQL Server, Azure DevOps,
-      GitHub Actions, Splunk, Playwright, AI agents, Agentic AI,
-      RAG, MCP, OpenAI and Generative AI.
-    </p>
-  </div>
+      <div id="jobList">
+        <div class="empty">Loading matching jobs...</div>
+      </div>
 
-  <h2>Target salary</h2>
-  <div class="card">
-    <div class="role">Salary varies by listing</div>
-    <p class="note">
-      Actual salary is displayed when supplied by the job listing.
-    </p>
-  </div>
+      <!-- APPLICATION PREPARATION PANEL -->
+      <section id="applicationPrep" class="card prep-box hidden">
 
-  <p class="note">
-    Job listings depend on the configured job collector. Applications
-    open on the employer's website. This app prepares application emails
-    but does not automatically submit applications.
-  </p>
+        <h2 class="prep-heading">Prepare your application</h2>
 
-</section>
+        <div class="jobtitle" id="prepJobTitle"></div>
+        <div class="company" id="prepCompany"></div>
 
-<section id="tracker" class="hidden">
+        <p class="note">
+          Review this application email and make any changes before sending.
+        </p>
 
-  <h2>Application tracker</h2>
+        <label class="note">Application email</label>
+        <textarea id="applicationEmail" rows="14"></textarea>
 
-  <div class="card">
-    <input id="company" placeholder="Company name">
-    <input id="job" placeholder="Job title">
+        <div class="actions">
+          <button onclick="copyApplicationEmail()">Copy email</button>
 
-    <select id="status">
-      <option>Interested</option>
-      <option>Applied</option>
-      <option>Interview</option>
-      <option>Rejected</option>
-      <option>Offer</option>
-    </select>
+          <button class="secondary" onclick="openGmailDraft()">
+            Open Gmail draft
+          </button>
 
-    <button onclick="addApplication()">Add to tracker</button>
-  </div>
+          <button class="secondary" onclick="openPreparedJob()">
+            Open job application
+          </button>
+        </div>
 
-  <div id="applications"></div>
+        <div class="actions">
+          <button onclick="markPreparedAsApplied()">
+            Mark as Applied
+          </button>
 
-</section>
+          <button class="secondary" onclick="closeApplicationPrep()">
+            Close
+          </button>
+        </div>
 
-<section id="resume" class="hidden">
+        <p class="note" id="prepMessage">
+          No application has been submitted. Review and submit it yourself.
+        </p>
 
-  <h2>My resume</h2>
+      </section>
 
-  <div class="card">
-    <p class="note">
-      Venkatesh Selvam · Senior Software Engineer
-    </p>
+      <h2>Saved jobs</h2>
+      <div id="savedJobs"></div>
 
-    <div class="actions">
-      <a class="btn" href="./documents/VenkateshSelvam_FullStack_Resume.pdf"
-        target="_blank" rel="noopener">Open PDF</a>
-      <a class="btn" href="./documents/VenkateshSelvam_FullStack_Resume.pdf"
-        download="VenkateshSelvam_FullStack_Resume.pdf">Download PDF</a>
-    </div>
 
-    <iframe class="resume-preview"
-      src="./documents/VenkateshSelvam_FullStack_Resume.pdf"
-      title="Venkatesh Selvam resume PDF"></iframe>
-  </div>
 
-</section>
+      <h2>Target Companies</h2>
+      <p class="note">
+        Explore .NET, cloud, software architecture and AI engineering roles.
+      </p>
+      <div id="companyList"></div>
 
-<section id="profile" class="hidden">
+      <h2>Your matching skills</h2>
+      <div class="card">
+        <p class="note">
+          .NET, C#, ASP.NET Core, Web API, microservices, AWS,
+          Docker, Kubernetes, OpenShift, SQL Server, Azure DevOps,
+          GitHub Actions, Splunk, Playwright, AI agents, Agentic AI,
+          RAG, MCP, OpenAI and Generative AI.
+        </p>
+      </div>
 
-  <h2>Your job profile</h2>
+      <h2>Target salary</h2>
+      <div class="card">
+        <div class="role">Salary varies by listing</div>
+        <p class="note">
+          Actual salary is displayed when supplied by the job listing.
+        </p>
+      </div>
 
-  <div class="card">
+      <p class="note">
+        Job listings depend on the configured job collector. Applications
+        open on the employer's website. This app prepares application emails
+        but does not automatically submit applications.
+      </p>
 
-    <label class="note">Name</label>
-    <input id="name" value="Venkatesh Selvam">
+    </section>
 
-    <label class="note">Target role</label>
-    <input id="role" value="Senior .NET / AI Engineer">
+    <section id="tracker" class="hidden">
 
-    <label class="note">Experience (years)</label>
-    <input type="number" id="experience" value="11">
+      <h2>Application tracker</h2>
 
-    <label class="note">Expected salary</label>
-    <input id="salary" value="25-37 LPA">
+      <div class="card">
+        <input id="company" placeholder="Company name">
+        <input id="job" placeholder="Job title">
 
-    <label class="note">Preferred locations</label>
-    <input id="places" value="Bangalore, Chennai, Hyderabad">
+        <select id="status">
+          <option>Interested</option>
+          <option>Applied</option>
+          <option>Interview</option>
+          <option>Rejected</option>
+          <option>Offer</option>
+        </select>
 
-    <label class="note">Technical skills</label>
-    <textarea id="skills" rows="5">.NET, C#, ASP.NET Core, Web API, microservices, AWS, Docker, Kubernetes, OpenShift, SQL Server, Azure DevOps, GitHub Actions, Splunk, Playwright, AI agents, Agentic AI, RAG, MCP, OpenAI, Generative AI</textarea>
+        <button onclick="addApplication()">Add to tracker</button>
+      </div>
 
-    <button onclick="saveProfile()">Save profile</button>
+      <div id="applications"></div>
 
-  </div>
+    </section>
 
-  <p class="note">
-    Profile and application tracker are stored locally in this browser.
-  </p>
+    <section id="resume" class="hidden">
 
-</section>
+      <h2>My resume</h2>
 
-</main>
+      <div class="card">
+        <p class="note">
+          Venkatesh Selvam · Senior Software Engineer
+        </p>
 
-<footer>
-  Venkatesh Jobs · Personalized job search workspace
-</footer>
+        <div class="actions">
+          <a class="btn" href="./documents/VenkateshSelvam_FullStack_Resume.pdf" target="_blank" rel="noopener">Open
+            PDF</a>
+          <a class="btn" href="./documents/VenkateshSelvam_FullStack_Resume.pdf"
+            download="VenkateshSelvam_FullStack_Resume.pdf">Download PDF</a>
+        </div>
 
-<script>
+        <iframe class="resume-preview" src="./documents/VenkateshSelvam_FullStack_Resume.pdf"
+          title="Venkatesh Selvam resume PDF"></iframe>
+      </div>
 
-const $ = id => document.getElementById(id);
+    </section>
 
-const companies = [
-  "Microsoft","Amazon","Google","Wells Fargo","JPMorgan Chase",
-  "Goldman Sachs","Morgan Stanley","Barclays","HSBC","Citi",
-  "State Street","FIS","Oracle","SAP","IBM","Accenture",
-  "Deloitte","EY","PwC","KPMG","Capgemini","Cognizant",
-  "Infosys","TCS","Wipro","HCLTech","Tech Mahindra",
-  "LTIMindtree","DXC Technology","CGI","UST","EPAM","Virtusa",
-  "Mastek","ServiceNow","Red Hat","Eurofins","Fiserv","Fidelity",
-  "NatWest","PayPal","Visa","Mastercard","BlackRock","Northern Trust"
-];
+    <section id="profile" class="hidden">
 
-const SKILLS = [
-  ".net","c#","asp.net","web api","microservices","aws",
-  "docker","kubernetes","openshift","sql server","azure devops",
-  "github actions","splunk","playwright","ai agent","agentic ai",
-  "rag","mcp","openai","genai"
-];
+      <h2>Your job profile</h2>
 
-const SOURCE_LOGOS = {
-  indeed:"./sources/logo/Indeed%20Logo%2C%20symbol%2C%20meaning%2C%20history%2C%20PNG%2C%20brand.jpg",
-  linkedin:"./sources/logo/LinkedIn%20Logo%20Evolution%20and%20Color%20Codes%20_%20Linkedin%20logo%20vector%2C%20Linkedin%20logo%20wallpaper%2C%20Linkedin%20app%20icon.jpg",
-  naukri:"./sources/logo/Naukri%20Logo%20Vector%20Download%20_%20Logowik.jpg",
-  foundit:"./sources/logo/foundit%20logo.jpg"
-};
+      <div class="card">
 
-let apps = readStore("cj_apps", []);
-let savedJobs = readStore("cj_saved_jobs", []);
-let jobs = [];
-let preparedJob = null;
+        <label class="note">Name</label>
+        <input id="name" value="Venkatesh Selvam">
 
-function readStore(key, fallback) {
-  try {
-    return JSON.parse(localStorage.getItem(key)) ?? fallback;
-  } catch (error) {
-    return fallback;
-  }
-}
+        <label class="note">Target role</label>
+        <input id="role" value="Senior .NET / AI Engineer">
 
-function writeStore(key, value) {
-  localStorage.setItem(key, JSON.stringify(value));
-}
+        <label class="note">Experience (years)</label>
+        <input type="number" id="experience" value="11">
 
-function esc(value) {
-  return String(value ?? "").replace(/[&<>"']/g, character => ({
-    "&":"&amp;",
-    "<":"&lt;",
-    ">":"&gt;",
-    '"':"&quot;",
-    "'":"&#39;"
-  }[character]));
-}
+        <label class="note">Expected salary</label>
+        <input id="salary" value="25-37 LPA">
 
-function safeUrl(value) {
-  try {
-    const url = new URL(value);
-    return ["https:","http:"].includes(url.protocol)
-      ? url.href
-      : "";
-  } catch {
-    return "";
-  }
-}
+        <label class="note">Preferred locations</label>
+        <input id="places" value="Bangalore, Chennai, Hyderabad">
 
-function updateCounts() {
-  $("savedCount").textContent = savedJobs.length;
+        <label class="note">Technical skills</label>
+        <textarea id="skills"
+          rows="5">.NET, C#, ASP.NET Core, Web API, microservices, AWS, Docker, Kubernetes, OpenShift, SQL Server, Azure DevOps, GitHub Actions, Splunk, Playwright, AI agents, Agentic AI, RAG, MCP, OpenAI, Generative AI</textarea>
 
-  $("appliedCount").textContent = apps.filter(application =>
-    ["Applied","Interview","Offer"].includes(application.status)
-  ).length;
-}
+        <button onclick="saveProfile()">Save profile</button>
 
-function renderCompanies() {
-  $("companyList").innerHTML = companies.map((name,index) => `
+      </div>
+
+      <p class="note">
+        Profile and application tracker are stored locally in this browser.
+      </p>
+
+    </section>
+
+    <section id="Portals" class="hidden">
+
+      <h2>Job portals</h2>
+      
+      <div class="card">
+        <h2>Preferred job platforms</h2>
+
+        <div class="card">
+          <div class="platform-brand">
+            <img class="platform-logo" src="./sources/logo/Naukri%20Logo%20Vector%20Download%20_%20Logowik.jpg" alt="">
+            <div class="jobtitle">Naukri</div>
+          </div>
+          <div class="company">.NET, cloud and AI engineering roles</div>
+          <div class="actions">
+            <button onclick="openSearch('naukri')">Open Naukri</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="platform-brand">
+            <div class="jobtitle">Naukri Gulf</div>
+          </div>
+          <div class="company">Technology opportunities across the Gulf</div>
+          <div class="actions">
+            <button onclick="openSearch('naukrigulf')">Open Naukri Gulf</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="platform-brand">
+            <img class="platform-logo linkedin"
+              src="./sources/logo/LinkedIn%20Logo%20Evolution%20and%20Color%20Codes%20_%20Linkedin%20logo%20vector%2C%20Linkedin%20logo%20wallpaper%2C%20Linkedin%20app%20icon.jpg"
+              alt="">
+            <div class="jobtitle">LinkedIn</div>
+          </div>
+          <div class="company">Professional developer opportunities</div>
+          <div class="actions">
+            <button onclick="openSearch('linkedin')">Open LinkedIn</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="platform-brand">
+            <img class="platform-logo"
+              src="./sources/logo/Indeed%20Logo%2C%20symbol%2C%20meaning%2C%20history%2C%20PNG%2C%20brand.jpg" alt="">
+            <div class="jobtitle">Indeed</div>
+          </div>
+          <div class="company">.NET and AI engineering opportunities</div>
+          <div class="actions">
+            <button onclick="openSearch('indeed')">Open Indeed</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="platform-brand">
+            <img class="platform-logo" src="./sources/logo/foundit%20logo.jpg" alt="">
+            <div class="jobtitle">Foundit</div>
+          </div>
+          <div class="company">Search current .NET and AI roles</div>
+          <div class="actions">
+            <button onclick="openSearch('foundit')">Open Foundit</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    Venkatesh Jobs · Personalized job search workspace
+  </footer>
+
+  <script>
+
+    const $ = id => document.getElementById(id);
+
+    const companies = [
+      "Microsoft", "Amazon", "Google", "Wells Fargo", "JPMorgan Chase",
+      "Goldman Sachs", "Morgan Stanley", "Barclays", "HSBC", "Citi",
+      "State Street", "FIS", "Oracle", "SAP", "IBM", "Accenture",
+      "Deloitte", "EY", "PwC", "KPMG", "Capgemini", "Cognizant",
+      "Infosys", "TCS", "Wipro", "HCLTech", "Tech Mahindra",
+      "LTIMindtree", "DXC Technology", "CGI", "UST", "EPAM", "Virtusa",
+      "Mastek", "ServiceNow", "Red Hat", "Eurofins", "Fiserv", "Fidelity",
+      "NatWest", "PayPal", "Visa", "Mastercard", "BlackRock", "Northern Trust"
+    ];
+
+    const SKILLS = [
+      ".net", "c#", "asp.net", "web api", "microservices", "aws",
+      "docker", "kubernetes", "openshift", "sql server", "azure devops",
+      "github actions", "splunk", "playwright", "ai agent", "agentic ai",
+      "rag", "mcp", "openai", "genai"
+    ];
+
+    const SOURCE_LOGOS = {
+      indeed: "./sources/logo/Indeed%20Logo%2C%20symbol%2C%20meaning%2C%20history%2C%20PNG%2C%20brand.jpg",
+      linkedin: "./sources/logo/LinkedIn%20Logo%20Evolution%20and%20Color%20Codes%20_%20Linkedin%20logo%20vector%2C%20Linkedin%20logo%20wallpaper%2C%20Linkedin%20app%20icon.jpg",
+      naukri: "./sources/logo/Naukri%20Logo%20Vector%20Download%20_%20Logowik.jpg",
+      foundit: "./sources/logo/foundit%20logo.jpg"
+    };
+
+    let apps = readStore("cj_apps", []);
+    let savedJobs = readStore("cj_saved_jobs", []);
+    let jobs = [];
+    let preparedJob = null;
+
+    function readStore(key, fallback) {
+      try {
+        return JSON.parse(localStorage.getItem(key)) ?? fallback;
+      } catch (error) {
+        return fallback;
+      }
+    }
+
+    function writeStore(key, value) {
+      localStorage.setItem(key, JSON.stringify(value));
+    }
+
+    function esc(value) {
+      return String(value ?? "").replace(/[&<>"']/g, character => ({
+        "&": "&amp;",
+        "<": "&lt;",
+        ">": "&gt;",
+        '"': "&quot;",
+        "'": "&#39;"
+      }[character]));
+    }
+
+    function safeUrl(value) {
+      try {
+        const url = new URL(value);
+        return ["https:", "http:"].includes(url.protocol)
+          ? url.href
+          : "";
+      } catch {
+        return "";
+      }
+    }
+
+    function updateCounts() {
+      $("savedCount").textContent = savedJobs.length;
+
+      $("appliedCount").textContent = apps.filter(application =>
+        ["Applied", "Interview", "Offer"].includes(application.status)
+      ).length;
+    }
+
+    function renderCompanies() {
+      $("companyList").innerHTML = companies.map((name, index) => `
     <div class="card">
       <div class="jobtitle">${esc(name)}</div>
       <div class="company">.NET, cloud and AI job opportunities</div>
@@ -535,139 +805,141 @@ function renderCompanies() {
       </div>
     </div>
   `).join("");
-}
+    }
 
-function searchCompany(index) {
-  const query =
-    companies[index] +
-    " careers .NET AI software engineer " +
-    $("location").value;
+    function searchCompany(index) {
+      const query =
+        companies[index] +
+        " careers .NET AI software engineer " +
+        $("location").value;
 
-  window.open(
-    "https://www.google.com/search?q=" +
-    encodeURIComponent(query),
-    "_blank"
-  );
-}
+      window.open(
+        "https://www.google.com/search?q=" +
+        encodeURIComponent(query),
+        "_blank"
+      );
+    }
 
-function openSearch(platform) {
-  const searchTerm = $("keywords").value.trim() ||
-    "Senior .NET Developer AI Engineer";
-  const selectedLocation = $("location").value;
-  const query = encodeURIComponent(
-    searchTerm + (selectedLocation === "All" ? "" : " " + selectedLocation)
-  );
+    function openSearch(platform) {
+      const searchTerm = $("keywords").value.trim() ||
+        "Senior .NET Developer AI Engineer";
+      const selectedLocation = $("location").value;
+      const query = encodeURIComponent(
+        searchTerm + (selectedLocation === "All" ? "" : " " + selectedLocation)
+      );
 
-  const urls = {
-    naukri:
-      "https://www.naukri.com/" +
-      query.replace(/%20/g,"-") +
-      "-jobs",
+      const urls = {
+        naukri:
+          "https://www.naukri.com/" +
+          query.replace(/%20/g, "-") +
+          "-jobs",
 
-    linkedin:
-      "https://www.linkedin.com/jobs/search/?keywords=" + query,
+        naukrigulf: "https://www.naukrigulf.com/",
 
-    indeed:
-      "https://in.indeed.com/jobs?q=" + query,
+        linkedin:
+          "https://www.linkedin.com/jobs/search/?keywords=" + query,
 
-    foundit:
-      "https://www.foundit.in/srp/results?query=" + query
-  };
+        indeed:
+          "https://in.indeed.com/jobs?q=" + query,
 
-  if (urls[platform]) {
-    window.open(urls[platform],"_blank");
-  }
-}
+        foundit:
+          "https://www.foundit.in/srp/results?query=" + query
+      };
 
-function searchLinks() {
-  openSearch("naukri");
-}
+      if (urls[platform]) {
+        window.open(urls[platform], "_blank");
+      }
+    }
 
-function jobMatches(job) {
+    function searchLinks() {
+      openSearch("naukri");
+    }
 
-  const title = String(job.title || "").toLowerCase();
-  const location = String(job.location || "").toLowerCase();
+    function jobMatches(job) {
 
-  const keyword = $("keywords").value.toLowerCase().trim();
-  const selectedLocation = $("location").value;
+      const title = String(job.title || "").toLowerCase();
+      const location = String(job.location || "").toLowerCase();
 
-  const titleMatch =
-    Number(job.score) > 0 ||
-    /\.net|asp\.?net|c#|software engineer|architect|technical lead|ai engineer|genai|agentic ai|rag|mcp/i
-      .test(title);
+      const keyword = $("keywords").value.toLowerCase().trim();
+      const selectedLocation = $("location").value;
 
-  const locationMatch = selectedLocation === "All"
-    ? true
-    : selectedLocation === "Bangalore"
-      ? /bangalore|bengaluru|\bka\b/i.test(location)
-      : selectedLocation === "Chennai"
-        ? /chennai|\btn\b/i.test(location)
-        : /hyderabad|\bts\b/i.test(location);
+      const titleMatch =
+        Number(job.score) > 0 ||
+        /\.net|asp\.?net|c#|software engineer|architect|technical lead|ai engineer|genai|agentic ai|rag|mcp/i
+          .test(title);
 
-  const searchable = title;
+      const locationMatch = selectedLocation === "All"
+        ? true
+        : selectedLocation === "Bangalore"
+          ? /bangalore|bengaluru|\bka\b/i.test(location)
+          : selectedLocation === "Chennai"
+            ? /chennai|\btn\b/i.test(location)
+            : /hyderabad|\bts\b/i.test(location);
 
-  const skillMatches = SKILLS.filter(skill =>
-    searchable.includes(skill)
-  );
+      const searchable = title;
 
-  const keywordMatch = !keyword ||
-    keyword.split(/\s+/).some(word =>
-      searchable.includes(word)
-    );
+      const skillMatches = SKILLS.filter(skill =>
+        searchable.includes(skill)
+      );
 
-  return {
-    matched:titleMatch && locationMatch && keywordMatch,
-    skillMatches
-  };
-}
+      const keywordMatch = !keyword ||
+        keyword.split(/\s+/).some(word =>
+          searchable.includes(word)
+        );
 
-function getSourceCounts() {
-  return jobs.reduce((counts,job) => {
-    const source = String(job.source || "Unknown");
-    counts[source] = (counts[source] || 0) + 1;
-    return counts;
-  },{});
-}
+      return {
+        matched: titleMatch && locationMatch && keywordMatch,
+        skillMatches
+      };
+    }
 
-function updateSourceFilter() {
-  const sourceSelect = $("source");
-  const selectedSource = sourceSelect.value;
-  const sourceCounts = getSourceCounts();
+    function getSourceCounts() {
+      return jobs.reduce((counts, job) => {
+        const source = String(job.source || "Unknown");
+        counts[source] = (counts[source] || 0) + 1;
+        return counts;
+      }, {});
+    }
 
-  sourceSelect.replaceChildren(new Option("All job sources", "All"));
+    function updateSourceFilter() {
+      const sourceSelect = $("source");
+      const selectedSource = sourceSelect.value;
+      const sourceCounts = getSourceCounts();
 
-  Object.entries(sourceCounts)
-    .sort(([first],[second]) => first.localeCompare(second))
-    .forEach(([source,count]) => {
-      sourceSelect.add(new Option(`${source} (${count})`,source));
-    });
+      sourceSelect.replaceChildren(new Option("All job sources", "All"));
 
-  sourceSelect.value = Object.hasOwn(sourceCounts,selectedSource)
-    ? selectedSource
-    : "All";
-}
+      Object.entries(sourceCounts)
+        .sort(([first], [second]) => first.localeCompare(second))
+        .forEach(([source, count]) => {
+          sourceSelect.add(new Option(`${source} (${count})`, source));
+        });
 
-function renderSourceSummary(updatedAt="") {
-  const sourceCounts = getSourceCounts();
-  const total = jobs.length;
-  const sources = Object.entries(sourceCounts)
-    .sort(([first],[second]) => first.localeCompare(second));
+      sourceSelect.value = Object.hasOwn(sourceCounts, selectedSource)
+        ? selectedSource
+        : "All";
+    }
 
-  $("sourceSummary").innerHTML = `
+    function renderSourceSummary(updatedAt = "") {
+      const sourceCounts = getSourceCounts();
+      const total = jobs.length;
+      const sources = Object.entries(sourceCounts)
+        .sort(([first], [second]) => first.localeCompare(second));
+
+      $("sourceSummary").innerHTML = `
     <div class="stat">
       <div class="num">${total}</div>
       <div class="small">Total jobs</div>
     </div>
-    ${sources.map(([source,count]) => {
-      const sourceKey = source.toLowerCase();
-      const iconText = {indeed:"i",linkedin:"in",naukri:"n"}[sourceKey]
-        || source.trim().charAt(0).toUpperCase();
-      const sourceLogo = SOURCE_LOGOS[sourceKey];
-      const sourceMark = sourceLogo
-        ? `<img class="source-logo ${sourceKey}" src="${sourceLogo}" alt="">`
-        : `<span class="source-icon other" aria-hidden="true">${esc(iconText)}</span>`;
+    ${sources.map(([source, count]) => {
+        const sourceKey = source.toLowerCase();
+        const iconText = { indeed: "i", linkedin: "in", naukri: "n" }[sourceKey]
+          || source.trim().charAt(0).toUpperCase();
+        const sourceLogo = SOURCE_LOGOS[sourceKey];
+        const sourceMark = sourceLogo
+          ? `<img class="source-logo ${sourceKey}" src="${sourceLogo}" alt="">`
+          : `<span class="source-icon other" aria-hidden="true">${esc(iconText)}</span>`;
 
-      return `
+        return `
       <div class="stat source-stat">
         ${sourceMark}
         <div class="source-details">
@@ -676,81 +948,81 @@ function renderSourceSummary(updatedAt="") {
         </div>
       </div>
     `;
-    }).join("") || '<div class="empty">No source data available.</div>'}
+      }).join("") || '<div class="empty">No source data available.</div>'}
   `;
 
-  $("summaryUpdated").textContent = updatedAt
-    ? "Feed updated: " + updatedAt
-    : "Feed update time is unavailable.";
-}
+      $("summaryUpdated").textContent = updatedAt
+        ? "Feed updated: " + updatedAt
+        : "Feed update time is unavailable.";
+    }
 
-function isSaved(job) {
-  return savedJobs.some(saved => saved.url === job.url);
-}
+    function isSaved(job) {
+      return savedJobs.some(saved => saved.url === job.url);
+    }
 
-function saveJob(index) {
-  const job = jobs[index];
+    function saveJob(index) {
+      const job = jobs[index];
 
-  if (!job || !job.url || isSaved(job)) {
-    return;
-  }
+      if (!job || !job.url || isSaved(job)) {
+        return;
+      }
 
-  savedJobs.unshift(job);
-  writeStore("cj_saved_jobs",savedJobs);
+      savedJobs.unshift(job);
+      writeStore("cj_saved_jobs", savedJobs);
 
-  renderSavedJobs();
-  updateCounts();
-  renderJobs();
-}
+      renderSavedJobs();
+      updateCounts();
+      renderJobs();
+    }
 
-function removeSavedJob(index) {
-  savedJobs.splice(index,1);
-  writeStore("cj_saved_jobs",savedJobs);
+    function removeSavedJob(index) {
+      savedJobs.splice(index, 1);
+      writeStore("cj_saved_jobs", savedJobs);
 
-  renderSavedJobs();
-  updateCounts();
-  renderJobs();
-}
+      renderSavedJobs();
+      updateCounts();
+      renderJobs();
+    }
 
-function renderJobs() {
-  const selectedSource = $("source").value;
+    function renderJobs() {
+      const selectedSource = $("source").value;
 
-  const matches = jobs.map((job,index) => ({
-    job,
-    index,
-    result:jobMatches(job)
-  })).filter(item =>
-    item.result.matched &&
-    (selectedSource === "All" || (item.job.source || "Unknown") === selectedSource)
-  );
+      const matches = jobs.map((job, index) => ({
+        job,
+        index,
+        result: jobMatches(job)
+      })).filter(item =>
+        item.result.matched &&
+        (selectedSource === "All" || (item.job.source || "Unknown") === selectedSource)
+      );
 
-  $("jobCount").textContent = matches.length + " jobs";
+      $("jobCount").textContent = matches.length + " jobs";
 
-  if (!matches.length) {
-    $("jobList").innerHTML = `
+      if (!matches.length) {
+        $("jobList").innerHTML = `
       <div class="empty">
         No matching jobs are available in the current feed.
         <br>
         Check the location or keywords, or refresh jobs.
       </div>
     `;
-    return;
-  }
+        return;
+      }
 
-  $("jobList").innerHTML = matches.map(item => {
+      $("jobList").innerHTML = matches.map(item => {
 
-    const job = item.job;
-    const url = safeUrl(job.url);
-    const index = item.index;
-    const saved = isSaved(job);
-    const salary = /nan/i.test(String(job.salary || ""))
-      ? "Not disclosed"
-      : job.salary || "Not disclosed";
-    const targetCompany = job.target_company
-      ? '<span class="status">Target company</span>'
-      : "";
+        const job = item.job;
+        const url = safeUrl(job.url);
+        const index = item.index;
+        const saved = isSaved(job);
+        const salary = /nan/i.test(String(job.salary || ""))
+          ? "Not disclosed"
+          : job.salary || "Not disclosed";
+        const targetCompany = job.target_company
+          ? '<span class="status">Target company</span>'
+          : "";
 
-    return `
+        return `
       <div class="card">
 
         <div class="jobtitle">${esc(job.title)}</div>
@@ -794,30 +1066,30 @@ function renderJobs() {
 
       </div>
     `;
-  }).join("");
-}
+      }).join("");
+    }
 
-function openJob(index) {
-  const url = safeUrl(jobs[index]?.url);
+    function openJob(index) {
+      const url = safeUrl(jobs[index]?.url);
 
-  if (url) {
-    window.open(url,"_blank");
-  }
-}
+      if (url) {
+        window.open(url, "_blank");
+      }
+    }
 
-function renderSavedJobs() {
+    function renderSavedJobs() {
 
-  if (!savedJobs.length) {
-    $("savedJobs").innerHTML =
-      '<div class="empty">You have not saved any jobs yet.</div>';
-    return;
-  }
+      if (!savedJobs.length) {
+        $("savedJobs").innerHTML =
+          '<div class="empty">You have not saved any jobs yet.</div>';
+        return;
+      }
 
-  $("savedJobs").innerHTML = savedJobs.map((job,index) => {
+      $("savedJobs").innerHTML = savedJobs.map((job, index) => {
 
-    const url = safeUrl(job.url);
+        const url = safeUrl(job.url);
 
-    return `
+        return `
       <div class="card">
 
         <div class="jobtitle">${esc(job.title)}</div>
@@ -846,38 +1118,38 @@ function renderSavedJobs() {
 
       </div>
     `;
-  }).join("");
-}
+      }).join("");
+    }
 
-/* APPLICATION PREPARATION */
+    /* APPLICATION PREPARATION */
 
-function prepareApplication(index) {
+    function prepareApplication(index) {
 
-  const job = jobs[index];
+      const job = jobs[index];
 
-  if (!job) {
-    alert("Job details are not available.");
-    return;
-  }
+      if (!job) {
+        alert("Job details are not available.");
+        return;
+      }
 
-  preparedJob = job;
+      preparedJob = job;
 
-  const profile = readStore("cj_profile", {});
+      const profile = readStore("cj_profile", {});
 
-  const name = profile.name || $("name").value || "Venkatesh Selvam";
-  const role = profile.role || $("role").value || "Senior .NET / AI Engineer";
-  const experience = profile.experience || $("experience").value || "7";
-  const salary = profile.salary || $("salary").value || "25–37 LPA";
-  const places = profile.places || $("places").value || "Bangalore, Chennai, Hyderabad";
-  const skills = profile.skills || $("skills").value;
+      const name = profile.name || $("name").value || "Venkatesh Selvam";
+      const role = profile.role || $("role").value || "Senior .NET / AI Engineer";
+      const experience = profile.experience || $("experience").value || "7";
+      const salary = profile.salary || $("salary").value || "25–37 LPA";
+      const places = profile.places || $("places").value || "Bangalore, Chennai, Hyderabad";
+      const skills = profile.skills || $("skills").value;
 
-  const jobUrl = safeUrl(job.url);
+      const jobUrl = safeUrl(job.url);
 
-  const subject =
-    "Application for " + (job.title || role) +
-    " - " + (job.company || "");
+      const subject =
+        "Application for " + (job.title || role) +
+        " - " + (job.company || "");
 
-  const email = `Dear Hiring Team,
+      const email = `Dear Hiring Team,
 
 I am writing to express my interest in the ${job.title || role} position at ${job.company || "your organization"}.
 
@@ -901,217 +1173,217 @@ Job link: ${jobUrl || "Please open the job listing"}
 Regards,
 ${name}`;
 
-  $("prepJobTitle").textContent = job.title || "Job application";
-  $("prepCompany").textContent =
-    (job.company || "Company not specified") +
-    " · " + (job.location || "Location not specified");
+      $("prepJobTitle").textContent = job.title || "Job application";
+      $("prepCompany").textContent =
+        (job.company || "Company not specified") +
+        " · " + (job.location || "Location not specified");
 
-  $("applicationEmail").value =
-    "Subject: " + subject + "\n\n" + email;
+      $("applicationEmail").value =
+        "Subject: " + subject + "\n\n" + email;
 
-  $("prepMessage").textContent =
-    "Review the email. Attach your resume yourself before sending.";
-
-  $("applicationPrep").classList.remove("hidden");
-
-  $("applicationPrep").scrollIntoView({
-    behavior:"smooth",
-    block:"start"
-  });
-}
-
-async function copyApplicationEmail() {
-
-  const text = $("applicationEmail").value;
-
-  try {
-    await navigator.clipboard.writeText(text);
-    $("prepMessage").textContent = "Application email copied.";
-  } catch (error) {
-    $("applicationEmail").select();
-
-    try {
-      document.execCommand("copy");
-      $("prepMessage").textContent = "Application email copied.";
-    } catch (copyError) {
       $("prepMessage").textContent =
-        "Please select and copy the email manually.";
-    }
-  }
-}
+        "Review the email. Attach your resume yourself before sending.";
 
-function openGmailDraft() {
+      $("applicationPrep").classList.remove("hidden");
 
-  if (!preparedJob) {
-    alert("Prepare an application first.");
-    return;
-  }
-
-  const content = $("applicationEmail").value;
-  const lines = content.split("\n");
-
-  const subjectLine = lines.find(line =>
-    line.startsWith("Subject:")
-  );
-
-  const subject = subjectLine
-    ? subjectLine.replace("Subject:","").trim()
-    : "Job application";
-
-  const body = content
-    .replace(/^Subject:.*\n\n/,"");
-
-  const gmailUrl =
-    "https://mail.google.com/mail/?view=cm&fs=1" +
-    "&to=" +
-    "&su=" + encodeURIComponent(subject) +
-    "&body=" + encodeURIComponent(body);
-
-  window.open(gmailUrl,"_blank");
-}
-
-function openPreparedJob() {
-
-  const url = safeUrl(preparedJob?.url);
-
-  if (url) {
-    window.open(url,"_blank");
-  } else {
-    alert("No valid application link is available for this job.");
-  }
-}
-
-function markPreparedAsApplied() {
-
-  if (!preparedJob) {
-    alert("Prepare an application first.");
-    return;
-  }
-
-  const company = preparedJob.company || "Unknown company";
-  const job = preparedJob.title || "Unknown job";
-
-  const alreadyAdded = apps.some(application =>
-    application.company === company &&
-    application.job === job
-  );
-
-  if (alreadyAdded) {
-    alert("This job is already in your tracker.");
-    return;
-  }
-
-  apps.unshift({
-    company:company,
-    job:job,
-    status:"Applied",
-    url:safeUrl(preparedJob.url),
-    date:new Date().toLocaleDateString()
-  });
-
-  writeStore("cj_apps",apps);
-
-  renderApplications();
-  updateCounts();
-
-  $("prepMessage").textContent =
-    "Added to your tracker as Applied. Make sure you have actually submitted the application.";
-
-  alert("Job added to your application tracker.");
-}
-
-function closeApplicationPrep() {
-  $("applicationPrep").classList.add("hidden");
-  preparedJob = null;
-}
-
-/* JOB FEED */
-
-async function loadJobs() {
-
-  $("feedStatus").textContent = "Checking jobs.json...";
-
-  try {
-
-    const response = await fetch(
-      "./jobs.json?updated=" + Date.now(),
-      {cache:"no-store"}
-    );
-
-    if (!response.ok) {
-      throw new Error("Job feed not available");
+      $("applicationPrep").scrollIntoView({
+        behavior: "smooth",
+        block: "start"
+      });
     }
 
-    const data = await response.json();
+    async function copyApplicationEmail() {
 
-    jobs = Array.isArray(data.jobs) ? data.jobs : [];
-    updateSourceFilter();
-    renderSourceSummary(data.updated_at || "");
+      const text = $("applicationEmail").value;
 
-    $("feedStatus").textContent =
-      "Last update: " +
-      (data.updated_at || "Date not provided") +
-      " · Vacancies checked: " +
-      (data.total_jobs ?? data.total_checked ?? "Unknown") +
-      " · Jobs found: " + jobs.length;
+      try {
+        await navigator.clipboard.writeText(text);
+        $("prepMessage").textContent = "Application email copied.";
+      } catch (error) {
+        $("applicationEmail").select();
 
-    renderJobs();
+        try {
+          document.execCommand("copy");
+          $("prepMessage").textContent = "Application email copied.";
+        } catch (copyError) {
+          $("prepMessage").textContent =
+            "Please select and copy the email manually.";
+        }
+      }
+    }
 
-  } catch (error) {
+    function openGmailDraft() {
 
-    jobs = [];
-    updateSourceFilter();
-    renderSourceSummary();
+      if (!preparedJob) {
+        alert("Prepare an application first.");
+        return;
+      }
 
-    $("feedStatus").textContent =
-      "Job feed is not available yet. The collector must generate jobs.json.";
+      const content = $("applicationEmail").value;
+      const lines = content.split("\n");
 
-    renderJobs();
-  }
-}
+      const subjectLine = lines.find(line =>
+        line.startsWith("Subject:")
+      );
 
-/* APPLICATION TRACKER */
+      const subject = subjectLine
+        ? subjectLine.replace("Subject:", "").trim()
+        : "Job application";
 
-function addApplication() {
+      const body = content
+        .replace(/^Subject:.*\n\n/, "");
 
-  const company = $("company").value.trim();
-  const job = $("job").value.trim();
+      const gmailUrl =
+        "https://mail.google.com/mail/?view=cm&fs=1" +
+        "&to=" +
+        "&su=" + encodeURIComponent(subject) +
+        "&body=" + encodeURIComponent(body);
 
-  if (!company || !job) {
-    alert("Enter company and job title.");
-    return;
-  }
+      window.open(gmailUrl, "_blank");
+    }
 
-  apps.unshift({
-    company:company,
-    job:job,
-    status:$("status").value,
-    date:new Date().toLocaleDateString()
-  });
+    function openPreparedJob() {
 
-  writeStore("cj_apps",apps);
+      const url = safeUrl(preparedJob?.url);
 
-  $("company").value = "";
-  $("job").value = "";
+      if (url) {
+        window.open(url, "_blank");
+      } else {
+        alert("No valid application link is available for this job.");
+      }
+    }
 
-  renderApplications();
-  updateCounts();
-}
+    function markPreparedAsApplied() {
 
-function removeApp(index) {
+      if (!preparedJob) {
+        alert("Prepare an application first.");
+        return;
+      }
 
-  apps.splice(index,1);
+      const company = preparedJob.company || "Unknown company";
+      const job = preparedJob.title || "Unknown job";
 
-  writeStore("cj_apps",apps);
+      const alreadyAdded = apps.some(application =>
+        application.company === company &&
+        application.job === job
+      );
 
-  renderApplications();
-  updateCounts();
-}
+      if (alreadyAdded) {
+        alert("This job is already in your tracker.");
+        return;
+      }
 
-function renderApplications() {
+      apps.unshift({
+        company: company,
+        job: job,
+        status: "Applied",
+        url: safeUrl(preparedJob.url),
+        date: new Date().toLocaleDateString()
+      });
 
-  $("applications").innerHTML = apps.length
-    ? apps.map((application,index) => `
+      writeStore("cj_apps", apps);
+
+      renderApplications();
+      updateCounts();
+
+      $("prepMessage").textContent =
+        "Added to your tracker as Applied. Make sure you have actually submitted the application.";
+
+      alert("Job added to your application tracker.");
+    }
+
+    function closeApplicationPrep() {
+      $("applicationPrep").classList.add("hidden");
+      preparedJob = null;
+    }
+
+    /* JOB FEED */
+
+    async function loadJobs() {
+
+      $("feedStatus").textContent = "Checking jobs.json...";
+
+      try {
+
+        const response = await fetch(
+          "./jobs.json?updated=" + Date.now(),
+          { cache: "no-store" }
+        );
+
+        if (!response.ok) {
+          throw new Error("Job feed not available");
+        }
+
+        const data = await response.json();
+
+        jobs = Array.isArray(data.jobs) ? data.jobs : [];
+        updateSourceFilter();
+        renderSourceSummary(data.updated_at || "");
+
+        $("feedStatus").textContent =
+          "Last update: " +
+          (data.updated_at || "Date not provided") +
+          " · Vacancies checked: " +
+          (data.total_jobs ?? data.total_checked ?? "Unknown") +
+          " · Jobs found: " + jobs.length;
+
+        renderJobs();
+
+      } catch (error) {
+
+        jobs = [];
+        updateSourceFilter();
+        renderSourceSummary();
+
+        $("feedStatus").textContent =
+          "Job feed is not available yet. The collector must generate jobs.json.";
+
+        renderJobs();
+      }
+    }
+
+    /* APPLICATION TRACKER */
+
+    function addApplication() {
+
+      const company = $("company").value.trim();
+      const job = $("job").value.trim();
+
+      if (!company || !job) {
+        alert("Enter company and job title.");
+        return;
+      }
+
+      apps.unshift({
+        company: company,
+        job: job,
+        status: $("status").value,
+        date: new Date().toLocaleDateString()
+      });
+
+      writeStore("cj_apps", apps);
+
+      $("company").value = "";
+      $("job").value = "";
+
+      renderApplications();
+      updateCounts();
+    }
+
+    function removeApp(index) {
+
+      apps.splice(index, 1);
+
+      writeStore("cj_apps", apps);
+
+      renderApplications();
+      updateCounts();
+    }
+
+    function renderApplications() {
+
+      $("applications").innerHTML = apps.length
+        ? apps.map((application, index) => `
       <div class="card">
 
         <div class="jobtitle">
@@ -1145,78 +1417,79 @@ function renderApplications() {
 
       </div>
     `).join("")
-    : '<div class="empty">No applications tracked yet. Add one above.</div>';
-}
+        : '<div class="empty">No applications tracked yet. Add one above.</div>';
+    }
 
-/* PROFILE */
+    /* PROFILE */
 
-function saveProfile() {
+    function saveProfile() {
 
-  const profile = {
-    name:$("name").value,
-    role:$("role").value,
-    experience:$("experience").value,
-    salary:$("salary").value,
-    places:$("places").value,
-    skills:$("skills").value
-  };
+      const profile = {
+        name: $("name").value,
+        role: $("role").value,
+        experience: $("experience").value,
+        salary: $("salary").value,
+        places: $("places").value,
+        skills: $("skills").value
+      };
 
-  writeStore("cj_profile",profile);
+      writeStore("cj_profile", profile);
 
-  alert("Your profile has been saved.");
-}
+      alert("Your profile has been saved.");
+    }
 
-/* NAVIGATION */
+    /* NAVIGATION */
 
-document.querySelectorAll("[data-tab]").forEach(button => {
+    document.querySelectorAll("[data-tab]").forEach(button => {
 
-  button.addEventListener("click",() => {
+      button.addEventListener("click", () => {
 
-    document.querySelectorAll("[data-tab]").forEach(item => {
-      item.classList.toggle("active",item === button);
-    });
+        document.querySelectorAll("[data-tab]").forEach(item => {
+          item.classList.toggle("active", item === button);
+        });
 
-    ["discover","tracker","resume","profile"].forEach(id => {
-      $(id).classList.toggle(
-        "hidden",
-        id !== button.dataset.tab
-      );
-    });
+        ["discover", "tracker", "resume", "profile", "Portals"].forEach(id => {
+          $(id).classList.toggle(
+            "hidden",
+            id !== button.dataset.tab
+          );
+        });
 
-  });
-
-});
-
-$("location").addEventListener("change",renderJobs);
-$("source").addEventListener("change",renderJobs);
-$("keywords").addEventListener("input",renderJobs);
-
-/* LOAD SAVED PROFILE */
-
-const profile = readStore("cj_profile",null);
-
-if (profile) {
-
-  ["name","role","experience","salary","places","skills"]
-    .forEach(key => {
-
-      if (profile[key] !== undefined) {
-        $(key).value = profile[key];
-      }
+      });
 
     });
 
-}
+    $("location").addEventListener("change", renderJobs);
+    $("source").addEventListener("change", renderJobs);
+    $("keywords").addEventListener("input", renderJobs);
 
-/* START APP */
+    /* LOAD SAVED PROFILE */
 
-renderCompanies();
-renderApplications();
-renderSavedJobs();
-updateCounts();
-loadJobs();
+    const profile = readStore("cj_profile", null);
 
-</script>
+    if (profile) {
+
+      ["name", "role", "experience", "salary", "places", "skills"]
+        .forEach(key => {
+
+          if (profile[key] !== undefined) {
+            $(key).value = profile[key];
+          }
+
+        });
+
+    }
+
+    /* START APP */
+
+    renderCompanies();
+    renderApplications();
+    renderSavedJobs();
+    updateCounts();
+    loadJobs();
+
+  </script>
 
 </body>
+
 </html>

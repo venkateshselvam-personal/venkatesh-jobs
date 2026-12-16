@@ -258,66 +258,91 @@ def collect_jobs():
 
             try:
 
-                jobs = scrape_jobs(
-                    site_name=NON_LINKEDIN_SOURCES,
-                    search_term=search_term,
-                    location=location,
-                    results_wanted=RESULTS_WANTED,
-                    hours_old=HOURS_OLD,
-                    country_indeed=COUNTRY_INDEED
-                )
+                regular_sources = [
+                    source for source in NON_LINKEDIN_SOURCES
+                    if source != "naukri"
+                ]
+                scraped_sources = []
 
-                if jobs is None or jobs.empty:
-                    continue
-
-                for _, row in jobs.iterrows():
-
-                    title = clean(row.get("title"))
-                    description = clean(row.get("description"))
-                    company = clean(row.get("company"))
-                    job_url = clean(row.get("job_url"))
-
-                    if (
-                        not title
-                        or not job_url
-                        or not description_has_dotnet(description)
-                    ):
-                        continue
-
-                    if not relevant_role(
-                        title,
-                        description
-                    ):
-                        continue
-
-                    score = calculate_score(
-                        title,
-                        description
+                if regular_sources:
+                    regular_jobs = scrape_jobs(
+                        site_name=regular_sources,
+                        search_term=search_term,
+                        location=location,
+                        results_wanted=RESULTS_WANTED,
+                        hours_old=HOURS_OLD,
+                        country_indeed=COUNTRY_INDEED
                     )
+                    scraped_sources.append(regular_jobs)
 
-                    job = {
-                        "title": title,
-                        "company": company,
-                        "location": clean(
-                            row.get("location")
-                        ),
-                        "salary": salary_text(row),
-                        "source": clean(
-                            row.get("site")
-                        ),
-                        "url": job_url,
-                        "score": score,
-                        "target_company":
-                            identify_target_company(
-                                company
-                            ),
-                        "date_posted":
-                            clean(
-                                row.get("date_posted")
+                if "naukri" in NON_LINKEDIN_SOURCES:
+                    naukri_jobs = scrape_jobs(
+                        site_name=["naukri"],
+                        search_term=search_term,
+                        location=location,
+                        results_wanted=RESULTS_WANTED,
+                        hours_old=HOURS_OLD,
+                        country_indeed=COUNTRY_INDEED,
+                        fetch_description=True,
+                        description_format="plain"
+                    )
+                    scraped_sources.append(naukri_jobs)
+
+                for jobs in scraped_sources:
+
+                    if jobs is None or jobs.empty:
+                        continue
+
+                    for _, row in jobs.iterrows():
+
+                        title = clean(row.get("title"))
+                        description = clean(row.get("description"))
+                        company = clean(row.get("company"))
+                        job_url = clean(row.get("job_url"))
+                        source = clean(row.get("site")).lower()
+
+                        if (
+                            not title
+                            or not job_url
+                            or (
+                                (source != "naukri" and source != "nakurigulf")
+                                and not description_has_dotnet(description)
                             )
-                    }
+                        ):
+                            continue
 
-                    all_jobs.append(job)
+                        if not relevant_role(
+                            title,
+                            description
+                        ):
+                            continue
+
+                        score = calculate_score(
+                            title,
+                            description
+                        )
+
+                        job = {
+                            "title": title,
+                            "company": company,
+                            "location": clean(
+                                row.get("location")
+                            ),
+                            "salary": salary_text(row),
+                            "source": source,
+                            "url": job_url,
+                            "score": score,
+                            "target_company":
+                                identify_target_company(
+                                    company
+                                ),
+                            "date_posted":
+                                clean(
+                                    row.get("date_posted")
+                                )
+                        }
+
+                        all_jobs.append(job)
 
                 time.sleep(REQUEST_DELAY_SECONDS)
 
