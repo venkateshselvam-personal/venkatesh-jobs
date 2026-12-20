@@ -2,3 +2,4 @@
 
 python-jobspy
 pandas
+playwright

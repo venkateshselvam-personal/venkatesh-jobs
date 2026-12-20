@@ -186,6 +186,25 @@
       min-width: 0;
     }
 
+    .summary-filter {
+      width: 100%;
+      min-width: 0;
+      text-align: left;
+      color: var(--ink);
+      background: white;
+      border: 1px solid var(--line);
+      border-radius: 15px;
+    }
+
+    .summary-filter:hover,
+    .summary-filter.active {
+      border-color: var(--blue);
+    }
+
+    .summary-filter.active {
+      box-shadow: inset 0 0 0 1px var(--blue);
+    }
+
     .platform-brand {
       display: flex;
       align-items: center;
@@ -453,6 +472,12 @@
         <div class="empty">Loading source counts...</div>
       </div>
 
+      <h2>Jobs by location</h2>
+      <p class="note">A listing that includes multiple preferred cities counts in each city.</p>
+      <div class="stats" id="locationSummary">
+        <div class="empty">Loading location counts...</div>
+      </div>
+
     </section>
 
     <section id="discover">
@@ -466,6 +491,7 @@
         <option value="Bangalore">Bangalore</option>
         <option value="Chennai">Chennai</option>
         <option value="Hyderabad">Hyderabad</option>
+        <option value="Other">Other locations</option>
       </select>
 
       <select id="source" aria-label="Filter jobs by source">
@@ -752,6 +778,7 @@
     let apps = readStore("cj_apps", []);
     let savedJobs = readStore("cj_saved_jobs", []);
     let jobs = [];
+    let feedUpdatedAt = "";
     let preparedJob = null;
 
     function readStore(key, fallback) {
@@ -858,7 +885,6 @@
     function jobMatches(job) {
 
       const title = String(job.title || "").toLowerCase();
-      const location = String(job.location || "").toLowerCase();
 
       const keyword = $("keywords").value.toLowerCase().trim();
       const selectedLocation = $("location").value;
@@ -868,13 +894,7 @@
         /\.net|asp\.?net|c#|software engineer|architect|technical lead|ai engineer|genai|agentic ai|rag|mcp/i
           .test(title);
 
-      const locationMatch = selectedLocation === "All"
-        ? true
-        : selectedLocation === "Bangalore"
-          ? /bangalore|bengaluru|\bka\b/i.test(location)
-          : selectedLocation === "Chennai"
-            ? /chennai|\btn\b/i.test(location)
-            : /hyderabad|\bts\b/i.test(location);
+      const locationMatch = matchesLocation(job.location, selectedLocation);
 
       const searchable = title;
 
@@ -891,6 +911,28 @@
         matched: titleMatch && locationMatch && keywordMatch,
         skillMatches
       };
+    }
+
+    function getLocationBuckets(value) {
+      const location = String(value || "").toLowerCase();
+      const buckets = [];
+
+      if (/bangalore|bengaluru|\bka\b/i.test(location)) {
+        buckets.push("Bangalore");
+      }
+      if (/chennai|\btn\b/i.test(location)) {
+        buckets.push("Chennai");
+      }
+      if (/hyderabad|\bts\b/i.test(location)) {
+        buckets.push("Hyderabad");
+      }
+
+      return buckets.length ? buckets : ["Other"];
+    }
+
+    function matchesLocation(value, selectedLocation) {
+      return selectedLocation === "All" ||
+        getLocationBuckets(value).includes(selectedLocation);
     }
 
     function getSourceCounts() {
@@ -919,17 +961,29 @@
         : "All";
     }
 
-    function renderSourceSummary(updatedAt = "") {
-      const sourceCounts = getSourceCounts();
-      const total = jobs.length;
+    function renderSourceSummary(updatedAt = feedUpdatedAt) {
+      const selectedLocation = $("location").value;
+      const locationJobs = jobs.filter(job =>
+        matchesLocation(job.location, selectedLocation)
+      );
+      const sourceCounts = locationJobs.reduce((counts, job) => {
+        const source = String(job.source || "Unknown");
+        counts[source] = (counts[source] || 0) + 1;
+        return counts;
+      }, {});
       const sources = Object.entries(sourceCounts)
         .sort(([first], [second]) => first.localeCompare(second));
 
       $("sourceSummary").innerHTML = `
-    <div class="stat">
-      <div class="num">${total}</div>
-      <div class="small">Total jobs</div>
-    </div>
+    <button type="button" class="stat source-stat summary-filter ${$("source").value === "All" ? "active" : ""}"
+      data-summary-filter="source" data-summary-value="All"
+      aria-pressed="${$("source").value === "All"}">
+      <span class="source-icon other" aria-hidden="true">A</span>
+      <span class="source-details">
+        <span class="num">${locationJobs.length}</span>
+        <span class="small">All sources</span>
+      </span>
+    </button>
     ${sources.map(([source, count]) => {
         const sourceKey = source.toLowerCase();
         const iconText = { indeed: "i", linkedin: "in", naukri: "n" }[sourceKey]
@@ -939,21 +993,86 @@
           ? `<img class="source-logo ${sourceKey}" src="${sourceLogo}" alt="">`
           : `<span class="source-icon other" aria-hidden="true">${esc(iconText)}</span>`;
 
+        const selected = $("source").value === source;
         return `
-      <div class="stat source-stat">
+      <button type="button" class="stat source-stat summary-filter ${selected ? "active" : ""}"
+        data-summary-filter="source" data-summary-value="${esc(source)}"
+        aria-pressed="${selected}">
         ${sourceMark}
-        <div class="source-details">
-        <div class="num">${count}</div>
-        <div class="small">${esc(source)} · ${total ? Math.round(count / total * 100) : 0}%</div>
-        </div>
-      </div>
+        <span class="source-details">
+          <span class="num">${count}</span>
+          <span class="small">${esc(source)} · ${locationJobs.length ? Math.round(count / locationJobs.length * 100) : 0}%</span>
+        </span>
+      </button>
     `;
       }).join("") || '<div class="empty">No source data available.</div>'}
+  `;
+
+      const selectedSource = $("source").value;
+      const sourceJobs = jobs.filter(job =>
+        selectedSource === "All" || String(job.source || "Unknown") === selectedSource
+      );
+      const locationCounts = { Bangalore: 0, Chennai: 0, Hyderabad: 0, Other: 0 };
+
+      sourceJobs.forEach(job => {
+        getLocationBuckets(job.location).forEach(location => {
+          locationCounts[location] += 1;
+        });
+      });
+
+      const locationTotal = sourceJobs.length;
+      const locationLabels = ["Bangalore", "Chennai", "Hyderabad", "Other"];
+      $("locationSummary").innerHTML = `
+    <button type="button" class="stat source-stat summary-filter ${$("location").value === "All" ? "active" : ""}"
+      data-summary-filter="location" data-summary-value="All"
+      aria-pressed="${$("location").value === "All"}">
+      <span class="source-icon other" aria-hidden="true">A</span>
+      <span class="source-details">
+        <span class="num">${locationTotal}</span>
+        <span class="small">All locations</span>
+      </span>
+    </button>
+    ${locationLabels.map(location => {
+        const count = locationCounts[location];
+        const selected = $("location").value === location;
+        const iconText = { Bangalore: "B", Chennai: "C", Hyderabad: "H", Other: "O" }[location];
+        return `
+      <button type="button" class="stat source-stat summary-filter ${selected ? "active" : ""}"
+        data-summary-filter="location" data-summary-value="${location}"
+        aria-pressed="${selected}">
+        <span class="source-icon other" aria-hidden="true">${iconText}</span>
+        <span class="source-details">
+          <span class="num">${count}</span>
+          <span class="small">${location} · ${locationTotal ? Math.round(count / locationTotal * 100) : 0}%</span>
+        </span>
+      </button>
+    `;
+      }).join("")}
   `;
 
       $("summaryUpdated").textContent = updatedAt
         ? "Feed updated: " + updatedAt
         : "Feed update time is unavailable.";
+    }
+
+    function applySummaryFilter(event) {
+      const control = event.target.closest("[data-summary-filter]");
+
+      if (!control) {
+        return;
+      }
+
+      const filterType = control.dataset.summaryFilter;
+      const filterValue = control.dataset.summaryValue;
+
+      if (filterType === "source") {
+        $("source").value = filterValue;
+      } else if (filterType === "location") {
+        $("location").value = filterValue;
+      }
+
+      renderSourceSummary();
+      renderJobs();
     }
 
     function isSaved(job) {
@@ -1317,6 +1436,7 @@ ${name}`;
 
         const data = await response.json();
 
+        feedUpdatedAt = data.updated_at || "";
         jobs = Array.isArray(data.jobs) ? data.jobs : [];
         updateSourceFilter();
         renderSourceSummary(data.updated_at || "");
@@ -1332,6 +1452,7 @@ ${name}`;
 
       } catch (error) {
 
+        feedUpdatedAt = "";
         jobs = [];
         updateSourceFilter();
         renderSourceSummary();
@@ -1460,8 +1581,16 @@ ${name}`;
 
     });
 
-    $("location").addEventListener("change", renderJobs);
-    $("source").addEventListener("change", renderJobs);
+    $("location").addEventListener("change", () => {
+      renderSourceSummary();
+      renderJobs();
+    });
+    $("source").addEventListener("change", () => {
+      renderSourceSummary();
+      renderJobs();
+    });
+    $("sourceSummary").addEventListener("click", applySummaryFilter);
+    $("locationSummary").addEventListener("click", applySummaryFilter);
     $("keywords").addEventListener("input", renderJobs);
 
     /* LOAD SAVED PROFILE */

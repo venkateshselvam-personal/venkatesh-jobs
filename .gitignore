@@ -1,0 +1,18 @@
+# Python-generated files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local Playwright browser profile and session data
+/playwright-profile/
+
+# Personal application answers and local audit history
+/answers.json
+/applied_jobs.json
+
+# Temporary files
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
