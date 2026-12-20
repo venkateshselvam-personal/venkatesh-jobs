@@ -1112,6 +1112,7 @@
         result: jobMatches(job)
       })).filter(item =>
         item.result.matched &&
+        !isSaved(item.job) &&
         (selectedSource === "All" || (item.job.source || "Unknown") === selectedSource)
       );
 
