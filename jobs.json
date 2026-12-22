@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T19:49:43.648207+00:00",
-  "total_jobs": 559,
+  "updated_at": "2026-12-22T23:45:25.028515+00:00",
+  "total_jobs": 504,
   "jobs": [
     {
       "title": "Lead AI/ML Engineer",
@@ -69,28 +69,6 @@
       "date_posted": "2026-12-22"
     },
     {
-      "title": "AI Engineering Leader -Senior Manager",
-      "company": "Staffington",
-      "location": "Hyderabad, Bengaluru, India",
-      "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-ai-engineering-leader-senior-manager-staffington-hyderabad-bengaluru-18-to-23-years-211226014528",
-      "score": 142,
-      "target_company": false,
-      "date_posted": "2026-12-21"
-    },
-    {
-      "title": "AI Engineering Leader -Director",
-      "company": "Staffington",
-      "location": "Hyderabad, Bengaluru, India",
-      "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-ai-engineering-leader-director-staffington-hyderabad-bengaluru-23-to-26-years-211226013758",
-      "score": 142,
-      "target_company": false,
-      "date_posted": "2026-12-21"
-    },
-    {
       "title": "Tech Lead, Application Development 4C",
       "company": "Genpact",
       "location": "TS, India",
@@ -105,12 +83,12 @@
       "title": "Tech Lead, Application Development 4C",
       "company": "Genpact",
       "location": "TS, India",
-      "salary": "Not disclosed",
+      "salary": " nan - nan",
       "source": "indeed",
-      "url": "https://in.indeed.com/viewjob?jk=98491a18c1b75586",
+      "url": "https://in.indeed.com/viewjob?jk=e305bd8afd5d8636",
       "score": 135,
       "target_company": false,
-      "date_posted": "2026-12-18"
+      "date_posted": "2026-12-17"
     },
     {
       "title": "Staff II Engineer",
@@ -122,17 +100,6 @@
       "score": 132,
       "target_company": false,
       "date_posted": "2026-12-22"
-    },
-    {
-      "title": "AI Architect",
-      "company": "Arohak Technologies",
-      "location": "Hyderabad, India",
-      "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-ai-architect-arohak-technologies-hyderabad-12-to-20-years-291026038233",
-      "score": 132,
-      "target_company": false,
-      "date_posted": "2026-12-21"
     },
     {
       "title": "Principal Software Engineer",
@@ -164,6 +131,17 @@
       "source": "naukri",
       "url": "https://www.naukri.com/job-listings-gcp-genai-lead-engineer-ltm-kolkata-chennai-bengaluru-6-to-11-years-141226020286",
       "score": 127,
+      "target_company": false,
+      "date_posted": "2026-12-22"
+    },
+    {
+      "title": "Modernization Solution Architect",
+      "company": "5100 Kyndryl Solutions Private Limited",
+      "location": "KA, India",
+      "salary": " nan - nan",
+      "source": "indeed",
+      "url": "https://in.indeed.com/viewjob?jk=5b3cee8bc0dbe68e",
+      "score": 125,
       "target_company": false,
       "date_posted": "2026-12-22"
     },
@@ -302,7 +280,7 @@
     {
       "title": "Agentic AI Technology Lead",
       "company": "Infosys",
-      "location": "Hyderabad, Chennai, Bengaluru, India",
+      "location": "Chennai, Hyderabad, Bengaluru, India",
       "salary": " nan - nan",
       "source": "naukri",
       "url": "https://www.naukri.com/job-listings-agentic-ai-technology-lead-infosys-hyderabad-chennai-bengaluru-8-to-13-years-221226026146",
@@ -313,7 +291,7 @@
     {
       "title": "Agentic AI Technology Lead",
       "company": "Infosys",
-      "location": "Hyderabad, Chennai, Bengaluru, India",
+      "location": "Chennai, Hyderabad, Bengaluru, India",
       "salary": " nan - nan",
       "source": "naukri",
       "url": "https://www.naukri.com/job-listings-agentic-ai-technology-lead-infosys-hyderabad-chennai-bengaluru-12-to-18-years-221226026125",
@@ -344,28 +322,6 @@
       "date_posted": "2026-12-22"
     },
     {
-      "title": "AI/ML Lead | GenAI & Agentic AI | Hyderabad | Up To INR 45 LPA",
-      "company": "Neelaverse Technologies",
-      "location": "Hyderabad, India",
-      "salary": "INR 3000000.0 - 4500000.0",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-ai-ml-lead-genai-agentic-ai-hyderabad-up-to-inr-45-lpa-neelaverse-technologies-hyderabad-7-to-12-years-221226034507",
-      "score": 112,
-      "target_company": false,
-      "date_posted": "2026-12-22"
-    },
-    {
-      "title": "AI Architect | Agentic AI | Generative AI | Enterprise SaaS",
-      "company": "IVY Mobility",
-      "location": "Hyderabad, Bengaluru, Mumbai (All Areas), India",
-      "salary": "INR 5000000.0 - 6000000.0",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-ai-architect-agentic-ai-generative-ai-enterprise-saas-ivy-mobility-hyderabad-bengaluru-mumbai-all-areas-12-to-15-years-211226014987",
-      "score": 112,
-      "target_company": false,
-      "date_posted": "2026-12-21"
-    },
-    {
       "title": "GenAI RAG",
       "company": "Infosys",
       "location": "Chennai, Hyderabad, Bengaluru, India",
@@ -388,20 +344,9 @@
       "date_posted": "2026-12-22"
     },
     {
-      "title": "Salesforce Agentforce Technical lead",
-      "company": "Sbase Technologies",
-      "location": "Hyderabad, Pune, Bengaluru, India",
-      "salary": "INR 1500000.0 - 3000000.0",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-salesforce-agentforce-technical-lead-sbase-technologies-hyderabad-pune-bengaluru-7-to-10-years-221226018731",
-      "score": 110,
-      "target_company": false,
-      "date_posted": "2026-12-22"
-    },
-    {
       "title": "Generative AI _Infosys",
       "company": "Infosys",
-      "location": "Hyderabad, Chennai, Bengaluru, India",
+      "location": "Chennai, Hyderabad, Bengaluru, India",
       "salary": " nan - nan",
       "source": "naukri",
       "url": "https://www.naukri.com/job-listings-generative-ai-infosys-infosys-hyderabad-chennai-bengaluru-5-to-10-years-141226027745",
@@ -412,7 +357,7 @@
     {
       "title": "Generative AI Engineer_Infosys",
       "company": "Infosys",
-      "location": "Hyderabad, Chennai, Bengaluru, India",
+      "location": "Chennai, Hyderabad, Bengaluru, India",
       "salary": " nan - nan",
       "source": "naukri",
       "url": "https://www.naukri.com/job-listings-generative-ai-engineer-infosys-infosys-hyderabad-chennai-bengaluru-5-to-10-years-141226027735",
@@ -465,39 +410,6 @@
       "date_posted": "2026-12-18"
     },
     {
-      "title": "Generative AI Engineer",
-      "company": "Kornferry",
-      "location": "Hyderabad, India",
-      "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-generative-ai-engineer-kornferry-hyderabad-5-to-9-years-101226019308",
-      "score": 107,
-      "target_company": false,
-      "date_posted": "2026-12-21"
-    },
-    {
-      "title": "Advanced Engineer II, Investment Technology",
-      "company": "Invesco",
-      "location": "Hyderabad, India",
-      "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-advanced-engineer-ii-investment-technology-invesco-hyderabad-pvt-ltd-hyderabad-4-to-6-years-221226922017",
-      "score": 107,
-      "target_company": false,
-      "date_posted": "2026-12-22"
-    },
-    {
-      "title": "Data/AI Engineer (Databricks, AWS, Python, AI))",
-      "company": "Vanguard",
-      "location": "Hyderabad, India",
-      "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-data-ai-engineer-databricks-aws-python-ai-visco-information-technology-services-private-limi-ted-hyderabad-5-to-10-years-211226920744",
-      "score": 107,
-      "target_company": false,
-      "date_posted": "2026-12-21"
-    },
-    {
       "title": "Product Owner - PT/THIM",
       "company": "Mercedes-Benz Group",
       "location": "KA, India",
@@ -520,20 +432,9 @@
       "date_posted": "2026-12-18"
     },
     {
-      "title": "Servicenow Developer",
-      "company": "Element Infomatics",
-      "location": "Hyderabad, Pune, Bengaluru, India",
-      "salary": "INR 3250000.0 - 4750000.0",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-servicenow-developer-element-infomatics-hyderabad-pune-bengaluru-6-to-11-years-211226020922",
-      "score": 102,
-      "target_company": false,
-      "date_posted": "2026-12-21"
-    },
-    {
       "title": "Enterprise AI Platform Engineer",
       "company": "Infosys",
-      "location": "Hyderabad, Chennai, Bengaluru, India",
+      "location": "Chennai, Hyderabad, Bengaluru, India",
       "salary": " nan - nan",
       "source": "naukri",
       "url": "https://www.naukri.com/job-listings-enterprise-ai-platform-engineer-infosys-hyderabad-chennai-bengaluru-12-to-18-years-221226026084",
@@ -544,12 +445,23 @@
     {
       "title": "Enterprise AI Platform Engineer",
       "company": "Infosys",
-      "location": "Hyderabad, Chennai, Bengaluru, India",
+      "location": "Chennai, Hyderabad, Bengaluru, India",
       "salary": " nan - nan",
       "source": "naukri",
       "url": "https://www.naukri.com/job-listings-enterprise-ai-platform-engineer-infosys-hyderabad-chennai-bengaluru-8-to-13-years-221226026063",
       "score": 100,
       "target_company": true,
+      "date_posted": "2026-12-22"
+    },
+    {
+      "title": "Software Engineer Application Developer",
+      "company": "5100 Kyndryl Solutions Private Limited",
+      "location": "KA, India",
+      "salary": " None - nan",
+      "source": "indeed",
+      "url": "https://in.indeed.com/viewjob?jk=a0974a95a5a89f1b",
+      "score": 100,
+      "target_company": false,
       "date_posted": "2026-12-22"
     },
     {
@@ -564,34 +476,12 @@
       "date_posted": "2026-12-17"
     },
     {
-      "title": "Jr Agentic AI Engineer",
-      "company": "Proclink",
-      "location": "Hyderabad, India",
+      "title": "Senior Software Engineer",
+      "company": "5100 Kyndryl Solutions Private Limited",
+      "location": "TS, India",
       "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-jr-agentic-ai-engineer-proclink-hyderabad-3-to-5-years-181226029209",
-      "score": 100,
-      "target_company": false,
-      "date_posted": "2026-12-18"
-    },
-    {
-      "title": "Data Scientist – Generative AI / Agentic AI (AWS)",
-      "company": "NAM Info",
-      "location": "Hyderabad, Noida, Bengaluru, India",
-      "salary": "INR 0.0 - 2500000.0",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-data-scientist-generative-ai-agentic-ai-aws-nam-info-noida-hyderabad-bengaluru-10-to-17-years-181226016126",
-      "score": 100,
-      "target_company": false,
-      "date_posted": "2026-12-18"
-    },
-    {
-      "title": "AI Security Engineer",
-      "company": "Isolved Hcm",
-      "location": "Hyderabad, India",
-      "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-ai-security-engineer-isolved-hcm-hyderabad-4-to-8-years-221226031966",
+      "source": "indeed",
+      "url": "https://in.indeed.com/viewjob?jk=281de7dd10dff5b8",
       "score": 100,
       "target_company": false,
       "date_posted": "2026-12-22"
@@ -696,17 +586,6 @@
       "date_posted": "2026-12-22"
     },
     {
-      "title": "AVP, Software Development Engineer in Test (SDET)",
-      "company": "LPL Financial",
-      "location": "TS, India",
-      "salary": "Not disclosed",
-      "source": "indeed",
-      "url": "https://in.indeed.com/viewjob?jk=a07d80f997fbc25e",
-      "score": 98,
-      "target_company": false,
-      "date_posted": "2026-12-16"
-    },
-    {
       "title": "Large Language Model Architect",
       "company": "Accenture",
       "location": "Bengaluru, India",
@@ -773,17 +652,6 @@
       "date_posted": "2026-12-17"
     },
     {
-      "title": "I&P GN - Finance - Senior Manager - Process Excellence-PE",
-      "company": "Accenture",
-      "location": "Hyderabad, India",
-      "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-i-p-gn-finance-senior-manager-process-excellence-pe-accenture-solutions-pvt-ltd-hyderabad-12-to-14-years-221226927777",
-      "score": 97,
-      "target_company": true,
-      "date_posted": "2026-12-22"
-    },
-    {
       "title": "Dotnet Full stack with AI Manager",
       "company": "Anlage Infotech",
       "location": "Hyderabad, Bengaluru, India",
@@ -806,34 +674,12 @@
       "date_posted": "2026-12-16"
     },
     {
-      "title": "AI Engineer (LLM / Chatbot / RAG)",
-      "company": "Qentelli",
-      "location": "Hyderabad, India",
-      "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-ai-engineer-llm-chatbot-rag-qentelli-hyderabad-8-to-13-years-210826008255",
-      "score": 97,
-      "target_company": false,
-      "date_posted": "2026-12-19"
-    },
-    {
       "title": "Artificial Intelligence Engineer",
       "company": "Infosys",
-      "location": "Hyderabad, Chennai, Bengaluru, India",
+      "location": "Chennai, Hyderabad, Bengaluru, India",
       "salary": " nan - nan",
       "source": "naukri",
       "url": "https://www.naukri.com/job-listings-artificial-intelligence-engineer-infosys-hyderabad-chennai-bengaluru-8-to-13-years-121026036585",
-      "score": 95,
-      "target_company": true,
-      "date_posted": "2026-12-21"
-    },
-    {
-      "title": "Artificial Intelligence Engineer",
-      "company": "Infosys",
-      "location": "Hyderabad, Chennai, Bengaluru, India",
-      "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-artificial-intelligence-engineer-infosys-hyderabad-chennai-bengaluru-10-to-16-years-121026036596",
       "score": 95,
       "target_company": true,
       "date_posted": "2026-12-21"
@@ -850,12 +696,34 @@
       "date_posted": "2026-12-22"
     },
     {
-      "title": "Senior Technical Project Manager",
-      "company": "Naukri E-hire",
-      "location": "Hyderabad, India",
+      "title": "Artificial Intelligence Engineer",
+      "company": "Infosys",
+      "location": "Chennai, Hyderabad, Bengaluru, India",
       "salary": " nan - nan",
       "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-senior-technical-project-manager-naukri-e-hire-hyderabad-8-to-14-years-221226020571",
+      "url": "https://www.naukri.com/job-listings-artificial-intelligence-engineer-infosys-hyderabad-chennai-bengaluru-10-to-16-years-121026036596",
+      "score": 95,
+      "target_company": true,
+      "date_posted": "2026-12-21"
+    },
+    {
+      "title": "Senior Microsoft Dynamics 365 CRM Developer",
+      "company": "5100 Kyndryl Solutions Private Limited",
+      "location": "KA, India",
+      "salary": " nan - nan",
+      "source": "indeed",
+      "url": "https://in.indeed.com/viewjob?jk=18b86ba87c6ffca3",
+      "score": 95,
+      "target_company": false,
+      "date_posted": "2026-12-22"
+    },
+    {
+      "title": "Application Modernization Solution Architect",
+      "company": "5100 Kyndryl Solutions Private Limited",
+      "location": "KA, India",
+      "salary": " nan - nan",
+      "source": "indeed",
+      "url": "https://in.indeed.com/viewjob?jk=b11b9e366b0fd34a",
       "score": 95,
       "target_company": false,
       "date_posted": "2026-12-22"
@@ -960,39 +828,6 @@
       "date_posted": "2026-12-21"
     },
     {
-      "title": "AI Engineer",
-      "company": "Cornerstone",
-      "location": "Hyderabad, India",
-      "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-ai-engineer-cornerstone-ondemand-enterprise-indiaprivate-limited-hyderabad-2-to-7-years-211226922728",
-      "score": 90,
-      "target_company": false,
-      "date_posted": "2026-12-21"
-    },
-    {
-      "title": "Senior AI Developer - Technical Lead & Solution Engineering",
-      "company": "Navsan",
-      "location": "India",
-      "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-senior-ai-developer-technical-lead-solution-engineering-navsan-hyderabad-8-to-11-years-211226014471",
-      "score": 90,
-      "target_company": false,
-      "date_posted": "2026-12-21"
-    },
-    {
-      "title": "Sr AI Developer - Technical Lead & Solution Engineering",
-      "company": "Navsan",
-      "location": "Hyderabad, India",
-      "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-sr-ai-developer-technical-lead-solution-engineering-navsan-hyderabad-8-to-10-years-181226502781",
-      "score": 90,
-      "target_company": false,
-      "date_posted": "2026-12-18"
-    },
-    {
       "title": "Gen AI",
       "company": "Infosys",
       "location": "Hyderabad, Bengaluru, Mumbai (All Areas), India",
@@ -1026,17 +861,6 @@
       "date_posted": "2026-12-21"
     },
     {
-      "title": "Custom Software Engineer",
-      "company": "Accenture",
-      "location": "Hyderabad, India",
-      "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-hyderabad-2-to-7-years-211226917152",
-      "score": 87,
-      "target_company": true,
-      "date_posted": "2026-12-21"
-    },
-    {
       "title": "Solution Architect For Modern Data and AI Platforms Engineering",
       "company": "Wipro",
       "location": "Bengaluru, India",
@@ -1048,17 +872,6 @@
       "date_posted": "2026-12-21"
     },
     {
-      "title": "Lead AIML Engineer",
-      "company": "CGI",
-      "location": "Hyderabad, India",
-      "salary": "INR 2000000.0 - 3000000.0",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-lead-aiml-engineer-cgi-hyderabad-10-to-13-years-221226034587",
-      "score": 85,
-      "target_company": true,
-      "date_posted": "2026-12-22"
-    },
-    {
       "title": "Senior .NET Developer",
       "company": "HackerTrail",
       "location": "KA, India",
@@ -1068,6 +881,17 @@
       "score": 85,
       "target_company": false,
       "date_posted": "2026-12-17"
+    },
+    {
+      "title": "Application Services Technical Delivery Manager",
+      "company": "5100 Kyndryl Solutions Private Limited",
+      "location": "KA, India",
+      "salary": " nan - nan",
+      "source": "indeed",
+      "url": "https://in.indeed.com/viewjob?jk=5615b2d746923631",
+      "score": 85,
+      "target_company": false,
+      "date_posted": "2026-12-22"
     },
     {
       "title": "Technical Architect",
@@ -1101,6 +925,17 @@
       "score": 85,
       "target_company": false,
       "date_posted": "2026-12-17"
+    },
+    {
+      "title": "Application Services Technical Delivery Manager",
+      "company": "5100 Kyndryl Solutions Private Limited",
+      "location": "KA, India",
+      "salary": " nan - nan",
+      "source": "indeed",
+      "url": "https://in.indeed.com/viewjob?jk=40cc6ecca507aa7c",
+      "score": 85,
+      "target_company": false,
+      "date_posted": "2026-12-22"
     },
     {
       "title": "ServiceNow Technical Architect",
@@ -1147,17 +982,6 @@
       "date_posted": "2026-12-22"
     },
     {
-      "title": "Senior Manager",
-      "company": "Hexagon",
-      "location": "TS, India",
-      "salary": " nan - None",
-      "source": "indeed",
-      "url": "https://in.indeed.com/viewjob?jk=19eef2dfc0d69717",
-      "score": 85,
-      "target_company": false,
-      "date_posted": "2026-12-18"
-    },
-    {
       "title": "AVP Tech, Software Development",
       "company": "LPL Financial",
       "location": "TS, India",
@@ -1169,10 +993,21 @@
       "date_posted": "2026-12-18"
     },
     {
+      "title": "Senior Manager",
+      "company": "Hexagon",
+      "location": "TS, India",
+      "salary": " nan - None",
+      "source": "indeed",
+      "url": "https://in.indeed.com/viewjob?jk=19eef2dfc0d69717",
+      "score": 85,
+      "target_company": false,
+      "date_posted": "2026-12-18"
+    },
+    {
       "title": "Technical Architect",
       "company": "Excelsoft Technologies",
       "location": "Hyderabad, India",
-      "salary": " nan - nan",
+      "salary": "Not disclosed",
       "source": "naukri",
       "url": "https://www.naukri.com/job-listings-technical-architect-excel-soft-technologies-pvt-ltd-hyderabad-6-to-10-years-221226501391",
       "score": 85,
@@ -1182,12 +1017,23 @@
     {
       "title": "Java Spring Boot + Agentic AI Developer",
       "company": "Infosys",
-      "location": "Hyderabad, Chennai, Bengaluru, India",
+      "location": "Chennai, Hyderabad, Bengaluru, India",
       "salary": " nan - nan",
       "source": "naukri",
       "url": "https://www.naukri.com/job-listings-java-spring-boot-agentic-ai-developer-infosys-hyderabad-chennai-bengaluru-5-to-10-years-251126030614",
       "score": 83,
       "target_company": true,
+      "date_posted": "2026-12-22"
+    },
+    {
+      "title": "Quality Assurance Engineer III",
+      "company": "Pearson",
+      "location": "KA, India",
+      "salary": " nan - nan",
+      "source": "indeed",
+      "url": "https://in.indeed.com/viewjob?jk=4567d890032b8fe5",
+      "score": 83,
+      "target_company": false,
       "date_posted": "2026-12-22"
     },
     {
@@ -1200,6 +1046,17 @@
       "score": 83,
       "target_company": false,
       "date_posted": "2026-12-21"
+    },
+    {
+      "title": "Quality Assurance Engineer III",
+      "company": "Pearson",
+      "location": "TN, India",
+      "salary": " nan - nan",
+      "source": "indeed",
+      "url": "https://in.indeed.com/viewjob?jk=80932184a690e314",
+      "score": 83,
+      "target_company": false,
+      "date_posted": "2026-12-22"
     },
     {
       "title": "Responsible AI Engineer",
@@ -1226,7 +1083,7 @@
     {
       "title": "GEN AI",
       "company": "Infosys",
-      "location": "Hyderabad, Chennai, Bengaluru, India",
+      "location": "Chennai, Hyderabad, Bengaluru, India",
       "salary": " nan - nan",
       "source": "naukri",
       "url": "https://www.naukri.com/job-listings-gen-ai-infosys-hyderabad-chennai-bengaluru-6-to-11-years-141226021249",
@@ -1334,17 +1191,6 @@
       "date_posted": "2026-12-22"
     },
     {
-      "title": "Sr Software Engineer",
-      "company": "GE Vernova",
-      "location": "KA, India",
-      "salary": " nan - nan",
-      "source": "indeed",
-      "url": "https://in.indeed.com/viewjob?jk=ac3d2a7a45f2af21",
-      "score": 80,
-      "target_company": false,
-      "date_posted": "2026-12-22"
-    },
-    {
       "title": "Engineering Manager Java",
       "company": "Izmo",
       "location": "Bengaluru, India",
@@ -1422,6 +1268,17 @@
       "date_posted": "2026-12-22"
     },
     {
+      "title": "Senior .NET Software Engineer",
+      "company": "5100 Kyndryl Solutions Private Limited",
+      "location": "TN, India",
+      "salary": "Not disclosed",
+      "source": "indeed",
+      "url": "https://in.indeed.com/viewjob?jk=a21d0c64d9a8adca",
+      "score": 78,
+      "target_company": false,
+      "date_posted": "2026-12-22"
+    },
+    {
       "title": "Senior Full Stack Developer – .NET & Angular/ React",
       "company": "Mobile Programming India Pvt Ltd",
       "location": "KA, India",
@@ -1477,17 +1334,6 @@
       "date_posted": "2026-12-21"
     },
     {
-      "title": "Lead Engineer - C#, Software Tools Development",
-      "company": "Siemens Healthineers",
-      "location": "KA, India",
-      "salary": " nan - nan",
-      "source": "indeed",
-      "url": "https://in.indeed.com/viewjob?jk=c2b69289cb391367",
-      "score": 75,
-      "target_company": false,
-      "date_posted": "2026-12-17"
-    },
-    {
       "title": "Senior .NET Engineer",
       "company": "Miles Education",
       "location": "Bengaluru, India",
@@ -1508,6 +1354,17 @@
       "score": 75,
       "target_company": false,
       "date_posted": "2026-12-18"
+    },
+    {
+      "title": "Lead .NET / Azure Integration Engineer (Business Central / ERP)",
+      "company": "5100 Kyndryl Solutions Private Limited",
+      "location": "TN, India",
+      "salary": "Not disclosed",
+      "source": "indeed",
+      "url": "https://in.indeed.com/viewjob?jk=feb9ff5b16f5320c",
+      "score": 75,
+      "target_company": false,
+      "date_posted": "2026-12-22"
     },
     {
       "title": "Dot Net Technical Lead",
@@ -1565,17 +1422,6 @@
       "date_posted": "2026-12-22"
     },
     {
-      "title": "Senior AIML Engineer",
-      "company": "CGI",
-      "location": "Hyderabad, India",
-      "salary": "INR 1500000.0 - 2500000.0",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-senior-aiml-engineer-cgi-hyderabad-5-to-10-years-221226034545",
-      "score": 73,
-      "target_company": true,
-      "date_posted": "2026-12-22"
-    },
-    {
       "title": "AI Engineer",
       "company": "Golden Opportunities",
       "location": "Chennai, Pune, Bengaluru, India",
@@ -1620,17 +1466,6 @@
       "date_posted": "2026-12-22"
     },
     {
-      "title": "I&P GN - SC&E - Manager - Process Excellence-PE",
-      "company": "Accenture",
-      "location": "Hyderabad, India",
-      "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-i-p-gn-sc-e-manager-process-excellence-pe-accenture-solutions-pvt-ltd-hyderabad-7-to-12-years-211226917450",
-      "score": 72,
-      "target_company": true,
-      "date_posted": "2026-12-21"
-    },
-    {
       "title": "Forward Deployed Engineer / Architect",
       "company": "Recpro Technologies",
       "location": "Bengaluru, India",
@@ -1640,17 +1475,6 @@
       "score": 72,
       "target_company": false,
       "date_posted": "2026-12-18"
-    },
-    {
-      "title": "Head of Product Innovation  FMCG CPG Agentic AI",
-      "company": "IVY Mobility",
-      "location": "Hyderabad, Bengaluru, Mumbai (All Areas), India",
-      "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-head-of-product-innovation-fmcg-cpg-agentic-ai-ivy-mobility-hyderabad-bengaluru-mumbai-all-areas-10-to-15-years-211226015937",
-      "score": 72,
-      "target_company": false,
-      "date_posted": "2026-12-21"
     },
     {
       "title": ".NET Software Developer",
@@ -1742,14 +1566,14 @@
     },
     {
       "title": ".NET Software Engineer",
-      "company": "Avature",
+      "company": "5100 Kyndryl Solutions Private Limited",
       "location": "TN, India",
       "salary": "Not disclosed",
       "source": "indeed",
-      "url": "https://in.indeed.com/viewjob?jk=e77a7f856aadd36b",
+      "url": "https://in.indeed.com/viewjob?jk=c55408d6eadc2c1c",
       "score": 70,
       "target_company": false,
-      "date_posted": "2026-12-17"
+      "date_posted": "2026-12-22"
     },
     {
       "title": "Tech Lead",
@@ -1840,6 +1664,17 @@
       "date_posted": "2026-12-17"
     },
     {
+      "title": "Lead Application Support Analyst (.NET / .NET Core / AMS / DevOps)",
+      "company": "5100 Kyndryl Solutions Private Limited",
+      "location": "KA, India",
+      "salary": " nan - nan",
+      "source": "indeed",
+      "url": "https://in.indeed.com/viewjob?jk=60e4da3f8e540ae8",
+      "score": 67,
+      "target_company": false,
+      "date_posted": "2026-12-22"
+    },
+    {
       "title": "AI Architect",
       "company": "Talentboon Consulting",
       "location": "Mangaluru, Bengaluru, India",
@@ -1871,28 +1706,6 @@
       "score": 67,
       "target_company": false,
       "date_posted": "2026-12-22"
-    },
-    {
-      "title": "Super Urgent Opening For SnowFlakes Engineer with Cortex AI and DBT",
-      "company": "Genpact",
-      "location": "Hyderabad, Bengaluru, Delhi / NCR, India",
-      "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-super-urgent-opening-for-snowflakes-engineer-with-cortex-ai-and-dbt-genpact-hyderabad-bengaluru-delhi-ncr-13-to-23-years-181226016468",
-      "score": 67,
-      "target_company": false,
-      "date_posted": "2026-12-18"
-    },
-    {
-      "title": "Super Urgent Opening For SnowFlakes Engineer with Cortex AI and DBT",
-      "company": "Genpact",
-      "location": "Hyderabad, Bengaluru, Delhi / NCR, India",
-      "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-super-urgent-opening-for-snowflakes-engineer-with-cortex-ai-and-dbt-genpact-hyderabad-bengaluru-delhi-ncr-8-to-13-years-181226016416",
-      "score": 67,
-      "target_company": false,
-      "date_posted": "2026-12-18"
     },
     {
       "title": "GEN AI",
@@ -2027,17 +1840,6 @@
       "date_posted": "2026-12-22"
     },
     {
-      "title": "OMS Automation Lead",
-      "company": "GSPANN",
-      "location": "Hyderabad, Pune, Gurugram, India",
-      "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-oms-automation-lead-gspann-hyderabad-pune-gurugram-7-to-12-years-221226017376",
-      "score": 65,
-      "target_company": false,
-      "date_posted": "2026-12-22"
-    },
-    {
       "title": "ABAP Senior Developer with AI",
       "company": "SAP",
       "location": "Bengaluru, India",
@@ -2062,24 +1864,13 @@
     {
       "title": "Artificial Intelligence Engineer",
       "company": "Bahwan CyberTek",
-      "location": "Hyderabad, Chennai, Bengaluru, India",
+      "location": "Chennai, Hyderabad, Bengaluru, India",
       "salary": " nan - nan",
       "source": "naukri",
       "url": "https://www.naukri.com/job-listings-artificial-intelligence-engineer-bahwan-cybertek-hyderabad-chennai-bengaluru-7-to-12-years-181226028352",
       "score": 63,
       "target_company": false,
       "date_posted": "2026-12-18"
-    },
-    {
-      "title": "Ai ML Engineer",
-      "company": "Bahwan CyberTek",
-      "location": "Chennai, Hyderabad, Bengaluru, India",
-      "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-ai-ml-engineer-bahwan-cybertek-hyderabad-chennai-bengaluru-6-to-10-years-211226008116",
-      "score": 63,
-      "target_company": false,
-      "date_posted": "2026-12-21"
     },
     {
       "title": "Dot Net Developer",
@@ -2095,7 +1886,7 @@
     {
       "title": "GenAI Engineer",
       "company": "Kornferry",
-      "location": "Hyderabad, Bangalore Rural, Bengaluru, India",
+      "location": "Bangalore Rural, Hyderabad, Bengaluru, India",
       "salary": " nan - nan",
       "source": "naukri",
       "url": "https://www.naukri.com/job-listings-genai-engineer-kornferry-hyderabad-bangalore-rural-bengaluru-8-to-13-years-031226022958",
@@ -2225,50 +2016,6 @@
       "date_posted": "2026-12-22"
     },
     {
-      "title": "Custom Software Engineer",
-      "company": "Accenture",
-      "location": "Hyderabad, India",
-      "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-hyderabad-7-to-12-years-211226917305",
-      "score": 60,
-      "target_company": true,
-      "date_posted": "2026-12-21"
-    },
-    {
-      "title": "AI Native Software Engineer",
-      "company": "Accenture",
-      "location": "Hyderabad, India",
-      "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-ai-native-software-engineer-accenture-solutions-pvt-ltd-hyderabad-7-to-12-years-211226916996",
-      "score": 60,
-      "target_company": true,
-      "date_posted": "2026-12-21"
-    },
-    {
-      "title": "AI Native Software Engineer",
-      "company": "Accenture",
-      "location": "Hyderabad, India",
-      "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-ai-native-software-engineer-accenture-solutions-pvt-ltd-hyderabad-3-to-8-years-211226916272",
-      "score": 60,
-      "target_company": true,
-      "date_posted": "2026-12-21"
-    },
-    {
-      "title": "Custom Software Engineer",
-      "company": "Accenture",
-      "location": "Hyderabad, India",
-      "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-hyderabad-7-to-12-years-211226915788",
-      "score": 60,
-      "target_company": true,
-      "date_posted": "2026-12-21"
-    },
-    {
       "title": "Program Manager",
       "company": "Salesforce",
       "location": "Hyderabad, Pune, Bengaluru, India",
@@ -2313,23 +2060,23 @@
       "date_posted": "2026-12-22"
     },
     {
-      "title": "Agentic AI Developer",
-      "company": "Techie Horizon",
-      "location": "Hyderabad, Pune, Bengaluru, India",
-      "salary": "INR 600000.0 - 1600000.0",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-agentic-ai-developer-techie-horizon-hyderabad-pune-bengaluru-3-to-8-years-181226018272",
-      "score": 60,
-      "target_company": false,
-      "date_posted": "2026-12-18"
-    },
-    {
       "title": "AI Test Architect",
       "company": "People Prime Worldwide",
       "location": "Hyderabad, Pune, Bengaluru, India",
       "salary": "INR 150000.0 - 175000.0",
       "source": "naukri",
       "url": "https://www.naukri.com/job-listings-ai-test-architect-people-prime-worldwide-hyderabad-pune-bengaluru-8-to-11-years-221226028494",
+      "score": 58,
+      "target_company": false,
+      "date_posted": "2026-12-22"
+    },
+    {
+      "title": "Intelligent Automation Developer/ RPA Developer",
+      "company": "5100 Kyndryl Solutions Private Limited",
+      "location": "TN, India",
+      "salary": " nan - nan",
+      "source": "indeed",
+      "url": "https://in.indeed.com/viewjob?jk=3e4c37ac8e5fb91f",
       "score": 58,
       "target_company": false,
       "date_posted": "2026-12-22"
@@ -2344,17 +2091,6 @@
       "score": 58,
       "target_company": false,
       "date_posted": "2026-12-21"
-    },
-    {
-      "title": "Senior Site Reliability Engineer",
-      "company": "Staffington",
-      "location": "Hyderabad, India",
-      "salary": "INR 3000000.0 - 4500000.0",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-senior-site-reliability-engineer-staffington-hyderabad-6-to-11-years-221226029956",
-      "score": 58,
-      "target_company": false,
-      "date_posted": "2026-12-22"
     },
     {
       "title": "Guidewire Architect",
@@ -2436,46 +2172,13 @@
     {
       "title": "AI Champion / Architect",
       "company": "Zetamicron Technologies",
-      "location": "Hyderabad, Chennai, Bengaluru, India",
+      "location": "Chennai, Hyderabad, Bengaluru, India",
       "salary": "INR 7000000.0 - 9000000.0",
       "source": "naukri",
       "url": "https://www.naukri.com/job-listings-ai-champion-architect-zetamicron-technologies-hyderabad-chennai-bengaluru-15-to-24-years-221226022486",
       "score": 57,
       "target_company": false,
       "date_posted": "2026-12-22"
-    },
-    {
-      "title": "Servicenow Lead",
-      "company": "Wintech Services",
-      "location": "Hyderabad, India",
-      "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-servicenow-lead-wintech-services-hyderabad-8-to-11-years-240726009445",
-      "score": 57,
-      "target_company": false,
-      "date_posted": "2026-12-22"
-    },
-    {
-      "title": "Salesforce Developer",
-      "company": "Anlage Infotech",
-      "location": "Hyderabad, Pune, Bengaluru, India",
-      "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-salesforce-developer-anlage-infotech-hyderabad-pune-bengaluru-7-to-12-years-211226024408",
-      "score": 57,
-      "target_company": false,
-      "date_posted": "2026-12-21"
-    },
-    {
-      "title": "Salesforce Apex Sr consultant",
-      "company": "Anlage Infotech",
-      "location": "Hyderabad, Pune, Bengaluru, India",
-      "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-salesforce-apex-sr-consultant-anlage-infotech-hyderabad-pune-bengaluru-6-to-10-years-181126012497",
-      "score": 57,
-      "target_company": false,
-      "date_posted": "2026-12-21"
     },
     {
       "title": "Genesys Architect",
@@ -2564,17 +2267,6 @@
       "score": 55,
       "target_company": true,
       "date_posted": "2026-12-19"
-    },
-    {
-      "title": "AI Native Software Engineer",
-      "company": "Accenture",
-      "location": "Hyderabad, India",
-      "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-ai-native-software-engineer-accenture-solutions-pvt-ltd-hyderabad-5-to-10-years-171226920912",
-      "score": 55,
-      "target_company": true,
-      "date_posted": "2026-12-17"
     },
     {
       "title": "OneStream Architect",
@@ -2731,39 +2423,6 @@
       "date_posted": "2026-12-22"
     },
     {
-      "title": "AI Developer",
-      "company": "Qentelli",
-      "location": "Hyderabad, India",
-      "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-ai-developer-qentelli-hyderabad-6-to-11-years-251126021542",
-      "score": 55,
-      "target_company": false,
-      "date_posted": "2026-12-22"
-    },
-    {
-      "title": "Gen AI Engineer",
-      "company": "Qentelli",
-      "location": "Hyderabad, India",
-      "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-gen-ai-engineer-qentelli-hyderabad-4-to-8-years-301126031792",
-      "score": 55,
-      "target_company": false,
-      "date_posted": "2026-12-21"
-    },
-    {
-      "title": "Azure AI ML Developer",
-      "company": "Elabs Infotech",
-      "location": "Hyderabad, Pune, Bengaluru, India",
-      "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-azure-ai-ml-developer-elabs-infotech-hyderabad-pune-bengaluru-5-to-10-years-101126014501",
-      "score": 55,
-      "target_company": false,
-      "date_posted": "2026-12-22"
-    },
-    {
       "title": "Dotnet Developer",
       "company": "Clifyx Technology",
       "location": "Bengaluru, India",
@@ -2776,14 +2435,14 @@
     },
     {
       "title": "Application Support Analyst- Data & Azure",
-      "company": "Avature",
+      "company": "5100 Kyndryl Solutions Private Limited",
       "location": "TN, India",
       "salary": "Not disclosed",
       "source": "indeed",
-      "url": "https://in.indeed.com/viewjob?jk=c3068fd5d4b376b8",
+      "url": "https://in.indeed.com/viewjob?jk=ad8e6331e9354dbf",
       "score": 53,
       "target_company": false,
-      "date_posted": "2026-12-18"
+      "date_posted": "2026-12-22"
     },
     {
       "title": "Python GenAI Developer / AI Engineer",
@@ -2799,7 +2458,7 @@
     {
       "title": "GenAI / Agentic AI Engineer 2026",
       "company": "Infosys",
-      "location": "Hyderabad, Chennai, Bengaluru, India",
+      "location": "Chennai, Hyderabad, Bengaluru, India",
       "salary": " nan - nan",
       "source": "naukri",
       "url": "https://www.naukri.com/job-listings-genai-agentic-ai-engineer-2026-infosys-hyderabad-chennai-bengaluru-5-to-10-years-231126026558",
@@ -2810,7 +2469,7 @@
     {
       "title": "GenAI / Agentic AI Engineer 2026",
       "company": "Infosys",
-      "location": "Hyderabad, Chennai, Bengaluru, India",
+      "location": "Chennai, Hyderabad, Bengaluru, India",
       "salary": " nan - nan",
       "source": "naukri",
       "url": "https://www.naukri.com/job-listings-genai-agentic-ai-engineer-2026-infosys-hyderabad-chennai-bengaluru-10-to-16-years-231126026559",
@@ -2821,18 +2480,7 @@
     {
       "title": "Gen AI Engineer or Agentic Ai Engineer_Infosys",
       "company": "Infosys",
-      "location": "Hyderabad, Chennai, Bengaluru, India",
-      "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-gen-ai-engineer-or-agentic-ai-engineer-infosys-infosys-hyderabad-chennai-bengaluru-10-to-15-years-151226037563",
-      "score": 52,
-      "target_company": true,
-      "date_posted": "2026-12-22"
-    },
-    {
-      "title": "Gen AI Engineer or Agentic Ai Engineer_Infosys",
-      "company": "Infosys",
-      "location": "Hyderabad, Chennai, Bengaluru, India",
+      "location": "Chennai, Hyderabad, Bengaluru, India",
       "salary": " nan - nan",
       "source": "naukri",
       "url": "https://www.naukri.com/job-listings-gen-ai-engineer-or-agentic-ai-engineer-infosys-infosys-hyderabad-chennai-bengaluru-5-to-10-years-151226037557",
@@ -2841,15 +2489,15 @@
       "date_posted": "2026-12-22"
     },
     {
-      "title": "Ai Architect",
-      "company": "Epam Systems",
-      "location": "Hyderabad, Pune, Bengaluru, India",
+      "title": "Gen AI Engineer or Agentic Ai Engineer_Infosys",
+      "company": "Infosys",
+      "location": "Chennai, Hyderabad, Bengaluru, India",
       "salary": " nan - nan",
       "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-ai-architect-epam-systems-hyderabad-pune-bengaluru-10-to-20-years-211226023036",
+      "url": "https://www.naukri.com/job-listings-gen-ai-engineer-or-agentic-ai-engineer-infosys-infosys-hyderabad-chennai-bengaluru-10-to-15-years-151226037563",
       "score": 52,
       "target_company": true,
-      "date_posted": "2026-12-21"
+      "date_posted": "2026-12-22"
     },
     {
       "title": "DotnetFSD with Generative AI - Manager",
@@ -2971,17 +2619,6 @@
       "score": 50,
       "target_company": true,
       "date_posted": "2026-12-18"
-    },
-    {
-      "title": "Custom Software Engineer",
-      "company": "Accenture",
-      "location": "Hyderabad, India",
-      "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-hyderabad-10-to-15-years-211226917012",
-      "score": 50,
-      "target_company": true,
-      "date_posted": "2026-12-21"
     },
     {
       "title": ".Net Developer/ Lead Dotnet Developer",
@@ -3204,17 +2841,6 @@
       "date_posted": "2026-12-22"
     },
     {
-      "title": "AI / ML Engineer",
-      "company": "Accenture",
-      "location": "Bengaluru, India",
-      "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-ai-ml-engineer-accenture-solutions-pvt-ltd-bengaluru-3-to-8-years-221226915565",
-      "score": 45,
-      "target_company": true,
-      "date_posted": "2026-12-22"
-    },
-    {
       "title": "Solution Architect",
       "company": "Accenture",
       "location": "Chennai, India",
@@ -3283,7 +2909,7 @@
     {
       "title": "AI/ML Engineer",
       "company": "Black And White Business Solutions",
-      "location": "Hyderabad, Chennai, Bengaluru, India",
+      "location": "Chennai, Hyderabad, Bengaluru, India",
       "salary": "INR 2000000.0 - 3000000.0",
       "source": "naukri",
       "url": "https://www.naukri.com/job-listings-ai-ml-engineer-black-and-white-business-solutions-hyderabad-chennai-bengaluru-5-to-10-years-221226020367",
@@ -3358,39 +2984,6 @@
       "date_posted": "2026-12-17"
     },
     {
-      "title": "ServiceNow Technical Architect",
-      "company": "Brace Infotech",
-      "location": "Hyderabad, India",
-      "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-servicenow-technical-architect-brace-infotech-private-limited-hyderabad-8-to-13-years-181226502795",
-      "score": 45,
-      "target_company": false,
-      "date_posted": "2026-12-18"
-    },
-    {
-      "title": "Technical Architect - Communication Cloud",
-      "company": "Salesforce",
-      "location": "Hyderabad, India",
-      "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-technical-architect-communication-cloud-salesforce-hyderabad-8-to-13-years-161226502954",
-      "score": 45,
-      "target_company": false,
-      "date_posted": "2026-12-16"
-    },
-    {
-      "title": "AI Engineer_FullTime_5+ Years_Hyd/Pune",
-      "company": "Tekgence",
-      "location": "Hyderabad, Pune, India",
-      "salary": "INR 1800000.0 - 2500000.0",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-ai-engineer-fulltime-5-years-hyd-pune-tekgence-hyderabad-pune-5-to-10-years-221226022577",
-      "score": 45,
-      "target_company": false,
-      "date_posted": "2026-12-22"
-    },
-    {
       "title": "Data Scientist-Artificial Intelligence",
       "company": "IBM",
       "location": "Bengaluru, India",
@@ -3430,28 +3023,6 @@
       "salary": " nan - nan",
       "source": "naukri",
       "url": "https://www.naukri.com/job-listings-kafka-professional-infosys-limited-hyderabad-5-to-10-years-211226920100",
-      "score": 43,
-      "target_company": true,
-      "date_posted": "2026-12-21"
-    },
-    {
-      "title": "Data Scientist-Artificial Intelligence",
-      "company": "IBM",
-      "location": "Hyderabad, India",
-      "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-data-scientist-artificial-intelligence-ibm-india-pvt-limited-hyderabad-18-to-20-years-211226917658",
-      "score": 43,
-      "target_company": true,
-      "date_posted": "2026-12-21"
-    },
-    {
-      "title": "Data Scientist-Artificial Intelligence",
-      "company": "IBM",
-      "location": "Hyderabad, India",
-      "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-data-scientist-artificial-intelligence-ibm-india-pvt-limited-hyderabad-18-to-20-years-211226917589",
       "score": 43,
       "target_company": true,
       "date_posted": "2026-12-21"
@@ -3512,17 +3083,6 @@
       "date_posted": "2026-12-18"
     },
     {
-      "title": "Senior Technical Lead",
-      "company": "HCLTech",
-      "location": "Hyderabad, India",
-      "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-senior-technical-lead-hcltech-hyderabad-9-to-12-years-221226025988",
-      "score": 42,
-      "target_company": true,
-      "date_posted": "2026-12-22"
-    },
-    {
       "title": "Lead Software Engineer",
       "company": "Kornferry",
       "location": "Bengaluru, India",
@@ -3569,7 +3129,7 @@
     {
       "title": "AI Tester",
       "company": "enGen Global",
-      "location": "Hyderabad, Chennai, India",
+      "location": "Chennai, Hyderabad, India",
       "salary": " nan - nan",
       "source": "naukri",
       "url": "https://www.naukri.com/job-listings-ai-tester-engen-global-hyderabad-chennai-6-to-9-years-221226030883",
@@ -3688,28 +3248,6 @@
       "date_posted": "2026-12-21"
     },
     {
-      "title": "AI Native Software Engineer",
-      "company": "Accenture",
-      "location": "Hyderabad, India",
-      "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-ai-native-software-engineer-accenture-solutions-pvt-ltd-hyderabad-5-to-10-years-171226920869",
-      "score": 40,
-      "target_company": true,
-      "date_posted": "2026-12-17"
-    },
-    {
-      "title": "AI Native Software Engineer",
-      "company": "Accenture",
-      "location": "Hyderabad, India",
-      "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-ai-native-software-engineer-accenture-solutions-pvt-ltd-hyderabad-5-to-10-years-171226920656",
-      "score": 40,
-      "target_company": true,
-      "date_posted": "2026-12-17"
-    },
-    {
       "title": "Lead Python Full Stack Developer ( React.Js+ GraphQL)_ Exp: 10+ years",
       "company": "Atyeti",
       "location": "Chennai, Pune, Bengaluru, India",
@@ -3767,7 +3305,7 @@
     {
       "title": "MLOps Engineer",
       "company": "Kanary Staffing",
-      "location": "Hyderabad, Chennai, Bengaluru, India",
+      "location": "Chennai, Hyderabad, Bengaluru, India",
       "salary": "INR 1000000.0 - 1800000.0",
       "source": "naukri",
       "url": "https://www.naukri.com/job-listings-mlops-engineer-kanary-staffing-hyderabad-chennai-bengaluru-6-to-10-years-181226014730",
@@ -3818,28 +3356,6 @@
       "score": 40,
       "target_company": false,
       "date_posted": "2026-12-16"
-    },
-    {
-      "title": "Artificial Intelligence Engineer",
-      "company": "Iitjobs Inc.",
-      "location": "Hyderabad, India",
-      "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-artificial-intelligence-engineer-iitjobs-inc-hyderabad-4-to-9-years-191226017673",
-      "score": 40,
-      "target_company": false,
-      "date_posted": "2026-12-19"
-    },
-    {
-      "title": "Exciting job at HCL---- Delivery Director/Data & AI Practice Director",
-      "company": "HCLTech",
-      "location": "Hyderabad, India",
-      "salary": "INR 3500000.0 - 6000000.0",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-exciting-at-hcl-delivery-director-data-ai-practice-director-hcltech-hyderabad-17-to-23-years-221226031468",
-      "score": 39,
-      "target_company": true,
-      "date_posted": "2026-12-22"
     },
     {
       "title": "Consultant -Process Excellence",
@@ -3932,7 +3448,7 @@
     {
       "title": "Agentic AI Developer",
       "company": "Techstar Group",
-      "location": "Hyderabad, Kolkata, Bengaluru, India",
+      "location": "Kolkata, Hyderabad, Bengaluru, India",
       "salary": " nan - nan",
       "source": "naukri",
       "url": "https://www.naukri.com/job-listings-agentic-ai-developer-techstar-software-development-india-pvt-ltd-kolkata-hyderabad-bengaluru-5-to-7-years-221226927437",
@@ -4018,17 +3534,6 @@
       "date_posted": "2026-12-22"
     },
     {
-      "title": "Looking For Dynatrace- Observability Engineer",
-      "company": "Tech Mahindra",
-      "location": "Pune, Bengaluru, Delhi / NCR, India",
-      "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-looking-for-dynatrace-observability-engineer-tech-mahindra-pune-bengaluru-delhi-ncr-7-to-10-years-051026002823",
-      "score": 37,
-      "target_company": true,
-      "date_posted": "2026-12-21"
-    },
-    {
       "title": "GenAI-Infosys",
       "company": "Infosys",
       "location": "Chennai, Ahmedabad, Bengaluru, India",
@@ -4064,7 +3569,7 @@
     {
       "title": "GenAI / AI Solutions Engineer For Big MNC Client For Hybrid Mode",
       "company": "Anlage Infotech",
-      "location": "Hyderabad, Noida, Bengaluru, India",
+      "location": "Noida, Hyderabad, Bengaluru, India",
       "salary": "INR 2000000.0 - 2750000.0",
       "source": "naukri",
       "url": "https://www.naukri.com/job-listings-genai-ai-solutions-engineer-for-big-mnc-client-for-hybrid-mode-anlage-infotech-noida-hyderabad-bengaluru-7-to-12-years-171226036038",
@@ -4129,22 +3634,22 @@
     },
     {
       "title": "Agentic AI Professional",
-      "company": "Suzva Software Technologies",
+      "company": "Techservices Partners",
       "location": "India",
       "salary": " nan - nan",
       "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-agentic-ai-professional-suzva-software-technology-chennai-5-to-10-years-221226913903",
+      "url": "https://www.naukri.com/job-listings-agentic-ai-professional-tspaus-com-chennai-5-to-10-years-221226913904",
       "score": 37,
       "target_company": false,
       "date_posted": "2026-12-22"
     },
     {
       "title": "Agentic AI Professional",
-      "company": "Techservices Partners",
+      "company": "Suzva Software Technologies",
       "location": "India",
       "salary": " nan - nan",
       "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-agentic-ai-professional-tspaus-com-chennai-5-to-10-years-221226913904",
+      "url": "https://www.naukri.com/job-listings-agentic-ai-professional-suzva-software-technology-chennai-5-to-10-years-221226913903",
       "score": 37,
       "target_company": false,
       "date_posted": "2026-12-22"
@@ -4170,17 +3675,6 @@
       "score": 37,
       "target_company": false,
       "date_posted": "2026-12-22"
-    },
-    {
-      "title": "Software Developer- AI",
-      "company": "Opentext",
-      "location": "Hyderabad, India",
-      "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-software-developer-ai-opentext-technologies-india-pvt-ltd-hyderabad-2-to-7-years-171226928787",
-      "score": 37,
-      "target_company": false,
-      "date_posted": "2026-12-17"
     },
     {
       "title": "Application Architect-RDBMS",
@@ -4238,6 +3732,17 @@
       "date_posted": "2026-12-22"
     },
     {
+      "title": "Java and Flutter Developer",
+      "company": "Micro Wings",
+      "location": "Chennai, India",
+      "salary": " nan - nan",
+      "source": "naukri",
+      "url": "https://www.naukri.com/job-listings-java-and-flutter-developer-micro-wings-chennai-2-to-6-years-231226004122",
+      "score": 33,
+      "target_company": false,
+      "date_posted": "2026-12-22"
+    },
+    {
       "title": "AI Developer - AI Architecture/ AI-in-the-loop/ LLM Output Control",
       "company": "Techservices Partners",
       "location": "Hyderabad, Pune, Chennai, India",
@@ -4262,7 +3767,7 @@
     {
       "title": "AI Developer - AI Architecture/ AI-in-the-loop/ LLM Output Control",
       "company": "Suzva Software Technologies",
-      "location": "Hyderabad, Pune, Chennai, India",
+      "location": "Chennai, Hyderabad, Pune, India",
       "salary": " nan - nan",
       "source": "naukri",
       "url": "https://www.naukri.com/job-listings-ai-developer-ai-architecture-ai-in-the-loop-llm-output-control-suzva-software-technology-hyderabad-pune-chennai-2-to-7-years-221226923229",
@@ -4291,17 +3796,6 @@
       "score": 33,
       "target_company": false,
       "date_posted": "2026-12-16"
-    },
-    {
-      "title": "Senior Conversational Developer",
-      "company": "DAZN",
-      "location": "Hyderabad, India",
-      "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-senior-conversational-developer-dazn-hyderabad-5-to-10-years-221226025270",
-      "score": 33,
-      "target_company": false,
-      "date_posted": "2026-12-22"
     },
     {
       "title": "Custom Software Engineer",
@@ -4469,17 +3963,6 @@
       "date_posted": "2026-12-21"
     },
     {
-      "title": "AI Agent Developer",
-      "company": "PwC Acceleration Center India",
-      "location": "Hyderabad, Gurugram, Bengaluru, India",
-      "salary": "INR 1200000.0 - 2200000.0",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-ai-agent-developer-pwc-acceleration-center-india-hyderabad-gurugram-bengaluru-4-to-8-years-251126023715",
-      "score": 30,
-      "target_company": true,
-      "date_posted": "2026-12-18"
-    },
-    {
       "title": ".Net -  Software Engineer (SE)",
       "company": "Coforge",
       "location": "Bengaluru, India",
@@ -4563,6 +4046,17 @@
       "salary": " nan - nan",
       "source": "indeed",
       "url": "https://in.indeed.com/viewjob?jk=3aacee79740cc074",
+      "score": 30,
+      "target_company": false,
+      "date_posted": "2026-12-22"
+    },
+    {
+      "title": "Artificial Intelligence Developer",
+      "company": "Wissenpro It Solutions",
+      "location": "Bengaluru, India",
+      "salary": "INR 3500000.0 - 5000000.0",
+      "source": "naukri",
+      "url": "https://www.naukri.com/job-listings-artificial-intelligence-developer-wissenpro-it-solutions-bengaluru-5-to-10-years-151226019138",
       "score": 30,
       "target_company": false,
       "date_posted": "2026-12-22"
@@ -4724,7 +4218,7 @@
     {
       "title": "Job opening -AI Eng-Dubai/ Hyd/Chennai/ Noida",
       "company": "Techcarrot Fz-llc",
-      "location": "Hyderabad, Dubai, Chennai, India",
+      "location": "Chennai, Dubai, Hyderabad, India",
       "salary": " nan - nan",
       "source": "naukri",
       "url": "https://www.naukri.com/job-listings-opening-ai-eng-dubai-hyd-chennai-noida-techcarrot-fz-llc-hyderabad-chennai-dubai-5-to-10-years-211126013840",
@@ -4786,50 +4280,6 @@
       "score": 30,
       "target_company": false,
       "date_posted": "2026-12-16"
-    },
-    {
-      "title": "Technical Manager - DFX",
-      "company": "Quest Global",
-      "location": "Hyderabad, India",
-      "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-technical-manager-dfx-quest-global-engineering-services-private-limited-hyderabad-9-to-12-years-211226506889",
-      "score": 30,
-      "target_company": false,
-      "date_posted": "2026-12-21"
-    },
-    {
-      "title": "M365 Technical Architect role",
-      "company": "Hitachi Solutions",
-      "location": "Hyderabad, India",
-      "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-m365-technical-architect-role-hitachi-solutions-hyderabad-7-to-12-years-211226503894",
-      "score": 30,
-      "target_company": false,
-      "date_posted": "2026-12-21"
-    },
-    {
-      "title": "Principal AI Engineer",
-      "company": "Sightspectrum",
-      "location": "Hyderabad, Gurugram, India",
-      "salary": "INR 0.0 - 3200000.0",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-principal-ai-engineer-sightspectrum-hyderabad-gurugram-8-to-10-years-221226010398",
-      "score": 30,
-      "target_company": false,
-      "date_posted": "2026-12-22"
-    },
-    {
-      "title": "Senior AI/ML Engineer - Solution Architect",
-      "company": "Prophecy Technologies",
-      "location": "Hyderabad, India",
-      "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-senior-ai-ml-engineer-solution-architect-prophecy-technologies-hyderabad-5-to-9-years-181226505243",
-      "score": 30,
-      "target_company": false,
-      "date_posted": "2026-12-18"
     },
     {
       "title": "Application Architect-Hybrid Cloud Manage",
@@ -4995,17 +4445,6 @@
       "score": 27,
       "target_company": true,
       "date_posted": "2026-12-22"
-    },
-    {
-      "title": "AI / ML Engineer",
-      "company": "Accenture",
-      "location": "Hyderabad, India",
-      "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-ai-ml-engineer-accenture-solutions-pvt-ltd-hyderabad-7-to-12-years-211226915849",
-      "score": 27,
-      "target_company": true,
-      "date_posted": "2026-12-21"
     },
     {
       "title": "Senior Sales Manager",
@@ -5321,7 +4760,7 @@
       "location": "Bengaluru, India",
       "salary": " nan - nan",
       "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-12-to-17-years-171226920881",
+      "url": "https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-7-to-12-years-171226920883",
       "score": 22,
       "target_company": true,
       "date_posted": "2026-12-17"
@@ -5332,7 +4771,7 @@
       "location": "Bengaluru, India",
       "salary": " nan - nan",
       "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-7-to-12-years-171226920883",
+      "url": "https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-12-to-17-years-171226920881",
       "score": 22,
       "target_company": true,
       "date_posted": "2026-12-17"
@@ -5369,17 +4808,6 @@
       "score": 22,
       "target_company": true,
       "date_posted": "2026-12-21"
-    },
-    {
-      "title": "Custom Software Engineer",
-      "company": "Accenture",
-      "location": "Hyderabad, India",
-      "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-hyderabad-5-to-10-years-171226920147",
-      "score": 22,
-      "target_company": true,
-      "date_posted": "2026-12-17"
     },
     {
       "title": "IQE - AI Software Engineer",
@@ -5910,17 +5338,6 @@
       "date_posted": "2026-12-22"
     },
     {
-      "title": "AI Engineer",
-      "company": "Naukri Assist",
-      "location": "Hyderabad, India",
-      "salary": "INR 2000000.0 - 2400000.0",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-ai-engineer-naukri-assist-hyderabad-5-to-10-years-211226009112",
-      "score": 15,
-      "target_company": false,
-      "date_posted": "2026-12-21"
-    },
-    {
       "title": "GEN AI Engineer",
       "company": "Quess IT Solutions",
       "location": "Bengaluru, India",
@@ -5996,17 +5413,6 @@
       "score": 10,
       "target_company": true,
       "date_posted": "2026-12-22"
-    },
-    {
-      "title": "Custom Software Engineer",
-      "company": "Accenture",
-      "location": "Hyderabad, India",
-      "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-hyderabad-2-to-7-years-181226921456",
-      "score": 10,
-      "target_company": true,
-      "date_posted": "2026-12-18"
     },
     {
       "title": ".net developer",
@@ -6092,17 +5498,6 @@
       "salary": "INR 600000.0 - 720000.0",
       "source": "naukri",
       "url": "https://www.naukri.com/job-listings-senior-full-stack-developer-revest-solutions-hyderabad-5-to-10-years-221226032025",
-      "score": 10,
-      "target_company": false,
-      "date_posted": "2026-12-22"
-    },
-    {
-      "title": "AI Engineer",
-      "company": "Insight Global",
-      "location": "Hyderabad, India",
-      "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-ai-engineer-insight-global-hyderabad-6-to-11-years-070826039386",
       "score": 10,
       "target_company": false,
       "date_posted": "2026-12-22"
