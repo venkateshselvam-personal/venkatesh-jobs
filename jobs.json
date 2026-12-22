@@ -1,7 +1,18 @@
 {
-  "updated_at": "2026-12-21T21:32:22.483133+00:00",
-  "total_jobs": 569,
+  "updated_at": "2026-12-22T01:13:46.702040+00:00",
+  "total_jobs": 571,
   "jobs": [
+    {
+      "title": "Lead AI or ML Engineer",
+      "company": "Optum",
+      "location": "KA, India",
+      "salary": " nan - nan",
+      "source": "indeed",
+      "url": "https://in.indeed.com/viewjob?jk=880360c1271ed6f2",
+      "score": 165,
+      "target_company": false,
+      "date_posted": "2026-12-22"
+    },
     {
       "title": "GenAI Architect",
       "company": "Citiustech",
@@ -56,17 +67,6 @@
       "score": 135,
       "target_company": false,
       "date_posted": "2026-12-21"
-    },
-    {
-      "title": "Tech Lead, Application Development 4C",
-      "company": "Genpact",
-      "location": "TS, India",
-      "salary": " nan - nan",
-      "source": "indeed",
-      "url": "https://in.indeed.com/viewjob?jk=e305bd8afd5d8636",
-      "score": 135,
-      "target_company": false,
-      "date_posted": "2026-12-17"
     },
     {
       "title": "AI Architect",
@@ -1103,23 +1103,23 @@
       "date_posted": "2026-12-15"
     },
     {
-      "title": "Senior Manager",
-      "company": "Hexagon",
-      "location": "TS, India",
-      "salary": " nan - None",
-      "source": "indeed",
-      "url": "https://in.indeed.com/viewjob?jk=19eef2dfc0d69717",
-      "score": 85,
-      "target_company": false,
-      "date_posted": "2026-12-18"
-    },
-    {
       "title": "AVP Tech, Software Development",
       "company": "LPL Financial",
       "location": "TS, India",
       "salary": " nan - nan",
       "source": "indeed",
       "url": "https://in.indeed.com/viewjob?jk=d5863db89335fa9b",
+      "score": 85,
+      "target_company": false,
+      "date_posted": "2026-12-18"
+    },
+    {
+      "title": "Senior Manager",
+      "company": "Hexagon",
+      "location": "TS, India",
+      "salary": " nan - None",
+      "source": "indeed",
+      "url": "https://in.indeed.com/viewjob?jk=19eef2dfc0d69717",
       "score": 85,
       "target_company": false,
       "date_posted": "2026-12-18"
@@ -1273,7 +1273,7 @@
       "location": "Hyderabad, India",
       "salary": " nan - nan",
       "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-hyderabad-2-to-5-years-151226922742",
+      "url": "https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-hyderabad-2-to-5-years-151226922743",
       "score": 80,
       "target_company": true,
       "date_posted": "2026-12-15"
@@ -1284,7 +1284,7 @@
       "location": "Hyderabad, India",
       "salary": " nan - nan",
       "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-hyderabad-2-to-5-years-151226922743",
+      "url": "https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-hyderabad-2-to-5-years-151226922742",
       "score": 80,
       "target_company": true,
       "date_posted": "2026-12-15"
@@ -1829,17 +1829,6 @@
       "date_posted": "2026-12-21"
     },
     {
-      "title": "Senior Staff Site Reliability Engineer",
-      "company": "ServiceTitan",
-      "location": "KA, India",
-      "salary": " nan - nan",
-      "source": "indeed",
-      "url": "https://in.indeed.com/viewjob?jk=9fd8b30cdf7597e2",
-      "score": 68,
-      "target_company": false,
-      "date_posted": "2026-12-15"
-    },
-    {
       "title": "Gen Ai Engineer",
       "company": "Basebiz",
       "location": "Chennai, India",
@@ -2027,6 +2016,17 @@
       "date_posted": "2026-12-21"
     },
     {
+      "title": "Production engineering Specialist - Process / Industrial Automation",
+      "company": "ABB",
+      "location": "KA, India",
+      "salary": " nan - nan",
+      "source": "indeed",
+      "url": "https://in.indeed.com/viewjob?jk=873f06c9b215b020",
+      "score": 65,
+      "target_company": false,
+      "date_posted": "2026-12-15"
+    },
+    {
       "title": "AI Technical Architect",
       "company": "Elabs Infotech",
       "location": "Bengaluru, India",
@@ -2055,6 +2055,17 @@
       "salary": " nan - nan",
       "source": "naukri",
       "url": "https://www.naukri.com/job-listings-software-engineer-metron-security-pune-bengaluru-3-to-5-years-211226011945",
+      "score": 65,
+      "target_company": false,
+      "date_posted": "2026-12-21"
+    },
+    {
+      "title": "Technical Lead",
+      "company": "EXL Service",
+      "location": "TN, India",
+      "salary": " nan - nan",
+      "source": "indeed",
+      "url": "https://in.indeed.com/viewjob?jk=a7dd6127e9cae41f",
       "score": 65,
       "target_company": false,
       "date_posted": "2026-12-21"
@@ -2630,17 +2641,6 @@
       "score": 55,
       "target_company": true,
       "date_posted": "2026-12-15"
-    },
-    {
-      "title": "Senior Team Lead – IT Application Support",
-      "company": "Northern Trust Corp.",
-      "location": "KA, India",
-      "salary": " nan - nan",
-      "source": "indeed",
-      "url": "https://in.indeed.com/viewjob?jk=027ab4c1a039f04a",
-      "score": 55,
-      "target_company": true,
-      "date_posted": "2026-12-14"
     },
     {
       "title": "Genesys Architect",
@@ -3468,17 +3468,6 @@
       "date_posted": "2026-12-21"
     },
     {
-      "title": "Technical Lead (Silicon Validation)",
-      "company": "Einfochips",
-      "location": "Hyderabad, India",
-      "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-technical-lead-silicon-validation-e-infochips-limited-hyderabad-10-to-15-years-211226501591",
-      "score": 45,
-      "target_company": false,
-      "date_posted": "2026-12-21"
-    },
-    {
       "title": "AIML Architect WITH MLOPS Experience",
       "company": "Hucon Solutions",
       "location": "Hyderabad, India",
@@ -4172,6 +4161,17 @@
       "date_posted": "2026-12-21"
     },
     {
+      "title": "Advanced Specialist, Controlling (Finance Business Partner)",
+      "company": "Harman",
+      "location": "KA, India",
+      "salary": " nan - nan",
+      "source": "indeed",
+      "url": "https://in.indeed.com/viewjob?jk=2f87cd91b429f017",
+      "score": 37,
+      "target_company": false,
+      "date_posted": "2026-12-15"
+    },
+    {
       "title": "GenAI / AI Solutions Engineer For Big MNC Client For Hybrid Mode",
       "company": "Anlage Infotech",
       "location": "Hyderabad, Noida, Bengaluru, India",
@@ -4181,6 +4181,17 @@
       "score": 37,
       "target_company": false,
       "date_posted": "2026-12-17"
+    },
+    {
+      "title": "Engineer - Automation Engineer (Python/VBA + RPA + MS Office Automation)",
+      "company": "Flex",
+      "location": "TN, India",
+      "salary": " nan - nan",
+      "source": "indeed",
+      "url": "https://in.indeed.com/viewjob?jk=6b8bb8bf7e569a22",
+      "score": 37,
+      "target_company": false,
+      "date_posted": "2026-12-21"
     },
     {
       "title": "MLOps Engineer",
@@ -4656,23 +4667,23 @@
       "date_posted": "2026-12-21"
     },
     {
-      "title": "Emulation Architect (ZeBu / HAPS)",
-      "company": "Wipro",
-      "location": "Hyderabad, Kochi, Bengaluru(Sarjapur  Road), India",
-      "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-emulation-architect-zebu-haps-wipro-kochi-hyderabad-bengaluru-12-to-22-years-191026020507",
-      "score": 30,
-      "target_company": true,
-      "date_posted": "2026-12-15"
-    },
-    {
       "title": "ASIC RTL Architect",
       "company": "Wipro",
       "location": "Hyderabad, Kochi, Bengaluru(Sarjapur  Road), India",
       "salary": " nan - nan",
       "source": "naukri",
       "url": "https://www.naukri.com/job-listings-asic-rtl-architect-wipro-kochi-hyderabad-bengaluru-12-to-22-years-191026020484",
+      "score": 30,
+      "target_company": true,
+      "date_posted": "2026-12-15"
+    },
+    {
+      "title": "Emulation Architect (ZeBu / HAPS)",
+      "company": "Wipro",
+      "location": "Hyderabad, Kochi, Bengaluru(Sarjapur  Road), India",
+      "salary": " nan - nan",
+      "source": "naukri",
+      "url": "https://www.naukri.com/job-listings-emulation-architect-zebu-haps-wipro-kochi-hyderabad-bengaluru-12-to-22-years-191026020507",
       "score": 30,
       "target_company": true,
       "date_posted": "2026-12-15"
@@ -5710,6 +5721,17 @@
       "score": 18,
       "target_company": true,
       "date_posted": "2026-12-15"
+    },
+    {
+      "title": "Salesforce Architect Agent Force",
+      "company": "Career Foresight Hr Solution",
+      "location": "India",
+      "salary": "INR 5000000.0 - 5500000.0",
+      "source": "naukri",
+      "url": "https://www.naukri.com/job-listings-salesforce-architect-agent-force-career-foresight-hr-solution-bengaluru-8-to-12-years-171226009348",
+      "score": 18,
+      "target_company": false,
+      "date_posted": "2026-12-22"
     },
     {
       "title": "Architect",
