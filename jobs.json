@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T20:15:35.451488+00:00",
+  "updated_at": "2027-01-01T00:02:53.095180+00:00",
   "total_jobs": 565,
   "jobs": [
     {
@@ -1840,6 +1840,17 @@
       "date_posted": "2026-12-31"
     },
     {
+      "title": "Gen Ai Engineer",
+      "company": "Moxieit Digital",
+      "location": "Bengaluru, India",
+      "salary": " nan - nan",
+      "source": "naukri",
+      "url": "https://www.naukri.com/job-listings-gen-ai-engineer-moxieit-digital-bengaluru-4-to-9-years-301226925110",
+      "score": 60,
+      "target_company": false,
+      "date_posted": "2026-12-30"
+    },
+    {
       "title": "Supply Chain AI Solutions Engineer",
       "company": "Philips",
       "location": "Bengaluru, India",
@@ -2198,17 +2209,6 @@
       "salary": " nan - nan",
       "source": "naukri",
       "url": "https://www.naukri.com/job-listings-data-scientist-artificial-intelligence-ibm-india-pvt-limited-bengaluru-12-to-14-years-311226915526",
-      "score": 55,
-      "target_company": true,
-      "date_posted": "2026-12-31"
-    },
-    {
-      "title": "Data Scientist-Artificial Intelligence",
-      "company": "IBM",
-      "location": "Bengaluru, India",
-      "salary": " nan - nan",
-      "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-data-scientist-artificial-intelligence-ibm-india-pvt-limited-bengaluru-12-to-14-years-311226915314",
       "score": 55,
       "target_company": true,
       "date_posted": "2026-12-31"
@@ -3198,7 +3198,7 @@
       "location": "Bengaluru, India",
       "salary": " nan - nan",
       "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-data-scientist-artificial-intelligence-ibm-india-pvt-limited-bengaluru-18-to-20-years-311226915479",
+      "url": "https://www.naukri.com/job-listings-data-scientist-artificial-intelligence-ibm-india-pvt-limited-bengaluru-23-to-25-years-311226915480",
       "score": 43,
       "target_company": true,
       "date_posted": "2026-12-31"
@@ -3209,7 +3209,7 @@
       "location": "Bengaluru, India",
       "salary": " nan - nan",
       "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-data-scientist-artificial-intelligence-ibm-india-pvt-limited-bengaluru-23-to-25-years-311226915480",
+      "url": "https://www.naukri.com/job-listings-data-scientist-artificial-intelligence-ibm-india-pvt-limited-bengaluru-18-to-20-years-311226915479",
       "score": 43,
       "target_company": true,
       "date_posted": "2026-12-31"
@@ -3858,7 +3858,7 @@
       "location": "Chennai, India",
       "salary": " nan - nan",
       "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-chennai-10-to-14-years-311226914414",
+      "url": "https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-chennai-7-to-10-years-311226914413",
       "score": 37,
       "target_company": true,
       "date_posted": "2026-12-31"
@@ -3869,7 +3869,7 @@
       "location": "Chennai, India",
       "salary": " nan - nan",
       "source": "naukri",
-      "url": "https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-chennai-7-to-10-years-311226914413",
+      "url": "https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-chennai-10-to-14-years-311226914414",
       "score": 37,
       "target_company": true,
       "date_posted": "2026-12-31"
